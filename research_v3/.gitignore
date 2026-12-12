@@ -1,0 +1,7 @@
+data/
+features/
+embeddings/
+checkpoints/
+runs/
+__pycache__/
+*.pyc
