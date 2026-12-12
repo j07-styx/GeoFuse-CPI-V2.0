@@ -18,7 +18,7 @@ GROUPS=CLEAN/"row_groups.csv.gz"
 FEAT=ROOT/"features"/"bindingdb_features_stereoclean_20261209"
 ESM=ROOT/"embeddings"/"BINDINGDB_ESM2_650M_LAYER33_EMBEDDINGS_GPU_V2.npz"
 OUTROOT=ROOT/"checkpoints"
-DEFAULT_EPOCHS={"morgan":1,"morgan_chemberta_concat":2}
+DEFAULT_EPOCHS={"morgan":1,"film":1,"chemberta_only":3,"morgan_chemberta_concat":2,"morgan_chemberta_gate":1}
 
 def seed_all(seed):
     random.seed(seed);np.random.seed(seed);torch.manual_seed(seed)
@@ -27,17 +27,21 @@ def seed_all(seed):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--seeds",default="2931,2932,2933,2934,2935")
-    ap.add_argument("--reps",default="morgan,morgan_chemberta_concat")
+    ap.add_argument("--reps",default="morgan,film,chemberta_only,morgan_chemberta_concat,morgan_chemberta_gate")
     ap.add_argument("--batch",type=int,default=1024)
     ap.add_argument("--device",choices=("auto","cpu","cuda"),default="auto")
     ap.add_argument("--run-id",default="full_development_20261212")
+    ap.add_argument("--resume",action="store_true",help="Resume an existing run directory after verifying its manifest and checkpoint hashes")
     ap.add_argument("--morgan-epochs",type=int,default=DEFAULT_EPOCHS["morgan"])
+    ap.add_argument("--film-epochs",type=int,default=DEFAULT_EPOCHS["film"])
+    ap.add_argument("--chemberta-epochs",type=int,default=DEFAULT_EPOCHS["chemberta_only"])
     ap.add_argument("--concat-epochs",type=int,default=DEFAULT_EPOCHS["morgan_chemberta_concat"])
+    ap.add_argument("--gate-epochs",type=int,default=DEFAULT_EPOCHS["morgan_chemberta_gate"])
     args=ap.parse_args()
     seeds=[int(x) for x in args.seeds.split(",")]
     reps=args.reps.split(",")
     if set(reps)-set(DEFAULT_EPOCHS):raise ValueError(f"Unsupported representations: {reps}")
-    epochs={"morgan":args.morgan_epochs,"morgan_chemberta_concat":args.concat_epochs}
+    epochs={"morgan":args.morgan_epochs,"film":args.film_epochs,"chemberta_only":args.chemberta_epochs,"morgan_chemberta_concat":args.concat_epochs,"morgan_chemberta_gate":args.gate_epochs}
     if any(epochs[x]<1 for x in reps):raise ValueError("Epoch counts must be positive")
     required=[DATA,SPLIT,GROUPS,FEAT/"RUN.json",FEAT/"smiles_index.csv.gz",FEAT/"morgan_binary_2048.npy",FEAT/"chemberta_mean_fp16.npy",ESM]
     missing=[str(x) for x in required if not x.is_file()]
@@ -88,18 +92,36 @@ def main():
                 torch.as_tensor(cb[cidx[ix]].astype(np.float32),device=device),
                 torch.zeros((len(ix),128),dtype=torch.float32,device=device),pe[ix])
     out=OUTROOT/args.run_id
-    out.mkdir(parents=True,exist_ok=False)
-    run={"status":"RUNNING","model":"GeoFuse-CPI V3 research","architecture":"V2 protein tower and shared trunk with stereochemistry-aware Morgan + ChemBERTa mean-pooling ligand concatenation; endpoint-specific heads",
+    run={"status":"RUNNING","model":"GeoFuse-CPI V3 research","architecture":"Five-seed comparison/refit of Morgan baseline, identity-initialized FiLM, ChemBERTa-only, Morgan+ChemBERTa concatenation, and protein-conditioned Morgan/ChemBERTa gate; V2 protein tower and shared trunk; endpoint-specific heads.",
          "source_dev_sha256":sha(DATA),"split_sha256":sha(SPLIT),"groups_sha256":sha(GROUPS),
          "feature_manifest_sha256":sha(FEAT/"RUN.json"),"esm_sha256":sha(ESM),
          "train_rows":int(len(dev)),"train_and_validation_combined":True,"gpcr_test_rows_in_training":0,
          "gpcr_test_labels_accessed":False,"seeds":seeds,"representations":reps,"fixed_epochs":{k:epochs[k] for k in reps},
-         "epoch_selection":"Per-representation median best_epoch from five-seed family-retained GPCR-LOFO validation; Morgan=1, Morgan+ChemBERTa concat=2; fixed before full-development refit.",
+         "epoch_selection":"Per-representation median best_epoch from five-seed family-retained GPCR-LOFO validation; Morgan=1, FiLM=1, ChemBERTa-only=3, Morgan+ChemBERTa concat=2, gated fusion=1; fixed before full-development refit.",
          "batch_size":args.batch,"device":device,"torch":torch.__version__,
          "endpoint_normalization":{"Kd":{"mean":float(mu[0]),"std":float(sd[0])},"Ki":{"mean":float(mu[1]),"std":float(sd[1])}},"checkpoints":{}}
-    (out/"RUN.json").write_text(json.dumps(run,indent=2),encoding="utf-8")
+    manifest=out/"RUN.json"
+    if args.resume:
+        if not manifest.is_file():raise FileNotFoundError(f"Cannot resume; manifest missing: {manifest}")
+        prior=json.loads(manifest.read_text(encoding="utf-8"))
+        for key in ("source_dev_sha256","split_sha256","groups_sha256","feature_manifest_sha256","esm_sha256","train_rows","seeds","representations","fixed_epochs","batch_size","device","torch","endpoint_normalization"):
+            if prior.get(key)!=run.get(key):raise RuntimeError(f"Resume manifest mismatch for {key}: {prior.get(key)!r} != {run.get(key)!r}")
+        for key,item in prior.get("checkpoints",{}).items():
+            ck=out/f"{key}.pt"
+            if not ck.is_file() or sha(ck)!=item.get("sha256"):raise RuntimeError(f"Existing checkpoint missing or hash mismatch: {ck}")
+        run=prior
+        run["status"]="RUNNING"
+        run["resume_count"]=int(run.get("resume_count",0))+1
+        print("RESUME_VERIFIED",len(run.get("checkpoints",{})),"checkpoints",flush=True)
+    else:
+        out.mkdir(parents=True,exist_ok=False)
+        (manifest).write_text(json.dumps(run,indent=2),encoding="utf-8")
     for rep in reps:
         for seed in seeds:
+            key=f"{rep}_{seed}"
+            if key in run.get("checkpoints",{}):
+                print("SKIP_VERIFIED_CHECKPOINT",key,flush=True)
+                continue
             seed_all(seed);rng=np.random.default_rng(seed)
             model=Model(rep).to(device);opt=torch.optim.AdamW(model.parameters(),lr=.001,weight_decay=.0001)
             t0=time.time();history=[]
@@ -115,7 +137,7 @@ def main():
                 rec={"epoch":epoch,"train_loss":loss_sum/max(steps,1)};history.append(rec)
                 print("EPOCH",rep,seed,rec,flush=True)
             ck=out/f"{rep}_{seed}.pt";torch.save(model.state_dict(),ck)
-            run["checkpoints"][f"{rep}_{seed}"]={"sha256":sha(ck),"elapsed_s":round(time.time()-t0,2),"history":history}
+            run["checkpoints"][key]={"sha256":sha(ck),"elapsed_s":round(time.time()-t0,2),"history":history}
             (out/"RUN.json").write_text(json.dumps(run,indent=2),encoding="utf-8")
             print("CHECKPOINT_COMPLETE",rep,seed,sha(ck),flush=True)
     run["status"]="COMPLETE"
