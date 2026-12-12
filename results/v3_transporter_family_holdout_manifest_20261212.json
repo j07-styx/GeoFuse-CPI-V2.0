@@ -1,0 +1,52 @@
+{
+  "status": "COMPLETE",
+  "protocol": "leave-one-curated-family-out; held-family labels excluded from training and validation files",
+  "heldout_family": "transporter",
+  "seed": 20261212,
+  "validation_fraction": 0.15,
+  "source_data_sha256": "6b723787f30d8e5e90b467d7147dedb33736bb46d1f5c9f4975c65b403845ca9",
+  "source_groups_sha256": "8962464d1798153e40c367ae65d8b074543bfd7b432228d1df122ef3f6da0140",
+  "data_sha256": "770987ea67005cd2dee8bc9b72bb60d8e7fd01b1a149ba2d853603425310b09c",
+  "groups_sha256": "f911a09158ae322df859b4b84537f83555c5a3fdb6b7a77e07df00f79ba1d7e0",
+  "heldout_metadata_sha256": "d602e40e3e99c3b0276c88230b34b3c607ba5232fa506fdec5cb085a171ac1bc",
+  "heldout_metadata_columns": [
+    "pair_id",
+    "uniprot_id",
+    "target_sequence",
+    "sequence_sha256",
+    "smiles_canonical",
+    "endpoint",
+    "curated_family",
+    "homology_cluster"
+  ],
+  "heldout_label_columns_present": false,
+  "row_counts": {
+    "source": 110787,
+    "held_family": 722,
+    "homology_collision_excluded": 0,
+    "train": 97325,
+    "validation": 12740,
+    "heldout_metadata": 722
+  },
+  "family_counts_train": {
+    "other_curated": 52219,
+    "protease": 22837,
+    "kinase": 19241,
+    "ion_channel": 3028
+  },
+  "family_counts_validation": {
+    "other_curated": 9229,
+    "protease": 1806,
+    "ion_channel": 1159,
+    "kinase": 546
+  },
+  "homology_clusters_train": 574,
+  "homology_clusters_validation": 102,
+  "split_sha256": "ab3e748afbe17742cce3bb6c552519cd749d2d74e774c47f7635be72060671fc",
+  "split_name": "lofo_transporter",
+  "splits": {
+    "lofo_transporter": {
+      "split_sha256": "ab3e748afbe17742cce3bb6c552519cd749d2d74e774c47f7635be72060671fc"
+    }
+  }
+}

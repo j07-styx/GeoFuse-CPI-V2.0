@@ -68,7 +68,7 @@ def main():
   'family_counts_train':trainval_groups.iloc[tr_new].curated_family.value_counts().to_dict(),
   'family_counts_validation':trainval_groups.iloc[va_new].curated_family.value_counts().to_dict(),
   'homology_clusters_train':int(trainval_groups.iloc[tr_new].homology_cluster.nunique()),'homology_clusters_validation':int(trainval_groups.iloc[va_new].homology_cluster.nunique()),
-  'split_sha256':sha(split_path),'split_name':f'lofo_{a.family}'}
+  'split_sha256':sha(split_path),'split_name':f'lofo_{a.family}','splits':{f'lofo_{a.family}':{'split_sha256':sha(split_path)}}}
  (out/'MANIFEST.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
  print(json.dumps(manifest,indent=2))
 
