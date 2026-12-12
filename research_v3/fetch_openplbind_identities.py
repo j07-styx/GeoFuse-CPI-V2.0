@@ -98,7 +98,8 @@ def main():
                 time.sleep(args.delay)
             chains=fasta_cache[pdb]
             selected_chain=str(row.chain_id).strip()
-            matched=[c for c in chains if selected_chain in c.get("auth_chain_ids",[]) or selected_chain in c["chain_ids"]]
+            auth_matches=[c for c in chains if selected_chain in c.get("auth_chain_ids",[])]
+            matched=auth_matches if auth_matches else [c for c in chains if selected_chain in c["chain_ids"]]
             if len(matched)!=1:
                 raise RuntimeError(f"Expected one FASTA entity for ligand-associated auth chain {selected_chain}; found {len(matched)}")
             protein=matched[0]

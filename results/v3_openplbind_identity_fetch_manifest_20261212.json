@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "source_refined_sha256": "159a185919f329e68798212a625cb064ea13329050f9f1e0a5ccfabbe182eb98",
+  "source_manifest_sha256": "3e6554dbb4bb3cd7404815e514d06441ee4d8e6bfb37d5bdd179fa8808006af4",
+  "source_structure_index_sha256": "8997c8d119b6e4389ab2bda208ad1a716429439ef0960213f2cfccc72b98b274",
+  "output_sha256": "8cf990629f9ce82cd60bc842220ee1f493677db165aee76409f1e04d6f45ecf5",
+  "rows_requested": 727,
+  "rows_written": 727,
+  "unique_pdbs": 727,
+  "unique_components": 600,
+  "errors": 0,
+  "rdkit_version": "2025.09.2",
+  "identity_only": true,
+  "numeric_affinity_columns_loaded": false,
+  "affinity_values_read": false,
+  "chain_mapping": "RCSB FASTA chain list matched to structure_index auth chain_id; exactly one matching entity required",
+  "rows_with_resolved_ligand_associated_chain": 727,
+  "elapsed_s": 3.57
+}
