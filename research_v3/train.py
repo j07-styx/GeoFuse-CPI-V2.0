@@ -78,28 +78,40 @@ def main():
  ap.add_argument("--lr",type=float,default=.001)
  ap.add_argument("--run-id",default="v3_joint_chemberta")
  ap.add_argument("--device",default="auto",choices=["auto","cuda","cpu"])
+ ap.add_argument("--dataset-dir",type=Path,default=CLEAN,help="Directory containing the label-bearing train/validation table, row_groups.csv.gz, and MANIFEST.json")
+ ap.add_argument("--split-name",default="lofo_GPCR",help="Split key and NPZ filename stem inside dataset-dir")
  args=ap.parse_args()
  reps=args.reps.split(",");seeds=[int(x) for x in args.seeds.split(",")]
  allowed=set(DEFAULT_REPS.split(","))
  if not set(reps)<=allowed:raise ValueError(f"Unsupported reps: {reps}")
- if not (DATA.exists() and (SPLITS/"MANIFEST.json").exists() and (FEAT/"RUN.json").exists() and ESM.exists()):
-  raise FileNotFoundError("Clean dataset, split manifest, complete feature cache and ESM embeddings are required")
+ dataset_dir=args.dataset_dir.resolve()
+ data_path=dataset_dir/DATA.name
+ groups_path=dataset_dir/"row_groups.csv.gz"
+ split_path=dataset_dir/f"{args.split_name}.npz"
+ manifest_path=dataset_dir/"MANIFEST.json"
+ if not (data_path.exists() and groups_path.exists() and split_path.exists() and manifest_path.exists() and (FEAT/"RUN.json").exists() and ESM.exists()):
+  raise FileNotFoundError("Dataset directory, split, manifest, complete feature cache and ESM embeddings are required")
+ manifest=json.loads(manifest_path.read_text())
  fr=json.loads((FEAT/"RUN.json").read_text())
  if fr.get("status")!="COMPLETE" or fr.get("truncated_smiles")!=0:raise RuntimeError("ChemBERTa cache/long-SMILES repair incomplete")
- if fr.get("source_dev_sha256")!=sha(DATA) or fr.get("source_test_metadata_sha256")!=sha(CLEAN/"GPCR_TEST_STEREOCLEAN_METADATA_20261209.csv.gz"):
-  raise RuntimeError("Feature cache source hashes do not match clean dataset")
+ source_dev_sha=manifest.get("source_data_sha256",manifest.get("data_sha256"))
+ if fr.get("source_dev_sha256")!=source_dev_sha or fr.get("source_test_metadata_sha256")!=sha(CLEAN/"GPCR_TEST_STEREOCLEAN_METADATA_20261209.csv.gz"):
+  raise RuntimeError("Feature cache source hashes do not match the source development dataset")
  out=OUTROOT/args.run_id;out.mkdir(parents=True,exist_ok=False)
- manifest=json.loads((SPLITS/"MANIFEST.json").read_text())
- if sha(DATA)!=manifest["data_sha256"]:raise RuntimeError("Clean dev data SHA mismatch")
- df=pd.read_csv(DATA,low_memory=False).sort_values("pair_id").reset_index(drop=True)
- groups=pd.read_csv(SPLITS/"row_groups.csv.gz").sort_values("pair_id").reset_index(drop=True)
+ if sha(data_path)!=manifest["data_sha256"]:raise RuntimeError("Development data SHA mismatch")
+ if manifest.get("groups_sha256") and sha(groups_path)!=manifest["groups_sha256"]:raise RuntimeError("Row-group SHA mismatch")
+ df=pd.read_csv(data_path,low_memory=False).sort_values("pair_id").reset_index(drop=True)
+ groups=pd.read_csv(groups_path).sort_values("pair_id").reset_index(drop=True)
  if not np.array_equal(df.pair_id.to_numpy(),groups.pair_id.to_numpy()):raise RuntimeError("Row/group alignment mismatch")
- sp=np.load(SPLITS/"lofo_GPCR.npz",allow_pickle=False)
+ sp=np.load(split_path,allow_pickle=False)
  tr,va,te=[sp[k] for k in ("train","val","test")]
  if len(te)!=0:raise RuntimeError("Development trainer must not contain held-out test rows")
+ if set(tr)&set(va) or len(np.union1d(tr,va))!=len(df):raise RuntimeError("Train/validation indices must partition the label-bearing development table")
  for k,ix in zip(("train","val","test"),(tr,va,te)):
   if not np.array_equal(sp[k+"_pair_id"],df.iloc[ix].pair_id.to_numpy(dtype=str)):raise RuntimeError(f"{k} pair-ID alignment mismatch")
- if groups.iloc[np.r_[tr,va]].curated_family.eq("GPCR").any():raise RuntimeError("GPCR found in train/validation")
+ heldout_family=manifest.get("heldout_family")
+ if heldout_family and groups.iloc[np.r_[tr,va]].curated_family.eq(heldout_family).any():raise RuntimeError(f"Held-out family {heldout_family} found in train/validation")
+ if not heldout_family and groups.iloc[np.r_[tr,va]].curated_family.eq("GPCR").any():raise RuntimeError("GPCR found in train/validation")
  if groups.iloc[va].homology_cluster.isin(groups.iloc[tr].homology_cluster).any():raise RuntimeError("Protein homology cluster crosses train/validation")
  index=pd.read_csv(FEAT/"smiles_index.csv.gz")
  smiles=index.smiles_canonical.astype(str).tolist()
@@ -147,10 +159,12 @@ def main():
   np.savez_compressed(out/f"lofo_GPCR__{rep}__{seed}_val.npz",
    pair_id=df.iloc[va].pair_id.to_numpy(dtype=str),row_index=va,y=y[va],pred=pred,
    endpoint=ep[va],sequence_sha256=df.iloc[va].sequence_sha256.to_numpy(dtype=str))
+ run_args=vars(args).copy();run_args["dataset_dir"]=str(args.dataset_dir)
  run={
-  "status":"RUNNING","args":vars(args),"device":device,"torch":torch.__version__,
-  "data_sha256":sha(DATA),"split_manifest_sha256":sha(SPLITS/"MANIFEST.json"),
-  "split_sha256":manifest["splits"]["lofo_GPCR"]["split_sha256"],
+  "status":"RUNNING","args":run_args,"device":device,"torch":torch.__version__,
+  "data_sha256":sha(data_path),"split_manifest_sha256":sha(manifest_path),
+  "split_name":args.split_name,"split_sha256":manifest["splits"][args.split_name]["split_sha256"],
+  "heldout_family":manifest.get("heldout_family"),
   "feature_manifest_sha256":sha(FEAT/"RUN.json"),"long_smiles_repair_sha256":sha(FEAT/"LONG_SMILES_REPAIR.json"),
   "esm_sha256":sha(ESM),"train_rows":len(tr),"validation_rows":len(va),"test_rows_in_training_process":0,
   "train_families":groups.iloc[tr].curated_family.value_counts().to_dict(),
