@@ -2,3 +2,6 @@ numpy>=2.0
 pandas>=2.0
 scipy>=1.10
 torch>=2.5
+transformers>=4.40
+fair-esm>=2.0
+rdkit>=2024.3
