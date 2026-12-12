@@ -13,7 +13,7 @@ DATA=ROOT/"data"/"stereoclean_GPCR_20261209"/"BINDINGDB_STEREOCLEAN_DEV_TRAIN_VA
 SPLIT=ROOT/"data"/"stereoclean_GPCR_20261209"/"lofo_GPCR.npz"
 CHECKPOINTS=ROOT/"checkpoints"/"gpcr_lofo_20261209"
 SEEDS=(2931,2932,2933,2934,2935)
-REP="morgan_chemberta_concat"
+REP="chemberta_only"
 
 def endpoint_scaling():
     frame=pd.read_csv(DATA,usecols=["p_affinity_median","endpoint"])
@@ -34,8 +34,10 @@ def main():
     ap.add_argument("--out",required=True,type=Path)
     ap.add_argument("--device",choices=("auto","cpu","cuda"),default="auto")
     ap.add_argument("--checkpoint-dir",type=Path,default=CHECKPOINTS,help="Directory containing the five seed checkpoints and RUN.json")
-    ap.add_argument("--representation",default=REP,choices=(REP,"morgan"))
+    ap.add_argument("--representation",default=REP,choices=("morgan","film","chemberta_only","morgan_chemberta_concat","morgan_chemberta_gate"))
+    ap.add_argument("--batch",type=int,default=2048,help="Inference batch size")
     args=ap.parse_args()
+    if args.batch<1: raise ValueError("batch must be positive")
     if not args.features.is_file(): ap.error(f"Feature archive not found: {args.features}")
     if not DATA.is_file() or not SPLIT.is_file(): raise FileNotFoundError("V3 training data/split required to recover endpoint scaling")
     z=np.load(args.features,allow_pickle=False)
@@ -69,11 +71,8 @@ def main():
     device=("cuda" if torch.cuda.is_available() else "cpu") if args.device=="auto" else args.device
     if device=="cuda" and not torch.cuda.is_available(): raise RuntimeError("CUDA requested but unavailable")
     torch.set_num_threads(4)
-    p=torch.as_tensor(protein,dtype=torch.float32,device=device)
-    m=torch.as_tensor(morgan,dtype=torch.float32,device=device)
-    cb=torch.as_tensor(chemberta,dtype=torch.float32,device=device)
-    g=torch.zeros((n,128),dtype=torch.float32,device=device)
-    e=torch.as_tensor(ep,dtype=torch.long,device=device)
+    mu=np.asarray(means,dtype=np.float32)[ep]
+    sd=np.asarray(stds,dtype=np.float32)[ep]
     preds=[]
     for seed in seeds:
         path=ckdir/f"{args.representation}_{seed}.pt"
@@ -81,10 +80,16 @@ def main():
         model=Model(args.representation).to(device)
         state=torch.load(path,map_location=device,weights_only=True)
         model.load_state_dict(state);model.eval()
+        scaled=np.empty(n,dtype=np.float32)
         with torch.inference_mode():
-            scaled=model(p,m,cb,g,e).cpu().numpy()
-        mu=np.asarray(means,dtype=np.float32)[ep]
-        sd=np.asarray(stds,dtype=np.float32)[ep]
+            for start in range(0,n,args.batch):
+                end=min(start+args.batch,n)
+                p=torch.as_tensor(protein[start:end],dtype=torch.float32,device=device)
+                m=torch.as_tensor(morgan[start:end],dtype=torch.float32,device=device)
+                cb=torch.as_tensor(chemberta[start:end],dtype=torch.float32,device=device)
+                g=torch.zeros((end-start,128),dtype=torch.float32,device=device)
+                e=torch.as_tensor(ep[start:end],dtype=torch.long,device=device)
+                scaled[start:end]=model(p,m,cb,g,e).cpu().numpy()
         preds.append(scaled*sd+mu)
     stack=np.stack(preds,axis=0)
     mean=stack.mean(axis=0);std=stack.std(axis=0,ddof=1)
