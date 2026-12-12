@@ -1,0 +1,362 @@
+{
+  "status": "COMPLETE",
+  "model": "GeoFuse-CPI V3 research",
+  "architecture": "Five-seed comparison/refit of Morgan baseline, identity-initialized FiLM, ChemBERTa-only, Morgan+ChemBERTa concatenation, and protein-conditioned Morgan/ChemBERTa gate; V2 protein tower and shared trunk; endpoint-specific heads.",
+  "source_dev_sha256": "6b723787f30d8e5e90b467d7147dedb33736bb46d1f5c9f4975c65b403845ca9",
+  "split_sha256": "e55e0ae0cd09cc23874f0db25fd6a3a22a2bd977db2be378b6f211ad8bc06438",
+  "groups_sha256": "8962464d1798153e40c367ae65d8b074543bfd7b432228d1df122ef3f6da0140",
+  "feature_manifest_sha256": "58ba671a98b0b12914bf40a0abec2ebe3f514366cd619f173927ff8a1989c8e3",
+  "esm_sha256": "bd9655e996ed6cbffb2e1ee6e1ab977994c9b4422719c1bcd6a30b8fb3b991f2",
+  "train_rows": 110787,
+  "train_and_validation_combined": true,
+  "gpcr_test_rows_in_training": 0,
+  "gpcr_test_labels_accessed": false,
+  "seeds": [
+    2931,
+    2932,
+    2933,
+    2934,
+    2935
+  ],
+  "representations": [
+    "morgan",
+    "film",
+    "chemberta_only",
+    "morgan_chemberta_concat",
+    "morgan_chemberta_gate"
+  ],
+  "fixed_epochs": {
+    "morgan": 1,
+    "film": 1,
+    "chemberta_only": 3,
+    "morgan_chemberta_concat": 2,
+    "morgan_chemberta_gate": 1
+  },
+  "epoch_selection": "Per-representation median best_epoch from five-seed family-retained GPCR-LOFO validation; Morgan=1, FiLM=1, ChemBERTa-only=3, Morgan+ChemBERTa concat=2, gated fusion=1; fixed before full-development refit.",
+  "batch_size": 1024,
+  "device": "cpu",
+  "torch": "2.14.0+cpu",
+  "endpoint_normalization": {
+    "Kd": {
+      "mean": 6.448705196380615,
+      "std": 1.442696452140808
+    },
+    "Ki": {
+      "mean": 6.664511203765869,
+      "std": 1.53160560131073
+    }
+  },
+  "checkpoints": {
+    "morgan_2931": {
+      "sha256": "16535afc750907d726d720727518e33a7202d19cbef5f45fcd13851ebdfaa073",
+      "elapsed_s": 61.36,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6499214828561205
+        }
+      ]
+    },
+    "morgan_2932": {
+      "sha256": "eec381c95ca9f877d80750cb60d4b0dfcccb69f6245a20e3e1834bbe2f21dc78",
+      "elapsed_s": 8.1,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6567343216423595
+        }
+      ]
+    },
+    "morgan_2933": {
+      "sha256": "ce9eb09c5641c731f4479518d1634a75ad43e7d0a5c1c5b16a3b678bc4004a12",
+      "elapsed_s": 8.05,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6471333990403272
+        }
+      ]
+    },
+    "morgan_2934": {
+      "sha256": "ab9407e91e92e140a7e4b551ad557720bd4aa9c39179f2cb398d974d46f07761",
+      "elapsed_s": 7.39,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6577351142507081
+        }
+      ]
+    },
+    "morgan_2935": {
+      "sha256": "43efb3fe0ac7eb66adc6069bdcec676fe3af25a6666c7af60f9c4f5202521474",
+      "elapsed_s": 8.27,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6443957065770386
+        }
+      ]
+    },
+    "film_2931": {
+      "sha256": "83fb1cdcd91b137f733346e94e4723aaad9cc153f217a83eaf8a105aeefb656b",
+      "elapsed_s": 8.43,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6574629208910356
+        }
+      ]
+    },
+    "film_2932": {
+      "sha256": "65ebc16c4842e32fef8e76c578fc26b1ed3ff3669d1071dc4c34cddfef25a6d7",
+      "elapsed_s": 8.37,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6363737006253058
+        }
+      ]
+    },
+    "film_2933": {
+      "sha256": "d3688fffa8ae5471c6b19d7e6c8d43f395e40f06f7597d9d7f523c9ff9c14231",
+      "elapsed_s": 8.87,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6538976871092385
+        }
+      ]
+    },
+    "film_2934": {
+      "sha256": "b719b59cc73fff9f3f2e9358f0e282cad0232c4b9ae9754b1729f7db1e3876ae",
+      "elapsed_s": 8.18,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6470514473018296
+        }
+      ]
+    },
+    "film_2935": {
+      "sha256": "d64e7fdde8ccde5f4a623bfbac8a3be9aa74526e4fd8768faa75cb137b13c1d2",
+      "elapsed_s": 8.29,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6452885863431003
+        }
+      ]
+    },
+    "chemberta_only_2931": {
+      "sha256": "1514fbbf75e16e014c57d3fcce1d352319b7fd9a022338311e01ad6af34c2164",
+      "elapsed_s": 19.06,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.775888313394074
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6065579570761515
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5414624782877231
+        }
+      ]
+    },
+    "chemberta_only_2932": {
+      "sha256": "7d288b12a7e332fd33259142d0b47e8c9661fbbb074399c4e070cc86f2df5252",
+      "elapsed_s": 19.03,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7714366475376514
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6141833127091784
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5432499797519194
+        }
+      ]
+    },
+    "chemberta_only_2933": {
+      "sha256": "ec216799d35bb22701c823c9790c8aec42ad60a1360c4c1302db3c8097358c50",
+      "elapsed_s": 19.6,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.775751253880492
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6149634511098949
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5406523694139008
+        }
+      ]
+    },
+    "chemberta_only_2934": {
+      "sha256": "e61d852c149604e2baf5af8840df14778247755f02df6df36a5d899648021823",
+      "elapsed_s": 19.61,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7785368676579326
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6074464419566163
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5346255698882112
+        }
+      ]
+    },
+    "chemberta_only_2935": {
+      "sha256": "9b7edaad607e2f09be571d2747f0ea067a717106e69ae42ff47bf1102057ac27",
+      "elapsed_s": 19.29,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7841870576963512
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6218613539267024
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5486077461220803
+        }
+      ]
+    },
+    "morgan_chemberta_concat_2931": {
+      "sha256": "cb746991ea2bc12749d233567e70180c970697cf5a8e8c02f70c8641b743dd7a",
+      "elapsed_s": 16.61,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.668729441701819
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.45141873693247453
+        }
+      ]
+    },
+    "morgan_chemberta_concat_2932": {
+      "sha256": "89ad0c2f7ab80b1a951ef0b472f1066d4a2f4fc5bef848e3efbe532727ce884c",
+      "elapsed_s": 14.59,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6633608661113529
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.45069117092211314
+        }
+      ]
+    },
+    "morgan_chemberta_concat_2933": {
+      "sha256": "5513b1265bb9502a5f5f297ac202c21aef927c92ab77941de20600921a2dc928",
+      "elapsed_s": 15.41,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6496732814596333
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4484864014004349
+        }
+      ]
+    },
+    "morgan_chemberta_concat_2934": {
+      "sha256": "28107be3698c72840ffeb3c772f2b9bc12a9dad0860a3bf132ede943f4dd747f",
+      "elapsed_s": 16.57,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6528025119129671
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4427145880843521
+        }
+      ]
+    },
+    "morgan_chemberta_concat_2935": {
+      "sha256": "b5cd5f73e1a084d09125410a6291d8e8ae5942cd71d1d02718a63ba4c73f2828",
+      "elapsed_s": 14.66,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6685026793851765
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.45419799898742536
+        }
+      ]
+    },
+    "morgan_chemberta_gate_2931": {
+      "sha256": "a1b0ec2551bdbc8323c9c1a9b1d8f5cb83a30fd5a01c4e64fa1fe4c13a8031fa",
+      "elapsed_s": 8.47,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6540572771785456
+        }
+      ]
+    },
+    "morgan_chemberta_gate_2932": {
+      "sha256": "315c6567e658793375d8277eb57d04fca28cb911b387b18eb5edd5c8a1ad5f88",
+      "elapsed_s": 8.14,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6525483620822976
+        }
+      ]
+    },
+    "morgan_chemberta_gate_2933": {
+      "sha256": "aaafc92b87024d26413279a5cb5d4c31d31c3a2a5741ba49d1e2a69100648fa9",
+      "elapsed_s": 8.24,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.670341305229642
+        }
+      ]
+    },
+    "morgan_chemberta_gate_2934": {
+      "sha256": "b4ba536d260565c7dcc019bfd8215560e0f5bde20749b0a16ccdb1fd3daddc06",
+      "elapsed_s": 8.04,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6642090224344795
+        }
+      ]
+    },
+    "morgan_chemberta_gate_2935": {
+      "sha256": "95a4f0242e3e3f8ba4a9583d015a6bf58dfc7cae271553758433f71ae69eae0e",
+      "elapsed_s": 9.15,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6667549539049831
+        }
+      ]
+    }
+  },
+  "resume_count": 1
+}
