@@ -1,0 +1,175 @@
+{
+  "status": "PREDICTIONS_FROZEN_UNSCORED",
+  "split": "lofo_GPCR",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "anchor_unit": "unique compound-protein pairs",
+  "anchors": 256,
+  "validation_selected": true,
+  "test_labels_loaded": false,
+  "models": {
+    "compound_only": {
+      "Kd_11": {
+        "alpha": 1.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "3dddc3e973aa74293ddd5481a61c1fdd9b49d2d4659619f15833c0294b07d9d1"
+      },
+      "Ki_11": {
+        "alpha": 1.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "6faed910bd282cae27ffb663faec3bc7875f36cdd14511e42073da8cc31e18f5"
+      },
+      "Kd_22": {
+        "alpha": 1.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "a8d0ed780d55b88e9bcfef5dfc0eedd21271f07fdb05bdfa9906f751d956e330"
+      },
+      "Ki_22": {
+        "alpha": 1.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "ac5fae5f03262b37c972fe460f4206c9003998f97604665d9e58b2d825be11d0"
+      },
+      "Kd_33": {
+        "alpha": 1.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "fef1f9489569abfa041db7401cc66b16eae2ca0bfd1a51d762796da9083366c3"
+      },
+      "Ki_33": {
+        "alpha": 1.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "76d5a0fc4491bd1592051aed041c9463bef73046a22474ea2de52bf76943750e"
+      },
+      "Kd_44": {
+        "alpha": 1.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "c0a98b35b427f6035bb4f1dc9cf3087d39098095429fcacd5142027fe6509115"
+      },
+      "Ki_44": {
+        "alpha": 1.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "3f881ff98bd1d22720f2096676fe37ca4699371a328801f9c18febdffc6c4ab5"
+      },
+      "Kd_55": {
+        "alpha": 1.0,
+        "lambda": 10.0,
+        "anchor_pair_ids_sha256": "36763eda0d073f3e9c7126b189d1d2e7c2bb21df3416913c09558eedf63dbd70"
+      },
+      "Ki_55": {
+        "alpha": 1.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "d4df79684b274cc9658688761296d8c7d0a5b8ef45f55b2feaa6cb4c95fac5de"
+      }
+    },
+    "protein_product": {
+      "Kd_11": {
+        "alpha": 0.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "3dddc3e973aa74293ddd5481a61c1fdd9b49d2d4659619f15833c0294b07d9d1"
+      },
+      "Ki_11": {
+        "alpha": 0.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "6faed910bd282cae27ffb663faec3bc7875f36cdd14511e42073da8cc31e18f5"
+      },
+      "Kd_22": {
+        "alpha": 0.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "a8d0ed780d55b88e9bcfef5dfc0eedd21271f07fdb05bdfa9906f751d956e330"
+      },
+      "Ki_22": {
+        "alpha": 0.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "ac5fae5f03262b37c972fe460f4206c9003998f97604665d9e58b2d825be11d0"
+      },
+      "Kd_33": {
+        "alpha": 0.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "fef1f9489569abfa041db7401cc66b16eae2ca0bfd1a51d762796da9083366c3"
+      },
+      "Ki_33": {
+        "alpha": 0.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "76d5a0fc4491bd1592051aed041c9463bef73046a22474ea2de52bf76943750e"
+      },
+      "Kd_44": {
+        "alpha": 0.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "c0a98b35b427f6035bb4f1dc9cf3087d39098095429fcacd5142027fe6509115"
+      },
+      "Ki_44": {
+        "alpha": 0.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "3f881ff98bd1d22720f2096676fe37ca4699371a328801f9c18febdffc6c4ab5"
+      },
+      "Kd_55": {
+        "alpha": 0.0,
+        "lambda": 10.0,
+        "anchor_pair_ids_sha256": "36763eda0d073f3e9c7126b189d1d2e7c2bb21df3416913c09558eedf63dbd70"
+      },
+      "Ki_55": {
+        "alpha": 0.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "d4df79684b274cc9658688761296d8c7d0a5b8ef45f55b2feaa6cb4c95fac5de"
+      }
+    },
+    "blend_selected": {
+      "Kd_11": {
+        "alpha": 0.75,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "3dddc3e973aa74293ddd5481a61c1fdd9b49d2d4659619f15833c0294b07d9d1"
+      },
+      "Ki_11": {
+        "alpha": 0.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "6faed910bd282cae27ffb663faec3bc7875f36cdd14511e42073da8cc31e18f5"
+      },
+      "Kd_22": {
+        "alpha": 0.75,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "a8d0ed780d55b88e9bcfef5dfc0eedd21271f07fdb05bdfa9906f751d956e330"
+      },
+      "Ki_22": {
+        "alpha": 0.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "ac5fae5f03262b37c972fe460f4206c9003998f97604665d9e58b2d825be11d0"
+      },
+      "Kd_33": {
+        "alpha": 1.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "fef1f9489569abfa041db7401cc66b16eae2ca0bfd1a51d762796da9083366c3"
+      },
+      "Ki_33": {
+        "alpha": 0.75,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "76d5a0fc4491bd1592051aed041c9463bef73046a22474ea2de52bf76943750e"
+      },
+      "Kd_44": {
+        "alpha": 0.0,
+        "lambda": 1.0,
+        "anchor_pair_ids_sha256": "c0a98b35b427f6035bb4f1dc9cf3087d39098095429fcacd5142027fe6509115"
+      },
+      "Ki_44": {
+        "alpha": 0.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "3f881ff98bd1d22720f2096676fe37ca4699371a328801f9c18febdffc6c4ab5"
+      },
+      "Kd_55": {
+        "alpha": 0.5,
+        "lambda": 10.0,
+        "anchor_pair_ids_sha256": "36763eda0d073f3e9c7126b189d1d2e7c2bb21df3416913c09558eedf63dbd70"
+      },
+      "Ki_55": {
+        "alpha": 0.0,
+        "lambda": 0.1,
+        "anchor_pair_ids_sha256": "d4df79684b274cc9658688761296d8c7d0a5b8ef45f55b2feaa6cb4c95fac5de"
+      }
+    }
+  },
+  "input_lock_sha256": "7bc345a2aa356ab3b901943f8a4252282e133d829d5bd1fbeae011c2ebe1c1b2",
+  "prediction_sha256": "b290b3b371b0064a9d3d2928a78d8afca18ed59093d908b1d94ee5d269444458"
+}

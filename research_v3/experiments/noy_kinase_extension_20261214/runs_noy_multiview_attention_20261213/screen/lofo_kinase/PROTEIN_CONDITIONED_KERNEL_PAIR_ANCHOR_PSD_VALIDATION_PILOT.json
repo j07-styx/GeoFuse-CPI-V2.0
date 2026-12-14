@@ -1,0 +1,97 @@
+{
+  "status": "VALIDATION_ONLY_PSD_PROTEIN_CONDITIONED_KERNEL_PILOT",
+  "test_labels_accessed": false,
+  "split": "lofo_kinase",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "lambda_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "anchor_count": 256,
+  "kernel": "chemical generalized Tanimoto multiplied by PSD-shifted ESM2 protein cosine (1+cosine)/2",
+  "endpoints": {
+    "Kd": {
+      "compound_only": {
+        "validation_target_macro_RMSE_mean": 1.3794519949896915,
+        "sd_across_anchor_seeds": 0.015547286723243604,
+        "per_seed": [
+          1.3712799243419962,
+          1.3606385870915567,
+          1.3987076541493795,
+          1.3918459720075407,
+          1.374787837357984
+        ],
+        "selected_lambda": [
+          10.0,
+          1.0,
+          10.0,
+          1.0,
+          10.0
+        ]
+      },
+      "protein_conditioned": {
+        "validation_target_macro_RMSE_mean": 1.3514555003052497,
+        "sd_across_anchor_seeds": 0.0177236145520806,
+        "per_seed": [
+          1.341104528524077,
+          1.3293127370119715,
+          1.376431017009435,
+          1.3570885398137373,
+          1.3533406791670273
+        ],
+        "selected_lambda": [
+          1.0,
+          1.0,
+          1.0,
+          0.1,
+          1.0
+        ]
+      }
+    },
+    "Ki": {
+      "compound_only": {
+        "validation_target_macro_RMSE_mean": 1.4678997596936632,
+        "sd_across_anchor_seeds": 0.009719492694568312,
+        "per_seed": [
+          1.4553949424835564,
+          1.4680792337008906,
+          1.4631498364308524,
+          1.4712833966545906,
+          1.4815913891984251
+        ],
+        "selected_lambda": [
+          0.1,
+          1.0,
+          0.1,
+          1.0,
+          1.0
+        ]
+      },
+      "protein_conditioned": {
+        "validation_target_macro_RMSE_mean": 1.4568154879459159,
+        "sd_across_anchor_seeds": 0.010022567921472565,
+        "per_seed": [
+          1.4481486730819078,
+          1.4455695052607975,
+          1.4587962101510736,
+          1.4615673388045136,
+          1.4699957124312875
+        ],
+        "selected_lambda": [
+          0.1,
+          0.1,
+          1.0,
+          10.0,
+          1.0
+        ]
+      }
+    }
+  }
+}

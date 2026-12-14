@@ -1,0 +1,8 @@
+{
+  "test_pairs": 20253,
+  "pairs_sharing_train_scaffold": 5509,
+  "fraction": 0.2720090850738162,
+  "pairs_without_train_scaffold": 14744,
+  "fraction_without_train_scaffold": 0.7279909149261838,
+  "interpretation": "Held-family protein split is not fully chemical-scaffold-disjoint."
+}

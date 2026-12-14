@@ -1,0 +1,298 @@
+{
+  "status": "LABEL_FREE_DEVELOPMENT_MANIFEST_READY",
+  "not_confirmation": true,
+  "original_manifest_sha256": "fa2cbe7b122004875edba2795ac5036292a9a99aadffefb5b76ad7be3226e361",
+  "row_groups_sha256": "8f2b0386029b3f98a1c93adfd1cd1e84b93bec4ebf302fc604de7b629d0260e5",
+  "external_prediction_manifest_sha256": "af18780dede80d7974564725b7727547faeac9a7add741bc6babd678332414ef",
+  "excluded_reserve_cluster_pairs": 5286,
+  "excluded_scored_external_pairs": 43162,
+  "excluded_total_unique_pairs": 48448,
+  "splits": {
+    "lofo_GPCR": {
+      "original_hash": "bbd65dd8837ddf3b2f18fe448543e751a878051ef43843d93d48daad19d890bf",
+      "new_hash": "b334d2092cfc0f43f827755a02c16e524a35210386cdc8e24350478cae3c0ca0",
+      "counts": {
+        "train_pair_id": 89549,
+        "val_pair_id": 18665,
+        "test_pair_id": 63889
+      },
+      "original_test_families": {
+        "GPCR": 100779
+      },
+      "test_families_after_exclusion": {
+        "GPCR": 63889
+      },
+      "role_endpoint_counts": {
+        "train_pair_id": {
+          "Kd": {
+            "pairs": 18328,
+            "homology_clusters": 263,
+            "family_count": 4
+          },
+          "Ki": {
+            "pairs": 71221,
+            "homology_clusters": 336,
+            "family_count": 5
+          }
+        },
+        "val_pair_id": {
+          "Kd": {
+            "pairs": 2856,
+            "homology_clusters": 121,
+            "family_count": 5
+          },
+          "Ki": {
+            "pairs": 15809,
+            "homology_clusters": 118,
+            "family_count": 5
+          }
+        },
+        "test_pair_id": {
+          "Kd": {
+            "pairs": 927,
+            "homology_clusters": 7,
+            "family_count": 1
+          },
+          "Ki": {
+            "pairs": 62962,
+            "homology_clusters": 11,
+            "family_count": 1
+          }
+        }
+      },
+      "role_pair_overlap": 0,
+      "homology_cluster_overlap": 0,
+      "excluded_external_pairs": true,
+      "excluded_reserved_clusters": true
+    },
+    "lofo_protease": {
+      "original_hash": "fa895067d4248b92cde987e48a507e175e858cde01d543857bf08ccb63282873",
+      "new_hash": "291e02f658e5f030a094d273606d7abaae16b1026b8bc95eb14ca1dc8e956594",
+      "counts": {
+        "train_pair_id": 119514,
+        "val_pair_id": 30754,
+        "test_pair_id": 21834
+      },
+      "original_test_families": {
+        "protease": 25555
+      },
+      "test_families_after_exclusion": {
+        "protease": 21834
+      },
+      "role_endpoint_counts": {
+        "train_pair_id": {
+          "Kd": {
+            "pairs": 18563,
+            "homology_clusters": 321,
+            "family_count": 5
+          },
+          "Ki": {
+            "pairs": 100951,
+            "homology_clusters": 437,
+            "family_count": 5
+          }
+        },
+        "val_pair_id": {
+          "Kd": {
+            "pairs": 3194,
+            "homology_clusters": 54,
+            "family_count": 2
+          },
+          "Ki": {
+            "pairs": 27560,
+            "homology_clusters": 1,
+            "family_count": 1
+          }
+        },
+        "test_pair_id": {
+          "Kd": {
+            "pairs": 353,
+            "homology_clusters": 15,
+            "family_count": 1
+          },
+          "Ki": {
+            "pairs": 21481,
+            "homology_clusters": 27,
+            "family_count": 1
+          }
+        }
+      },
+      "role_pair_overlap": 0,
+      "homology_cluster_overlap": 0,
+      "excluded_external_pairs": true,
+      "excluded_reserved_clusters": true
+    },
+    "lofo_ion_channel": {
+      "original_hash": "29e5ca230f546557fafc5f58d5d50b541e029fdaf026cfbb137b099047c432cd",
+      "new_hash": "3df72f0ea5263f56b474f288ceeb228a66cfdae029788402e28a9700de4247b5",
+      "counts": {
+        "train_pair_id": 138805,
+        "val_pair_id": 30761,
+        "test_pair_id": 2535
+      },
+      "original_test_families": {
+        "ion_channel": 4337
+      },
+      "test_families_after_exclusion": {
+        "ion_channel": 2535
+      },
+      "role_endpoint_counts": {
+        "train_pair_id": {
+          "Kd": {
+            "pairs": 18785,
+            "homology_clusters": 327,
+            "family_count": 5
+          },
+          "Ki": {
+            "pairs": 120020,
+            "homology_clusters": 446,
+            "family_count": 5
+          }
+        },
+        "val_pair_id": {
+          "Kd": {
+            "pairs": 3195,
+            "homology_clusters": 53,
+            "family_count": 2
+          },
+          "Ki": {
+            "pairs": 27566,
+            "homology_clusters": 5,
+            "family_count": 1
+          }
+        },
+        "test_pair_id": {
+          "Kd": {
+            "pairs": 129,
+            "homology_clusters": 10,
+            "family_count": 1
+          },
+          "Ki": {
+            "pairs": 2406,
+            "homology_clusters": 14,
+            "family_count": 1
+          }
+        }
+      },
+      "role_pair_overlap": 0,
+      "homology_cluster_overlap": 0,
+      "excluded_external_pairs": true,
+      "excluded_reserved_clusters": true
+    },
+    "lofo_transporter": {
+      "original_hash": "93ab5e85b677f4c24d8dea87763abe04a692194dd2b941d9ce4cdabb754c193d",
+      "new_hash": "3ef578143e1038904311b53ca2d4c2ea8463f4d6d015fb6a4b190ce5a3d8ab8a",
+      "counts": {
+        "train_pair_id": 141223,
+        "val_pair_id": 30853,
+        "test_pair_id": 27
+      },
+      "original_test_families": {
+        "transporter": 776
+      },
+      "test_families_after_exclusion": {
+        "transporter": 27
+      },
+      "role_endpoint_counts": {
+        "train_pair_id": {
+          "Kd": {
+            "pairs": 18846,
+            "homology_clusters": 333,
+            "family_count": 5
+          },
+          "Ki": {
+            "pairs": 122377,
+            "homology_clusters": 451,
+            "family_count": 5
+          }
+        },
+        "val_pair_id": {
+          "Kd": {
+            "pairs": 3256,
+            "homology_clusters": 57,
+            "family_count": 2
+          },
+          "Ki": {
+            "pairs": 27597,
+            "homology_clusters": 10,
+            "family_count": 2
+          }
+        },
+        "test_pair_id": {
+          "Kd": {
+            "pairs": 9,
+            "homology_clusters": 1,
+            "family_count": 1
+          },
+          "Ki": {
+            "pairs": 18,
+            "homology_clusters": 4,
+            "family_count": 1
+          }
+        }
+      },
+      "role_pair_overlap": 0,
+      "homology_cluster_overlap": 0,
+      "excluded_external_pairs": true,
+      "excluded_reserved_clusters": true
+    },
+    "lofo_kinase": {
+      "original_hash": "f2fa1ddf9b1764627832d1c012ee48b10cb29a3f4d3ee185e9025c5115340c0f",
+      "new_hash": "ae43ae5ed563bc404a88517ae5da54b965eb321b2d44cd3ba805531386e7d269",
+      "counts": {
+        "train_pair_id": 132322,
+        "val_pair_id": 18038,
+        "test_pair_id": 20253
+      },
+      "original_test_families": {
+        "kinase": 20253
+      },
+      "test_families_after_exclusion": {
+        "kinase": 20253
+      },
+      "role_endpoint_counts": {
+        "train_pair_id": {
+          "Kd": {
+            "pairs": 8108,
+            "homology_clusters": 246,
+            "family_count": 4
+          },
+          "Ki": {
+            "pairs": 124214,
+            "homology_clusters": 292,
+            "family_count": 5
+          }
+        },
+        "val_pair_id": {
+          "Kd": {
+            "pairs": 1789,
+            "homology_clusters": 97,
+            "family_count": 5
+          },
+          "Ki": {
+            "pairs": 16249,
+            "homology_clusters": 148,
+            "family_count": 5
+          }
+        },
+        "test_pair_id": {
+          "Kd": {
+            "pairs": 11531,
+            "homology_clusters": 48,
+            "family_count": 1
+          },
+          "Ki": {
+            "pairs": 8722,
+            "homology_clusters": 25,
+            "family_count": 1
+          }
+        }
+      },
+      "role_pair_overlap": 0,
+      "homology_cluster_overlap": 0,
+      "excluded_external_pairs": true,
+      "excluded_reserved_clusters": true
+    }
+  },
+  "claim_limit": "Development-only: LOFO outcomes previously inspected. Final reserved file and raw labels not opened by this script; source-table parsing limitation from historical scorer remains."
+}

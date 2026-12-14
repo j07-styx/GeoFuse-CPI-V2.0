@@ -1,0 +1,13 @@
+{
+  "status": "PREDICTIONS_FROZEN_UNSCORED",
+  "freeze_sha256": "93a6d4c45d8ad2c604d33c7f5405267c87a94468a7b61b72b91bcaa82b8271ca",
+  "test_labels_loaded": false,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "split": "lofo_kinase"
+}

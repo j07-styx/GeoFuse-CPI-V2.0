@@ -1,0 +1,48 @@
+{
+  "arm": "pair_rank",
+  "seed": 33,
+  "lr": 0.001,
+  "rank_weight": 0.1,
+  "best_validation_target_macro": 1.4377362551285233,
+  "best_epoch": 1,
+  "parameters": 462802,
+  "history": [
+    {
+      "epoch": 1,
+      "mse": 0.5129815431741568,
+      "rank": 0.5942673176527024,
+      "validation_target_macro": 1.4377362551285233
+    },
+    {
+      "epoch": 2,
+      "mse": 0.29358748633127946,
+      "rank": 0.5169568098508395,
+      "validation_target_macro": 1.4587597310055576
+    },
+    {
+      "epoch": 3,
+      "mse": 0.22960327084247883,
+      "rank": 0.4973353942999473,
+      "validation_target_macro": 1.4936333588240536
+    },
+    {
+      "epoch": 4,
+      "mse": 0.19523119502342665,
+      "rank": 0.4813093559100078,
+      "validation_target_macro": 1.5004336838557988
+    },
+    {
+      "epoch": 5,
+      "mse": 0.17355418102099346,
+      "rank": 0.4770138045916191,
+      "validation_target_macro": 1.4978126790443442
+    },
+    {
+      "epoch": 6,
+      "mse": 0.1593613577576784,
+      "rank": 0.466910538994349,
+      "validation_target_macro": 1.5042057646766156
+    }
+  ],
+  "checkpoint_sha256": "b49ace58f18de747feae626b88052e1e51d0c69d97199751213e39b0c29f4753"
+}

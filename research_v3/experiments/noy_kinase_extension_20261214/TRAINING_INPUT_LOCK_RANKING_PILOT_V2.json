@@ -1,0 +1,73 @@
+{
+  "status": "INPUTS_HASH_LOCKED",
+  "files": {
+    "E:\\research work\\GeoFuse-CPI-V2.0-audit\\experiments\\family_generalization_20261128\\BINDINGDB_HUMAN_KDKI_PAIR_AGGREGATES_CONSTRUCT_SPECIFIC_V2.csv.gz": "76f3645cabdd54a071788209bb395588b96d669303826b198306f7d77a1e5457",
+    "E:\\research work\\GeoFuse-CPI-V2.0-audit\\experiments\\family_generalization_20261128\\splits_homology_curated_v7\\MANIFEST.json": "fa2cbe7b122004875edba2795ac5036292a9a99aadffefb5b76ad7be3226e361",
+    "E:\\research work\\GeoFuse-CPI-V2.0-audit\\experiments\\family_generalization_20261128\\splits_homology_curated_v7\\row_groups.csv.gz": "8f2b0386029b3f98a1c93adfd1cd1e84b93bec4ebf302fc604de7b629d0260e5",
+    "E:\\research work\\GeoFuse-CPI-V2.0-audit\\experiments\\bindingdb_v2_frozen_lofo_20261129\\PREDICTIONS_NOY.csv": "af18780dede80d7974564725b7727547faeac9a7add741bc6babd678332414ef",
+    "E:\\research work\\GeoFuse-CPI-V2.0-audit\\models\\v2.0\\GEOFUSE_CPI_V2.pt": "b30fd7f5054ea6352d53c2dc854ce0af9cd7d163970c5c4b4b0b7591772d97f4",
+    "E:\\research work\\GeoFuse-CPI-V2.0-audit\\models\\v2.0\\TRAIN_ANCHORS_NO_Y.npz": "42ddd4d3af1f00f15bf96985adaaa15b821fb67fe6a5f2fddf3fa796a4773769",
+    "E:\\research work\\GeoFuse-CPI-V2.0-audit\\experiments\\family_generalization_20261128\\BINDINGDB_ESM2_650M_LAYER33_EMBEDDINGS_GPU_V2.npz": "bd9655e996ed6cbffb2e1ee6e1ab977994c9b4422719c1bcd6a30b8fb3b991f2",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\features\\approved_noy_fingerprints_20261213\\MANIFEST.json": "b4bf5e1a237e10935b73eed75d7a0d36403122ce56c4452da2e916d2bd10e0a2",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\features\\approved_noy_fingerprints_20261213\\smiles_index.csv.gz": "70b66040c0fb343a4272defcf50a65fcbdc170c77d4fba09eab751576f23913b",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\features\\approved_noy_fingerprints_20261213\\morgan_binary_2048.npy": "f5bcd594f34ebb8a41c881ed57ca0a6f7dedb22c34861327ff15d2d9f08ba98b",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\features\\approved_noy_fingerprints_20261213\\fcfp_count_2048.npy": "1cb4b100615a1999184fc1f7a589fc72b99931a00547fb9728443ea75dd63fa1",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\experiments\\noy_kinase_extension_20261214\\MANIFEST_NOY.json": "b64acebf3b723ecd8cf8e922eee0f98c7f62421480b0e7031d0110e5dd353d14",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\experiments\\noy_kinase_extension_20261214\\lofo_protease_development_only_NOY.npz": "291e02f658e5f030a094d273606d7abaae16b1026b8bc95eb14ca1dc8e956594",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\experiments\\noy_kinase_extension_20261214\\lofo_GPCR_development_only_NOY.npz": "b334d2092cfc0f43f827755a02c16e524a35210386cdc8e24350478cae3c0ca0",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\experiments\\noy_kinase_extension_20261214\\lofo_ion_channel_development_only_NOY.npz": "3df72f0ea5263f56b474f288ceeb228a66cfdae029788402e28a9700de4247b5",
+    "E:\\research work\\GeoFuse-CPI-V3.0\\research_v3\\experiments\\noy_kinase_extension_20261214\\lofo_kinase_development_only_NOY.npz": "ae43ae5ed563bc404a88517ae5da54b965eb321b2d44cd3ba805531386e7d269"
+  },
+  "code_sha256": "da19577d10cee115e757b499499872b3f3e8e0069b8648827ca88b2e8ae2bf2a",
+  "configs": {
+    "pair_mse": [
+      [
+        0.001,
+        0
+      ],
+      [
+        0.0005,
+        0
+      ]
+    ],
+    "pair_rank": [
+      [
+        0.001,
+        0.1
+      ],
+      [
+        0.001,
+        0.3
+      ]
+    ],
+    "multiview_attention": [
+      [
+        0.001,
+        0.1
+      ],
+      [
+        0.001,
+        0.3
+      ]
+    ]
+  },
+  "epochs": 20,
+  "batch": 1024,
+  "rank_pairs": 128,
+  "anchors": 256,
+  "ridge": [
+    0.1,
+    1.0
+  ],
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "primary_min_pairs": 50,
+  "primary_min_clusters": 5,
+  "selection": "mean endpoint-specific target-macro RMSE on validation only; early stopping patience 5 (strict improvement 1e-5).",
+  "bootstrap": "paired hierarchical 5000 reps; report individual 95% intervals; confirmatory co-primary stratum-macro RMSE and ranking gates require both intervals favorable; no independent confirmation claim."
+}

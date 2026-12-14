@@ -1,0 +1,225 @@
+{
+  "status": "DESIGN_SUPPORT_AUDIT",
+  "families": {
+    "lofo_GPCR": {
+      "train": {
+        "Kd": {
+          "pairs": 18328,
+          "homology_clusters": 263,
+          "family_count": 4,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 71221,
+          "homology_clusters": 336,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      },
+      "val": {
+        "Kd": {
+          "pairs": 2856,
+          "homology_clusters": 121,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 15809,
+          "homology_clusters": 118,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      },
+      "test": {
+        "Kd": {
+          "pairs": 927,
+          "homology_clusters": 7,
+          "family_count": 1,
+          "support_flag": "LOW_CLUSTER_SUPPORT"
+        },
+        "Ki": {
+          "pairs": 62962,
+          "homology_clusters": 11,
+          "family_count": 1,
+          "support_flag": "LIMITED_CLUSTER_SUPPORT"
+        }
+      }
+    },
+    "lofo_protease": {
+      "train": {
+        "Kd": {
+          "pairs": 18563,
+          "homology_clusters": 321,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 100951,
+          "homology_clusters": 437,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      },
+      "val": {
+        "Kd": {
+          "pairs": 3194,
+          "homology_clusters": 54,
+          "family_count": 2,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 27560,
+          "homology_clusters": 1,
+          "family_count": 1,
+          "support_flag": "LOW_CLUSTER_SUPPORT"
+        }
+      },
+      "test": {
+        "Kd": {
+          "pairs": 353,
+          "homology_clusters": 15,
+          "family_count": 1,
+          "support_flag": "LIMITED_CLUSTER_SUPPORT"
+        },
+        "Ki": {
+          "pairs": 21481,
+          "homology_clusters": 27,
+          "family_count": 1,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      }
+    },
+    "lofo_ion_channel": {
+      "train": {
+        "Kd": {
+          "pairs": 18785,
+          "homology_clusters": 327,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 120020,
+          "homology_clusters": 446,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      },
+      "val": {
+        "Kd": {
+          "pairs": 3195,
+          "homology_clusters": 53,
+          "family_count": 2,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 27566,
+          "homology_clusters": 5,
+          "family_count": 1,
+          "support_flag": "LOW_CLUSTER_SUPPORT"
+        }
+      },
+      "test": {
+        "Kd": {
+          "pairs": 129,
+          "homology_clusters": 10,
+          "family_count": 1,
+          "support_flag": "LIMITED_CLUSTER_SUPPORT"
+        },
+        "Ki": {
+          "pairs": 2406,
+          "homology_clusters": 14,
+          "family_count": 1,
+          "support_flag": "LIMITED_CLUSTER_SUPPORT"
+        }
+      }
+    },
+    "lofo_transporter": {
+      "train": {
+        "Kd": {
+          "pairs": 18846,
+          "homology_clusters": 333,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 122377,
+          "homology_clusters": 451,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      },
+      "val": {
+        "Kd": {
+          "pairs": 3256,
+          "homology_clusters": 57,
+          "family_count": 2,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 27597,
+          "homology_clusters": 10,
+          "family_count": 2,
+          "support_flag": "LIMITED_CLUSTER_SUPPORT"
+        }
+      },
+      "test": {
+        "Kd": {
+          "pairs": 9,
+          "homology_clusters": 1,
+          "family_count": 1,
+          "support_flag": "LOW_CLUSTER_SUPPORT"
+        },
+        "Ki": {
+          "pairs": 18,
+          "homology_clusters": 4,
+          "family_count": 1,
+          "support_flag": "LOW_CLUSTER_SUPPORT"
+        }
+      }
+    },
+    "lofo_kinase": {
+      "train": {
+        "Kd": {
+          "pairs": 8108,
+          "homology_clusters": 246,
+          "family_count": 4,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 124214,
+          "homology_clusters": 292,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      },
+      "val": {
+        "Kd": {
+          "pairs": 1789,
+          "homology_clusters": 97,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 16249,
+          "homology_clusters": 148,
+          "family_count": 5,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      },
+      "test": {
+        "Kd": {
+          "pairs": 11531,
+          "homology_clusters": 48,
+          "family_count": 1,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        },
+        "Ki": {
+          "pairs": 8722,
+          "homology_clusters": 25,
+          "family_count": 1,
+          "support_flag": "ADEQUATE_FOR_DESCRIPTIVE_ANALYSIS"
+        }
+      }
+    }
+  }
+}

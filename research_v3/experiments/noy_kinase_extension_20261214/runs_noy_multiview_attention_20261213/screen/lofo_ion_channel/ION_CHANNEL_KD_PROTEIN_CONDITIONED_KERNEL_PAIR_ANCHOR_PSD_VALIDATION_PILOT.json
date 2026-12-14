@@ -1,0 +1,59 @@
+{
+  "status": "VALIDATION_ONLY_PSD_PROTEIN_CONDITIONED_KERNEL_PILOT",
+  "test_labels_accessed": false,
+  "split": "lofo_ion_channel",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "lambda_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "anchor_count": 256,
+  "kernel": "chemical generalized Tanimoto multiplied by PSD-shifted ESM2 protein cosine (1+cosine)/2",
+  "endpoints": {
+    "Kd": {
+      "compound_only": {
+        "validation_target_macro_RMSE_mean": 1.3686805052203137,
+        "sd_across_anchor_seeds": 0.020916295052337112,
+        "per_seed": [
+          1.3452182954934122,
+          1.3850333597355922,
+          1.3690498780988303,
+          1.3933721325992927,
+          1.3507288601744416
+        ],
+        "selected_lambda": [
+          10.0,
+          0.1,
+          10.0,
+          10.0,
+          10.0
+        ]
+      },
+      "protein_conditioned": {
+        "validation_target_macro_RMSE_mean": 1.3689502542203082,
+        "sd_across_anchor_seeds": 0.019546798671545657,
+        "per_seed": [
+          1.3438742079185233,
+          1.3890059791485374,
+          1.3678846039672914,
+          1.3874466218142312,
+          1.356539858252958
+        ],
+        "selected_lambda": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ]
+      }
+    }
+  }
+}

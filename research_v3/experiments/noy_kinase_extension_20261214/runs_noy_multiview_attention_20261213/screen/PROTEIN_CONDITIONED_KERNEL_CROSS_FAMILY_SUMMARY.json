@@ -1,0 +1,119 @@
+{
+  "status": "VALIDATION_ONLY_CROSS_FAMILY_SUMMARY",
+  "kernel": "50:50 Morgan/FCFP generalized Tanimoto multiplied by PSD shifted ESM2 cosine (1+cos)/2",
+  "anchors": "256 unique compound-protein pairs per seed",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "heldout_labels_accessed": false,
+  "families": {
+    "kinase": {
+      "Kd": {
+        "compound_only_mean": 1.3794519949896915,
+        "protein_conditioned_mean": 1.3514555003052497,
+        "delta_conditioned_minus_compound": -0.027996494684441764,
+        "relative_improvement_percent": 2.0295374384993354,
+        "seed_deltas": [
+          -0.03017539581791917,
+          -0.031325850079585216,
+          -0.022276637139944544,
+          -0.03475743219380334,
+          -0.021447158190956772
+        ],
+        "seed_wins_conditioned": 5,
+        "anchor_seed_sd_compound": 0.015547286723243604,
+        "anchor_seed_sd_conditioned": 0.0177236145520806
+      },
+      "Ki": {
+        "compound_only_mean": 1.4678997596936632,
+        "protein_conditioned_mean": 1.4568154879459159,
+        "delta_conditioned_minus_compound": -0.011084271747747287,
+        "relative_improvement_percent": 0.7551109450457619,
+        "seed_deltas": [
+          -0.007246269401648631,
+          -0.022509728440093024,
+          -0.004353626279778755,
+          -0.009716057850077009,
+          -0.011595676767137686
+        ],
+        "seed_wins_conditioned": 5,
+        "anchor_seed_sd_compound": 0.009719492694568312,
+        "anchor_seed_sd_conditioned": 0.010022567921472565
+      }
+    },
+    "GPCR": {
+      "Kd": {
+        "compound_only_mean": 1.344877874832114,
+        "protein_conditioned_mean": 1.3443827229804202,
+        "delta_conditioned_minus_compound": -0.000495151851693798,
+        "relative_improvement_percent": 0.036817607082398444,
+        "seed_deltas": [
+          -0.0016910129666083407,
+          0.001438226744105986,
+          0.0008780858160666316,
+          -0.0031148501280398033,
+          1.3791276007868447e-05
+        ],
+        "seed_wins_conditioned": 2,
+        "anchor_seed_sd_compound": 0.016930110881334226,
+        "anchor_seed_sd_conditioned": 0.01855295878910694
+      },
+      "Ki": {
+        "compound_only_mean": 1.3928490988179327,
+        "protein_conditioned_mean": 1.3863480549824878,
+        "delta_conditioned_minus_compound": -0.00650104383544492,
+        "relative_improvement_percent": 0.46674430424388047,
+        "seed_deltas": [
+          -0.010729898149451467,
+          -0.008008624949968013,
+          0.0011207022813406464,
+          -0.011458908561905679,
+          -0.003428489797238976
+        ],
+        "seed_wins_conditioned": 4,
+        "anchor_seed_sd_compound": 0.007347805898223758,
+        "anchor_seed_sd_conditioned": 0.007499134547511737
+      }
+    },
+    "protease": {
+      "Kd": {
+        "compound_only_mean": 1.342377614511658,
+        "protein_conditioned_mean": 1.3475417401011396,
+        "delta_conditioned_minus_compound": 0.00516412558948165,
+        "relative_improvement_percent": -0.38469991853673013,
+        "seed_deltas": [
+          0.0015012402738801,
+          0.012563271372746598,
+          -0.0015393556761669203,
+          0.010360554294939428,
+          0.0029349176820083756
+        ],
+        "seed_wins_conditioned": 1,
+        "anchor_seed_sd_compound": 0.00863753875309392,
+        "anchor_seed_sd_conditioned": 0.009238466570272063
+      }
+    },
+    "ion_channel": {
+      "Kd": {
+        "compound_only_mean": 1.3686805052203137,
+        "protein_conditioned_mean": 1.3689502542203082,
+        "delta_conditioned_minus_compound": 0.0002697489999945457,
+        "relative_improvement_percent": -0.019708690155641896,
+        "seed_deltas": [
+          -0.001344087574888908,
+          0.003972619412945244,
+          -0.0011652741315388848,
+          -0.0059255107850615385,
+          0.005810998078516372
+        ],
+        "seed_wins_conditioned": 3,
+        "anchor_seed_sd_compound": 0.020916295052337112,
+        "anchor_seed_sd_conditioned": 0.019546798671545657
+      }
+    }
+  }
+}

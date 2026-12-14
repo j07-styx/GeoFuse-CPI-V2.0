@@ -1,0 +1,953 @@
+{
+  "status": "TRAIN_ONLY_HOMOLOGY_CV_SCAFFOLD_STRATIFIED",
+  "split": "lofo_kinase_train_partition",
+  "test_labels_accessed": false,
+  "validation_labels_accessed": false,
+  "folds": 3,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "anchors": 256,
+  "results": [
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5586830754134777,
+      "stratum_target_macro_RMSE": 1.6415969251033533,
+      "pairs": 343,
+      "targets": 80
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5586830754134777,
+      "stratum_target_macro_RMSE": 1.5423796789266755,
+      "pairs": 1245,
+      "targets": 126
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5354572923359444,
+      "stratum_target_macro_RMSE": 1.6310292858613427,
+      "pairs": 343,
+      "targets": 80
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5354572923359444,
+      "stratum_target_macro_RMSE": 1.5172737824052422,
+      "pairs": 1245,
+      "targets": 126
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5688484003437486,
+      "stratum_target_macro_RMSE": 1.670760423387502,
+      "pairs": 343,
+      "targets": 80
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5688484003437486,
+      "stratum_target_macro_RMSE": 1.5421475173674875,
+      "pairs": 1245,
+      "targets": 126
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5408761371422446,
+      "stratum_target_macro_RMSE": 1.6518597500414862,
+      "pairs": 343,
+      "targets": 80
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5408761371422446,
+      "stratum_target_macro_RMSE": 1.5142026532157336,
+      "pairs": 1245,
+      "targets": 126
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.57802239921104,
+      "stratum_target_macro_RMSE": 1.6799627095753173,
+      "pairs": 343,
+      "targets": 80
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.57802239921104,
+      "stratum_target_macro_RMSE": 1.5447055318472243,
+      "pairs": 1245,
+      "targets": 126
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.548973432956199,
+      "stratum_target_macro_RMSE": 1.661511972482693,
+      "pairs": 343,
+      "targets": 80
+    },
+    {
+      "fold": 0,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.548973432956199,
+      "stratum_target_macro_RMSE": 1.5156845589174006,
+      "pairs": 1245,
+      "targets": 126
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.446517840155284,
+      "stratum_target_macro_RMSE": 1.3787335834384877,
+      "pairs": 6757,
+      "targets": 177
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.446517840155284,
+      "stratum_target_macro_RMSE": 1.4376800974306523,
+      "pairs": 56802,
+      "targets": 190
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.427975983882965,
+      "stratum_target_macro_RMSE": 1.36114652126364,
+      "pairs": 6757,
+      "targets": 177
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.427975983882965,
+      "stratum_target_macro_RMSE": 1.4216498843290277,
+      "pairs": 56802,
+      "targets": 190
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.443757196280349,
+      "stratum_target_macro_RMSE": 1.378256737626657,
+      "pairs": 6757,
+      "targets": 177
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.443757196280349,
+      "stratum_target_macro_RMSE": 1.4341908751885764,
+      "pairs": 56802,
+      "targets": 190
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4390066324923732,
+      "stratum_target_macro_RMSE": 1.362712679795523,
+      "pairs": 6757,
+      "targets": 177
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4390066324923732,
+      "stratum_target_macro_RMSE": 1.429380402371344,
+      "pairs": 56802,
+      "targets": 190
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.450238421058477,
+      "stratum_target_macro_RMSE": 1.3861395693417309,
+      "pairs": 6757,
+      "targets": 177
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.450238421058477,
+      "stratum_target_macro_RMSE": 1.446360716711666,
+      "pairs": 56802,
+      "targets": 190
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.4358052944121937,
+      "stratum_target_macro_RMSE": 1.3702365374015422,
+      "pairs": 6757,
+      "targets": 177
+    },
+    {
+      "fold": 0,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.4358052944121937,
+      "stratum_target_macro_RMSE": 1.4334141129295264,
+      "pairs": 56802,
+      "targets": 190
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5839572929229269,
+      "stratum_target_macro_RMSE": 1.5256025379960771,
+      "pairs": 1426,
+      "targets": 82
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5839572929229269,
+      "stratum_target_macro_RMSE": 1.5911343880002902,
+      "pairs": 3131,
+      "targets": 107
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5915511354410279,
+      "stratum_target_macro_RMSE": 1.525868749101578,
+      "pairs": 1426,
+      "targets": 82
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5915511354410279,
+      "stratum_target_macro_RMSE": 1.6058738960668226,
+      "pairs": 3131,
+      "targets": 107
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.580119030314009,
+      "stratum_target_macro_RMSE": 1.5217016359037718,
+      "pairs": 1426,
+      "targets": 82
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.580119030314009,
+      "stratum_target_macro_RMSE": 1.5741235122374935,
+      "pairs": 3131,
+      "targets": 107
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5984732595723186,
+      "stratum_target_macro_RMSE": 1.5331528362698752,
+      "pairs": 1426,
+      "targets": 82
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5984732595723186,
+      "stratum_target_macro_RMSE": 1.601162557697732,
+      "pairs": 3131,
+      "targets": 107
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.6051183143531864,
+      "stratum_target_macro_RMSE": 1.554377321608979,
+      "pairs": 1426,
+      "targets": 82
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.6051183143531864,
+      "stratum_target_macro_RMSE": 1.6093053613982613,
+      "pairs": 3131,
+      "targets": 107
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.6155173237443081,
+      "stratum_target_macro_RMSE": 1.5608801999259572,
+      "pairs": 1426,
+      "targets": 82
+    },
+    {
+      "fold": 1,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.6155173237443081,
+      "stratum_target_macro_RMSE": 1.625465227195932,
+      "pairs": 3131,
+      "targets": 107
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.5247701339613982,
+      "stratum_target_macro_RMSE": 1.5378819876652459,
+      "pairs": 10595,
+      "targets": 134
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.5247701339613982,
+      "stratum_target_macro_RMSE": 1.5022969103612327,
+      "pairs": 23290,
+      "targets": 158
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.5017505553834734,
+      "stratum_target_macro_RMSE": 1.509835597710807,
+      "pairs": 10595,
+      "targets": 134
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.5017505553834734,
+      "stratum_target_macro_RMSE": 1.4872815362036576,
+      "pairs": 23290,
+      "targets": 158
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5239895946428765,
+      "stratum_target_macro_RMSE": 1.5406949489508475,
+      "pairs": 10595,
+      "targets": 134
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.5239895946428765,
+      "stratum_target_macro_RMSE": 1.502195861043071,
+      "pairs": 23290,
+      "targets": 158
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4909654031547943,
+      "stratum_target_macro_RMSE": 1.507524130021703,
+      "pairs": 10595,
+      "targets": 134
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4909654031547943,
+      "stratum_target_macro_RMSE": 1.4635694526607868,
+      "pairs": 23290,
+      "targets": 158
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.5258092171784754,
+      "stratum_target_macro_RMSE": 1.5160490784510086,
+      "pairs": 10595,
+      "targets": 134
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.5258092171784754,
+      "stratum_target_macro_RMSE": 1.499884148518679,
+      "pairs": 23290,
+      "targets": 158
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.5032725841302863,
+      "stratum_target_macro_RMSE": 1.4926166764440811,
+      "pairs": 10595,
+      "targets": 134
+    },
+    {
+      "fold": 1,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.5032725841302863,
+      "stratum_target_macro_RMSE": 1.4818975851872684,
+      "pairs": 23290,
+      "targets": 158
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.7102022962484968,
+      "stratum_target_macro_RMSE": 2.012595136976933,
+      "pairs": 542,
+      "targets": 75
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.7102022962484968,
+      "stratum_target_macro_RMSE": 1.5080198637669713,
+      "pairs": 1421,
+      "targets": 112
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.683555777580731,
+      "stratum_target_macro_RMSE": 1.989036508320956,
+      "pairs": 542,
+      "targets": 75
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.683555777580731,
+      "stratum_target_macro_RMSE": 1.4626674373277768,
+      "pairs": 1421,
+      "targets": 112
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.7156282074734674,
+      "stratum_target_macro_RMSE": 2.011465602479797,
+      "pairs": 542,
+      "targets": 75
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.7156282074734674,
+      "stratum_target_macro_RMSE": 1.52926437421374,
+      "pairs": 1421,
+      "targets": 112
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.69369769594634,
+      "stratum_target_macro_RMSE": 1.9813177024664272,
+      "pairs": 542,
+      "targets": 75
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.69369769594634,
+      "stratum_target_macro_RMSE": 1.4733017950261558,
+      "pairs": 1421,
+      "targets": 112
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.7226579322032416,
+      "stratum_target_macro_RMSE": 1.995564327413001,
+      "pairs": 542,
+      "targets": 75
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.7226579322032416,
+      "stratum_target_macro_RMSE": 1.504394961254844,
+      "pairs": 1421,
+      "targets": 112
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.7077822738348118,
+      "stratum_target_macro_RMSE": 1.9905311192970956,
+      "pairs": 542,
+      "targets": 75
+    },
+    {
+      "fold": 2,
+      "endpoint": "Kd",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.7077822738348118,
+      "stratum_target_macro_RMSE": 1.493415535483841,
+      "pairs": 1421,
+      "targets": 112
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4726125157057925,
+      "stratum_target_macro_RMSE": 1.4492640634915195,
+      "pairs": 5010,
+      "targets": 166
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4726125157057925,
+      "stratum_target_macro_RMSE": 1.4380239516250921,
+      "pairs": 21760,
+      "targets": 198
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.4765267397067425,
+      "stratum_target_macro_RMSE": 1.4383109762028468,
+      "pairs": 5010,
+      "targets": 166
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 11,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.4765267397067425,
+      "stratum_target_macro_RMSE": 1.4465670775912671,
+      "pairs": 21760,
+      "targets": 198
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4859833125345876,
+      "stratum_target_macro_RMSE": 1.4537779867372587,
+      "pairs": 5010,
+      "targets": 166
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 1.0,
+      "overall_validation_target_macro_RMSE": 1.4859833125345876,
+      "stratum_target_macro_RMSE": 1.4661598857169165,
+      "pairs": 21760,
+      "targets": 198
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.480382718875771,
+      "stratum_target_macro_RMSE": 1.4544600810612274,
+      "pairs": 5010,
+      "targets": 166
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 22,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 10.0,
+      "overall_validation_target_macro_RMSE": 1.480382718875771,
+      "stratum_target_macro_RMSE": 1.45599590982279,
+      "pairs": 21760,
+      "targets": 198
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "shared",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.4710904515804863,
+      "stratum_target_macro_RMSE": 1.435389262666185,
+      "pairs": 5010,
+      "targets": 166
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "compound_only",
+      "stratum": "novel",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.4710904515804863,
+      "stratum_target_macro_RMSE": 1.4537090782497564,
+      "pairs": 21760,
+      "targets": 198
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "shared",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.475200878095887,
+      "stratum_target_macro_RMSE": 1.4347248882819805,
+      "pairs": 5010,
+      "targets": 166
+    },
+    {
+      "fold": 2,
+      "endpoint": "Ki",
+      "seed": 33,
+      "model": "protein_product",
+      "stratum": "novel",
+      "selected_lambda": 0.1,
+      "overall_validation_target_macro_RMSE": 1.475200878095887,
+      "stratum_target_macro_RMSE": 1.4608474837040706,
+      "pairs": 21760,
+      "targets": 198
+    }
+  ],
+  "summary": {
+    "Kd": {
+      "shared": {
+        "models": {
+          "compound_only": {
+            "mean": 1.734847402271637,
+            "sd": 0.21190618522211035,
+            "n": 9
+          },
+          "protein_product": {
+            "mean": 1.7250209026408236,
+            "sd": 0.20233803174287449,
+            "n": 9
+          }
+        },
+        "paired_delta_mean": -0.009826499630813378,
+        "wins_product": 6,
+        "n": 9
+      },
+      "novel": {
+        "models": {
+          "compound_only": {
+            "mean": 1.549497243223665,
+            "sd": 0.03572238876677659,
+            "n": 9
+          },
+          "protein_product": {
+            "mean": 1.534338604815182,
+            "sd": 0.060692240052386395,
+            "n": 9
+          }
+        },
+        "paired_delta_mean": -0.015158638408483416,
+        "wins_product": 6,
+        "n": 9
+      }
+    },
+    "Ki": {
+      "shared": {
+        "models": {
+          "compound_only": {
+            "mean": 1.4529096909298822,
+            "sd": 0.06592376509534503,
+            "n": 9
+          },
+          "protein_product": {
+            "mean": 1.436840898687039,
+            "sd": 0.0606353129673092,
+            "n": 9
+          }
+        },
+        "paired_delta_mean": -0.0160687922428433,
+        "wins_product": 8,
+        "n": 9
+      },
+      "novel": {
+        "models": {
+          "compound_only": {
+            "mean": 1.4645001694272937,
+            "sd": 0.02934447671200006,
+            "n": 9
+          },
+          "protein_product": {
+            "mean": 1.4534003827555262,
+            "sd": 0.022794812486773855,
+            "n": 9
+          }
+        },
+        "paired_delta_mean": -0.011099786671767106,
+        "wins_product": 7,
+        "n": 9
+      }
+    }
+  }
+}

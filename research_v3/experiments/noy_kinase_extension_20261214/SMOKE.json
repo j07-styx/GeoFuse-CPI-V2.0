@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "training_rows_only": 4096,
+  "held_family_labels_loaded": false,
+  "reserved_file_opened": false,
+  "rank_pairs": 64,
+  "eligible_rank_groups": {
+    "0": 181,
+    "1": 245
+  },
+  "arms": {
+    "pair_mse": {
+      "finite_gradient": true,
+      "mse": 1.2014286518096924,
+      "rank": 0.6935836672782898,
+      "gradient_norm": 2.012831211090088
+    },
+    "pair_rank": {
+      "finite_gradient": true,
+      "mse": 1.2014286518096924,
+      "rank": 0.6935836672782898,
+      "gradient_norm": 2.0330605506896973
+    },
+    "multiview_attention": {
+      "finite_gradient": true,
+      "mse": 1.2162564992904663,
+      "rank": 0.6998880505561829,
+      "gradient_norm": 2.1091320514678955
+    }
+  }
+}

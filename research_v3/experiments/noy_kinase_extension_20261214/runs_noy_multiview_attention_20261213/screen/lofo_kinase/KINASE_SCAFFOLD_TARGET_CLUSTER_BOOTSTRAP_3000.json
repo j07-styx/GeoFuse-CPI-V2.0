@@ -1,0 +1,123 @@
+{
+  "status": "SCAFFOLD_STRATIFIED_TARGET_CLUSTER_BOOTSTRAP",
+  "replicates": 3000,
+  "resampling": "targets with replacement then homology clusters within target; paired across models",
+  "endpoints": {
+    "shared_scaffold": {
+      "Kd": {
+        "pairs": 4803,
+        "targets": 383,
+        "clusters": 41,
+        "observed_target_macro_RMSE": {
+          "compound_only": 1.0284817218780518,
+          "protein_product": 1.0379126071929932,
+          "blend_selected": 1.0379126071929932
+        },
+        "paired_delta_vs_compound_only": {
+          "protein_product": {
+            "mean_delta": 0.009442665572343856,
+            "ci95": [
+              0.004788107870452913,
+              0.014271793586467137
+            ],
+            "probability_delta_below_zero": 0.0
+          },
+          "blend_selected": {
+            "mean_delta": 0.009442665572343856,
+            "ci95": [
+              0.004788107870452913,
+              0.014271793586467137
+            ],
+            "probability_delta_below_zero": 0.0
+          }
+        }
+      },
+      "Ki": {
+        "pairs": 706,
+        "targets": 123,
+        "clusters": 14,
+        "observed_target_macro_RMSE": {
+          "compound_only": 1.2054247856140137,
+          "protein_product": 1.1966356039047241,
+          "blend_selected": 1.196863055229187
+        },
+        "paired_delta_vs_compound_only": {
+          "protein_product": {
+            "mean_delta": -0.008716696738873717,
+            "ci95": [
+              -0.030832373611326153,
+              0.01201274932884577
+            ],
+            "probability_delta_below_zero": 0.781
+          },
+          "blend_selected": {
+            "mean_delta": -0.008494992174591801,
+            "ci95": [
+              -0.0287796351059183,
+              0.010494917195017684
+            ],
+            "probability_delta_below_zero": 0.798
+          }
+        }
+      }
+    },
+    "novel_scaffold": {
+      "Kd": {
+        "pairs": 6728,
+        "targets": 398,
+        "clusters": 46,
+        "observed_target_macro_RMSE": {
+          "compound_only": 1.065597414970398,
+          "protein_product": 1.0475314855575562,
+          "blend_selected": 1.0475314855575562
+        },
+        "paired_delta_vs_compound_only": {
+          "protein_product": {
+            "mean_delta": -0.01803884616159714,
+            "ci95": [
+              -0.022955308240562335,
+              -0.01292970155988215
+            ],
+            "probability_delta_below_zero": 1.0
+          },
+          "blend_selected": {
+            "mean_delta": -0.01803884616159714,
+            "ci95": [
+              -0.022955308240562335,
+              -0.01292970155988215
+            ],
+            "probability_delta_below_zero": 1.0
+          }
+        }
+      },
+      "Ki": {
+        "pairs": 8016,
+        "targets": 181,
+        "clusters": 25,
+        "observed_target_macro_RMSE": {
+          "compound_only": 1.2469067573547363,
+          "protein_product": 1.2515804767608643,
+          "blend_selected": 1.2506502866744995
+        },
+        "paired_delta_vs_compound_only": {
+          "protein_product": {
+            "mean_delta": 0.004811929576332179,
+            "ci95": [
+              -0.01256203224769271,
+              0.02202603563625179
+            ],
+            "probability_delta_below_zero": 0.291
+          },
+          "blend_selected": {
+            "mean_delta": 0.0038572475692569465,
+            "ci95": [
+              -0.011637488408888985,
+              0.01942667373306849
+            ],
+            "probability_delta_below_zero": 0.314
+          }
+        }
+      }
+    }
+  }
+}

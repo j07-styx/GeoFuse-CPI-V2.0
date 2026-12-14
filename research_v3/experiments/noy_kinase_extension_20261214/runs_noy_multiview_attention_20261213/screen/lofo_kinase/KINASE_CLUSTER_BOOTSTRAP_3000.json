@@ -1,0 +1,83 @@
+{
+  "status": "PAIRED_HOMOLOGY_CLUSTER_BOOTSTRAP",
+  "replicates": 3000,
+  "resampling_unit": "homology clusters sampled with replacement within endpoint; paired across all models and seeds",
+  "endpoints": {
+    "Kd": {
+      "n_pairs": 11531,
+      "n_homology_clusters": 48,
+      "paired_mean_delta_target_macro_RMSE": {
+        "pair_rank_vs_pair_mse": {
+          "mean": 0.006650454967472847,
+          "ci95": [
+            0.0035734719281724347,
+            0.016470419348764438
+          ],
+          "probability_delta_below_zero": 0.0013333333333333333
+        },
+        "multiview_vs_pair_mse": {
+          "mean": 0.052338450301011925,
+          "ci95": [
+            0.04409281734553539,
+            0.07558721127144954
+          ],
+          "probability_delta_below_zero": 0.0
+        },
+        "pair_mse_vs_chem_kernel": {
+          "mean": 0.10183993630866632,
+          "ci95": [
+            0.0464759783955881,
+            0.13670763983300238
+          ],
+          "probability_delta_below_zero": 0.0006666666666666666
+        },
+        "pair_mse_vs_v2": {
+          "mean": -0.011003711962172574,
+          "ci95": [
+            -0.07921635563266824,
+            0.09096155807398423
+          ],
+          "probability_delta_below_zero": 0.7716666666666666
+        }
+      }
+    },
+    "Ki": {
+      "n_pairs": 8722,
+      "n_homology_clusters": 25,
+      "paired_mean_delta_target_macro_RMSE": {
+        "pair_rank_vs_pair_mse": {
+          "mean": 0.0039032102954741836,
+          "ci95": [
+            -0.0407625522416874,
+            0.020778988296389536
+          ],
+          "probability_delta_below_zero": 0.33666666666666667
+        },
+        "multiview_vs_pair_mse": {
+          "mean": -0.03466843987266658,
+          "ci95": [
+            -0.11352774718417924,
+            -0.00914992896026255
+          ],
+          "probability_delta_below_zero": 0.9963333333333333
+        },
+        "pair_mse_vs_chem_kernel": {
+          "mean": 0.1839738824277375,
+          "ci95": [
+            0.08471235205907217,
+            0.24360448693804412
+          ],
+          "probability_delta_below_zero": 0.0
+        },
+        "pair_mse_vs_v2": {
+          "mean": -0.0018741500629819376,
+          "ci95": [
+            -0.09641334360681253,
+            0.14682788872567498
+          ],
+          "probability_delta_below_zero": 0.7583333333333333
+        }
+      }
+    }
+  }
+}

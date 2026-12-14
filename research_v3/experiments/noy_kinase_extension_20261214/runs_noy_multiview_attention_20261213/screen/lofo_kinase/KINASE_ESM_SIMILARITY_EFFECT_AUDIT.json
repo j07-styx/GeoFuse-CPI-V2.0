@@ -1,0 +1,3092 @@
+{
+  "status": "DESCRIPTIVE_TARGET_LEVEL_SEQUENCE_SIMILARITY_AUDIT",
+  "similarity": "maximum ESM2 cosine to any training target sequence",
+  "effect": "per-target held-family RMSE difference; negative favors protein conditioning",
+  "endpoints": {
+    "Kd": {
+      "summary": {
+        "n_targets": 404,
+        "unmatched_targets": [],
+        "spearman_r": 0.02029953202102675,
+        "pearson_r": 0.01096707377662405,
+        "quartiles": [
+          {
+            "quartile": 1,
+            "n": 101,
+            "median_max_train_similarity": 0.9502775073051453,
+            "mean_delta_product_minus_compound": -0.007972470899619678,
+            "targets_improved": 54
+          },
+          {
+            "quartile": 2,
+            "n": 101,
+            "median_max_train_similarity": 0.9703359007835388,
+            "mean_delta_product_minus_compound": -0.0030522889429979985,
+            "targets_improved": 58
+          },
+          {
+            "quartile": 3,
+            "n": 101,
+            "median_max_train_similarity": 0.9783117175102234,
+            "mean_delta_product_minus_compound": -0.0065154244404027955,
+            "targets_improved": 58
+          },
+          {
+            "quartile": 4,
+            "n": 101,
+            "median_max_train_similarity": 0.9848304986953735,
+            "mean_delta_product_minus_compound": -0.005173882045368157,
+            "targets_improved": 54
+          }
+        ]
+      },
+      "targets": [
+        {
+          "target": "O00141",
+          "max_train_ESM2_cosine": 0.9664111137390137,
+          "product_minus_compound_RMSE": -0.02751857042312622
+        },
+        {
+          "target": "O00238",
+          "max_train_ESM2_cosine": 0.968829333782196,
+          "product_minus_compound_RMSE": -0.04013931751251221
+        },
+        {
+          "target": "O00311",
+          "max_train_ESM2_cosine": 0.9780948758125305,
+          "product_minus_compound_RMSE": -0.10783886909484863
+        },
+        {
+          "target": "O00444",
+          "max_train_ESM2_cosine": 0.9866802096366882,
+          "product_minus_compound_RMSE": -0.015260100364685059
+        },
+        {
+          "target": "O00506",
+          "max_train_ESM2_cosine": 0.974496066570282,
+          "product_minus_compound_RMSE": -0.011273741722106934
+        },
+        {
+          "target": "O14578",
+          "max_train_ESM2_cosine": 0.9539827704429626,
+          "product_minus_compound_RMSE": -0.05035442113876343
+        },
+        {
+          "target": "O14730",
+          "max_train_ESM2_cosine": 0.9718937873840332,
+          "product_minus_compound_RMSE": -0.011716187000274658
+        },
+        {
+          "target": "O14733",
+          "max_train_ESM2_cosine": 0.9752002954483032,
+          "product_minus_compound_RMSE": -0.03798002004623413
+        },
+        {
+          "target": "O14757",
+          "max_train_ESM2_cosine": 0.9543206095695496,
+          "product_minus_compound_RMSE": -0.01519775390625
+        },
+        {
+          "target": "O14920",
+          "max_train_ESM2_cosine": 0.9862390756607056,
+          "product_minus_compound_RMSE": 0.007876276969909668
+        },
+        {
+          "target": "O14936",
+          "max_train_ESM2_cosine": 0.980958878993988,
+          "product_minus_compound_RMSE": -0.02069389820098877
+        },
+        {
+          "target": "O14965",
+          "max_train_ESM2_cosine": 0.9739441871643066,
+          "product_minus_compound_RMSE": 0.01846766471862793
+        },
+        {
+          "target": "O14976",
+          "max_train_ESM2_cosine": 0.9873449206352234,
+          "product_minus_compound_RMSE": 0.04321002960205078
+        },
+        {
+          "target": "O15075",
+          "max_train_ESM2_cosine": 0.9849222302436829,
+          "product_minus_compound_RMSE": -0.030212759971618652
+        },
+        {
+          "target": "O15111",
+          "max_train_ESM2_cosine": 0.9846290946006775,
+          "product_minus_compound_RMSE": -0.04193931818008423
+        },
+        {
+          "target": "O15146",
+          "max_train_ESM2_cosine": 0.9785782694816589,
+          "product_minus_compound_RMSE": 0.007931411266326904
+        },
+        {
+          "target": "O15197",
+          "max_train_ESM2_cosine": 0.9806351065635681,
+          "product_minus_compound_RMSE": 0.008430004119873047
+        },
+        {
+          "target": "O15264",
+          "max_train_ESM2_cosine": 0.9625810980796814,
+          "product_minus_compound_RMSE": 0.01838362216949463
+        },
+        {
+          "target": "O15530",
+          "max_train_ESM2_cosine": 0.9688205122947693,
+          "product_minus_compound_RMSE": -0.013356208801269531
+        },
+        {
+          "target": "O43187",
+          "max_train_ESM2_cosine": 0.9769455194473267,
+          "product_minus_compound_RMSE": 0.003551483154296875
+        },
+        {
+          "target": "O43283",
+          "max_train_ESM2_cosine": 0.9913984537124634,
+          "product_minus_compound_RMSE": 0.0033332109451293945
+        },
+        {
+          "target": "O43293",
+          "max_train_ESM2_cosine": 0.9713644981384277,
+          "product_minus_compound_RMSE": -0.006353020668029785
+        },
+        {
+          "target": "O43318",
+          "max_train_ESM2_cosine": 0.9737529754638672,
+          "product_minus_compound_RMSE": 0.02247166633605957
+        },
+        {
+          "target": "O43353",
+          "max_train_ESM2_cosine": 0.9340938925743103,
+          "product_minus_compound_RMSE": 0.025083065032958984
+        },
+        {
+          "target": "O43683",
+          "max_train_ESM2_cosine": 0.9891953468322754,
+          "product_minus_compound_RMSE": -0.06973648071289062
+        },
+        {
+          "target": "O60285",
+          "max_train_ESM2_cosine": 0.987221896648407,
+          "product_minus_compound_RMSE": -0.02889406681060791
+        },
+        {
+          "target": "O60674",
+          "max_train_ESM2_cosine": 0.9827839732170105,
+          "product_minus_compound_RMSE": 0.03396177291870117
+        },
+        {
+          "target": "O75116",
+          "max_train_ESM2_cosine": 0.9736871123313904,
+          "product_minus_compound_RMSE": 0.10763168334960938
+        },
+        {
+          "target": "O75385",
+          "max_train_ESM2_cosine": 0.9839347004890442,
+          "product_minus_compound_RMSE": -0.003003835678100586
+        },
+        {
+          "target": "O75460",
+          "max_train_ESM2_cosine": 0.9824959635734558,
+          "product_minus_compound_RMSE": -0.027049243450164795
+        },
+        {
+          "target": "O75582",
+          "max_train_ESM2_cosine": 0.9732199907302856,
+          "product_minus_compound_RMSE": -0.01276320219039917
+        },
+        {
+          "target": "O75676",
+          "max_train_ESM2_cosine": 0.9656915068626404,
+          "product_minus_compound_RMSE": -0.027952134609222412
+        },
+        {
+          "target": "O75716",
+          "max_train_ESM2_cosine": 0.9515968561172485,
+          "product_minus_compound_RMSE": 0.005624294281005859
+        },
+        {
+          "target": "O75914",
+          "max_train_ESM2_cosine": 0.9811077117919922,
+          "product_minus_compound_RMSE": -0.03365415334701538
+        },
+        {
+          "target": "O76039",
+          "max_train_ESM2_cosine": 0.989737331867218,
+          "product_minus_compound_RMSE": -0.051343321800231934
+        },
+        {
+          "target": "O94768",
+          "max_train_ESM2_cosine": 0.9564875960350037,
+          "product_minus_compound_RMSE": -0.008497953414916992
+        },
+        {
+          "target": "O94804",
+          "max_train_ESM2_cosine": 0.9817144274711609,
+          "product_minus_compound_RMSE": 0.02715623378753662
+        },
+        {
+          "target": "O94806",
+          "max_train_ESM2_cosine": 0.9667854309082031,
+          "product_minus_compound_RMSE": -0.00046825408935546875
+        },
+        {
+          "target": "O94921",
+          "max_train_ESM2_cosine": 0.9802350401878357,
+          "product_minus_compound_RMSE": -0.017860591411590576
+        },
+        {
+          "target": "O95382",
+          "max_train_ESM2_cosine": 0.976976215839386,
+          "product_minus_compound_RMSE": 0.06699025630950928
+        },
+        {
+          "target": "O95747",
+          "max_train_ESM2_cosine": 0.9459511041641235,
+          "product_minus_compound_RMSE": -0.0713357925415039
+        },
+        {
+          "target": "O95819",
+          "max_train_ESM2_cosine": 0.993233323097229,
+          "product_minus_compound_RMSE": 0.020575404167175293
+        },
+        {
+          "target": "O95835",
+          "max_train_ESM2_cosine": 0.990750789642334,
+          "product_minus_compound_RMSE": 0.014989137649536133
+        },
+        {
+          "target": "O96013",
+          "max_train_ESM2_cosine": 0.9823622107505798,
+          "product_minus_compound_RMSE": 0.0026662349700927734
+        },
+        {
+          "target": "O96017",
+          "max_train_ESM2_cosine": 0.9645169377326965,
+          "product_minus_compound_RMSE": 0.045831501483917236
+        },
+        {
+          "target": "P00519",
+          "max_train_ESM2_cosine": 0.9893786311149597,
+          "product_minus_compound_RMSE": 0.022081732749938965
+        },
+        {
+          "target": "P00533",
+          "max_train_ESM2_cosine": 0.9610961079597473,
+          "product_minus_compound_RMSE": 0.05374348163604736
+        },
+        {
+          "target": "P04049",
+          "max_train_ESM2_cosine": 0.96943598985672,
+          "product_minus_compound_RMSE": 0.0059812068939208984
+        },
+        {
+          "target": "P04626",
+          "max_train_ESM2_cosine": 0.9612544178962708,
+          "product_minus_compound_RMSE": 0.002100348472595215
+        },
+        {
+          "target": "P04629",
+          "max_train_ESM2_cosine": 0.9481871724128723,
+          "product_minus_compound_RMSE": -0.06205761432647705
+        },
+        {
+          "target": "P05129",
+          "max_train_ESM2_cosine": 0.9660282135009766,
+          "product_minus_compound_RMSE": 0.021618247032165527
+        },
+        {
+          "target": "P05771",
+          "max_train_ESM2_cosine": 0.9571165442466736,
+          "product_minus_compound_RMSE": -0.007609367370605469
+        },
+        {
+          "target": "P06213",
+          "max_train_ESM2_cosine": 0.9813500642776489,
+          "product_minus_compound_RMSE": -0.032628417015075684
+        },
+        {
+          "target": "P06239",
+          "max_train_ESM2_cosine": 0.9537850618362427,
+          "product_minus_compound_RMSE": -0.02068960666656494
+        },
+        {
+          "target": "P06241",
+          "max_train_ESM2_cosine": 0.9548241496086121,
+          "product_minus_compound_RMSE": 0.01808774471282959
+        },
+        {
+          "target": "P06493",
+          "max_train_ESM2_cosine": 0.9420644640922546,
+          "product_minus_compound_RMSE": -0.05790442228317261
+        },
+        {
+          "target": "P07332",
+          "max_train_ESM2_cosine": 0.9691676497459412,
+          "product_minus_compound_RMSE": -0.028932809829711914
+        },
+        {
+          "target": "P07333",
+          "max_train_ESM2_cosine": 0.9815059900283813,
+          "product_minus_compound_RMSE": -0.0016826391220092773
+        },
+        {
+          "target": "P07947",
+          "max_train_ESM2_cosine": 0.9525255560874939,
+          "product_minus_compound_RMSE": 0.006313800811767578
+        },
+        {
+          "target": "P07948",
+          "max_train_ESM2_cosine": 0.9419609904289246,
+          "product_minus_compound_RMSE": 0.018004298210144043
+        },
+        {
+          "target": "P07949",
+          "max_train_ESM2_cosine": 0.9836309552192688,
+          "product_minus_compound_RMSE": 0.03608119487762451
+        },
+        {
+          "target": "P08069",
+          "max_train_ESM2_cosine": 0.9844745993614197,
+          "product_minus_compound_RMSE": -0.03813028335571289
+        },
+        {
+          "target": "P08581",
+          "max_train_ESM2_cosine": 0.981770932674408,
+          "product_minus_compound_RMSE": -0.0022798776626586914
+        },
+        {
+          "target": "P08631",
+          "max_train_ESM2_cosine": 0.9502775073051453,
+          "product_minus_compound_RMSE": -0.018996119499206543
+        },
+        {
+          "target": "P08922",
+          "max_train_ESM2_cosine": 0.9848304986953735,
+          "product_minus_compound_RMSE": -0.051612138748168945
+        },
+        {
+          "target": "P09619",
+          "max_train_ESM2_cosine": 0.9845132827758789,
+          "product_minus_compound_RMSE": 0.030139803886413574
+        },
+        {
+          "target": "P09769",
+          "max_train_ESM2_cosine": 0.9604784846305847,
+          "product_minus_compound_RMSE": -0.013159871101379395
+        },
+        {
+          "target": "P0C1S8",
+          "max_train_ESM2_cosine": 0.9796690344810486,
+          "product_minus_compound_RMSE": -0.020680904388427734
+        },
+        {
+          "target": "P0C264",
+          "max_train_ESM2_cosine": 0.9515480399131775,
+          "product_minus_compound_RMSE": 0.028685688972473145
+        },
+        {
+          "target": "P10721",
+          "max_train_ESM2_cosine": 0.9872758984565735,
+          "product_minus_compound_RMSE": 0.056475281715393066
+        },
+        {
+          "target": "P11309",
+          "max_train_ESM2_cosine": 0.956059455871582,
+          "product_minus_compound_RMSE": 0.009465217590332031
+        },
+        {
+          "target": "P11362",
+          "max_train_ESM2_cosine": 0.9737583994865417,
+          "product_minus_compound_RMSE": -0.03963923454284668
+        },
+        {
+          "target": "P11802",
+          "max_train_ESM2_cosine": 0.9559704661369324,
+          "product_minus_compound_RMSE": -0.024991869926452637
+        },
+        {
+          "target": "P12931",
+          "max_train_ESM2_cosine": 0.9599311947822571,
+          "product_minus_compound_RMSE": -0.012425899505615234
+        },
+        {
+          "target": "P14616",
+          "max_train_ESM2_cosine": 0.9799297451972961,
+          "product_minus_compound_RMSE": -0.01811593770980835
+        },
+        {
+          "target": "P15056",
+          "max_train_ESM2_cosine": 0.972250759601593,
+          "product_minus_compound_RMSE": 0.01943039894104004
+        },
+        {
+          "target": "P15735",
+          "max_train_ESM2_cosine": 0.9748893976211548,
+          "product_minus_compound_RMSE": -0.016010284423828125
+        },
+        {
+          "target": "P16234",
+          "max_train_ESM2_cosine": 0.9856929183006287,
+          "product_minus_compound_RMSE": 0.0631098747253418
+        },
+        {
+          "target": "P16591",
+          "max_train_ESM2_cosine": 0.9591067433357239,
+          "product_minus_compound_RMSE": 0.007418036460876465
+        },
+        {
+          "target": "P17252",
+          "max_train_ESM2_cosine": 0.9573766589164734,
+          "product_minus_compound_RMSE": -0.018900036811828613
+        },
+        {
+          "target": "P17612",
+          "max_train_ESM2_cosine": 0.9138343930244446,
+          "product_minus_compound_RMSE": -0.0044345855712890625
+        },
+        {
+          "target": "P17948",
+          "max_train_ESM2_cosine": 0.981582760810852,
+          "product_minus_compound_RMSE": 0.03401947021484375
+        },
+        {
+          "target": "P19525",
+          "max_train_ESM2_cosine": 0.9783117175102234,
+          "product_minus_compound_RMSE": -0.0009092092514038086
+        },
+        {
+          "target": "P19784",
+          "max_train_ESM2_cosine": 0.9096595644950867,
+          "product_minus_compound_RMSE": -0.026913583278656006
+        },
+        {
+          "target": "P20794",
+          "max_train_ESM2_cosine": 0.9832443594932556,
+          "product_minus_compound_RMSE": -0.060906052589416504
+        },
+        {
+          "target": "P21127",
+          "max_train_ESM2_cosine": 0.970698356628418,
+          "product_minus_compound_RMSE": 0.020589172840118408
+        },
+        {
+          "target": "P21675",
+          "max_train_ESM2_cosine": 0.9639585614204407,
+          "product_minus_compound_RMSE": -0.001198410987854004
+        },
+        {
+          "target": "P21709",
+          "max_train_ESM2_cosine": 0.9750627875328064,
+          "product_minus_compound_RMSE": -0.028867006301879883
+        },
+        {
+          "target": "P21802",
+          "max_train_ESM2_cosine": 0.969289243221283,
+          "product_minus_compound_RMSE": -0.03833281993865967
+        },
+        {
+          "target": "P21860",
+          "max_train_ESM2_cosine": 0.9720622897148132,
+          "product_minus_compound_RMSE": 0.0052460432052612305
+        },
+        {
+          "target": "P22455",
+          "max_train_ESM2_cosine": 0.9690489768981934,
+          "product_minus_compound_RMSE": 0.0014461278915405273
+        },
+        {
+          "target": "P22607",
+          "max_train_ESM2_cosine": 0.9714519381523132,
+          "product_minus_compound_RMSE": -0.013700246810913086
+        },
+        {
+          "target": "P22612",
+          "max_train_ESM2_cosine": 0.9275862574577332,
+          "product_minus_compound_RMSE": -0.10310962796211243
+        },
+        {
+          "target": "P22694",
+          "max_train_ESM2_cosine": 0.9163166880607605,
+          "product_minus_compound_RMSE": -0.005263626575469971
+        },
+        {
+          "target": "P23443",
+          "max_train_ESM2_cosine": 0.9747282266616821,
+          "product_minus_compound_RMSE": 0.01272130012512207
+        },
+        {
+          "target": "P23458",
+          "max_train_ESM2_cosine": 0.9826362729072571,
+          "product_minus_compound_RMSE": -0.013171792030334473
+        },
+        {
+          "target": "P24723",
+          "max_train_ESM2_cosine": 0.9733802080154419,
+          "product_minus_compound_RMSE": -0.0010913610458374023
+        },
+        {
+          "target": "P24941",
+          "max_train_ESM2_cosine": 0.9391692280769348,
+          "product_minus_compound_RMSE": 0.009471893310546875
+        },
+        {
+          "target": "P25098",
+          "max_train_ESM2_cosine": 0.982916533946991,
+          "product_minus_compound_RMSE": -0.04566454887390137
+        },
+        {
+          "target": "P27037",
+          "max_train_ESM2_cosine": 0.9481061100959778,
+          "product_minus_compound_RMSE": 0.02149176597595215
+        },
+        {
+          "target": "P27361",
+          "max_train_ESM2_cosine": 0.9461119771003723,
+          "product_minus_compound_RMSE": 0.009233951568603516
+        },
+        {
+          "target": "P27448",
+          "max_train_ESM2_cosine": 0.9769994020462036,
+          "product_minus_compound_RMSE": -0.002081453800201416
+        },
+        {
+          "target": "P28482",
+          "max_train_ESM2_cosine": 0.9320473074913025,
+          "product_minus_compound_RMSE": -0.06817114353179932
+        },
+        {
+          "target": "P29317",
+          "max_train_ESM2_cosine": 0.9853754043579102,
+          "product_minus_compound_RMSE": 0.05625045299530029
+        },
+        {
+          "target": "P29320",
+          "max_train_ESM2_cosine": 0.9834380149841309,
+          "product_minus_compound_RMSE": -0.03849184513092041
+        },
+        {
+          "target": "P29322",
+          "max_train_ESM2_cosine": 0.9809341430664062,
+          "product_minus_compound_RMSE": 0.01212167739868164
+        },
+        {
+          "target": "P29323",
+          "max_train_ESM2_cosine": 0.9831910133361816,
+          "product_minus_compound_RMSE": -0.002162933349609375
+        },
+        {
+          "target": "P29376",
+          "max_train_ESM2_cosine": 0.9640918970108032,
+          "product_minus_compound_RMSE": -0.008699476718902588
+        },
+        {
+          "target": "P29597",
+          "max_train_ESM2_cosine": 0.9823746085166931,
+          "product_minus_compound_RMSE": -0.0331500768661499
+        },
+        {
+          "target": "P30291",
+          "max_train_ESM2_cosine": 0.9689842462539673,
+          "product_minus_compound_RMSE": -0.020222902297973633
+        },
+        {
+          "target": "P30530",
+          "max_train_ESM2_cosine": 0.9583465456962585,
+          "product_minus_compound_RMSE": 0.0007516145706176758
+        },
+        {
+          "target": "P31152",
+          "max_train_ESM2_cosine": 0.97314453125,
+          "product_minus_compound_RMSE": 0.02927374839782715
+        },
+        {
+          "target": "P31749",
+          "max_train_ESM2_cosine": 0.932001531124115,
+          "product_minus_compound_RMSE": -0.012724161148071289
+        },
+        {
+          "target": "P31751",
+          "max_train_ESM2_cosine": 0.9296626448631287,
+          "product_minus_compound_RMSE": -0.06804025173187256
+        },
+        {
+          "target": "P32298",
+          "max_train_ESM2_cosine": 0.9397072196006775,
+          "product_minus_compound_RMSE": 0.023482203483581543
+        },
+        {
+          "target": "P33981",
+          "max_train_ESM2_cosine": 0.9823890924453735,
+          "product_minus_compound_RMSE": 0.0451279878616333
+        },
+        {
+          "target": "P34947",
+          "max_train_ESM2_cosine": 0.9393541216850281,
+          "product_minus_compound_RMSE": -0.1354660987854004
+        },
+        {
+          "target": "P35590",
+          "max_train_ESM2_cosine": 0.9817579388618469,
+          "product_minus_compound_RMSE": -0.006380438804626465
+        },
+        {
+          "target": "P35790",
+          "max_train_ESM2_cosine": 0.9516582489013672,
+          "product_minus_compound_RMSE": -0.027422666549682617
+        },
+        {
+          "target": "P35916",
+          "max_train_ESM2_cosine": 0.9835607409477234,
+          "product_minus_compound_RMSE": 0.0057756900787353516
+        },
+        {
+          "target": "P35968",
+          "max_train_ESM2_cosine": 0.9862596392631531,
+          "product_minus_compound_RMSE": 0.05280494689941406
+        },
+        {
+          "target": "P36507",
+          "max_train_ESM2_cosine": 0.96339350938797,
+          "product_minus_compound_RMSE": -0.009730041027069092
+        },
+        {
+          "target": "P36888",
+          "max_train_ESM2_cosine": 0.9850403666496277,
+          "product_minus_compound_RMSE": 0.030916810035705566
+        },
+        {
+          "target": "P36894",
+          "max_train_ESM2_cosine": 0.9729844927787781,
+          "product_minus_compound_RMSE": -0.06803178787231445
+        },
+        {
+          "target": "P36896",
+          "max_train_ESM2_cosine": 0.9717345237731934,
+          "product_minus_compound_RMSE": -0.03958636522293091
+        },
+        {
+          "target": "P36897",
+          "max_train_ESM2_cosine": 0.9727291464805603,
+          "product_minus_compound_RMSE": -0.03661811351776123
+        },
+        {
+          "target": "P37023",
+          "max_train_ESM2_cosine": 0.9707074165344238,
+          "product_minus_compound_RMSE": -0.03820180892944336
+        },
+        {
+          "target": "P37173",
+          "max_train_ESM2_cosine": 0.9602662920951843,
+          "product_minus_compound_RMSE": 0.040184855461120605
+        },
+        {
+          "target": "P41240",
+          "max_train_ESM2_cosine": 0.9743103981018066,
+          "product_minus_compound_RMSE": -0.031484127044677734
+        },
+        {
+          "target": "P41743",
+          "max_train_ESM2_cosine": 0.97557133436203,
+          "product_minus_compound_RMSE": -0.03782916069030762
+        },
+        {
+          "target": "P42336",
+          "max_train_ESM2_cosine": 0.9784709215164185,
+          "product_minus_compound_RMSE": 0.02506732940673828
+        },
+        {
+          "target": "P42345",
+          "max_train_ESM2_cosine": 0.9846841096878052,
+          "product_minus_compound_RMSE": -0.046260714530944824
+        },
+        {
+          "target": "P42679",
+          "max_train_ESM2_cosine": 0.9680181741714478,
+          "product_minus_compound_RMSE": 0.00328981876373291
+        },
+        {
+          "target": "P42680",
+          "max_train_ESM2_cosine": 0.9704092144966125,
+          "product_minus_compound_RMSE": -0.00193023681640625
+        },
+        {
+          "target": "P42681",
+          "max_train_ESM2_cosine": 0.9754630923271179,
+          "product_minus_compound_RMSE": -0.041746318340301514
+        },
+        {
+          "target": "P42684",
+          "max_train_ESM2_cosine": 0.9904689192771912,
+          "product_minus_compound_RMSE": 0.007378578186035156
+        },
+        {
+          "target": "P42685",
+          "max_train_ESM2_cosine": 0.9665075540542603,
+          "product_minus_compound_RMSE": 0.0032633543014526367
+        },
+        {
+          "target": "P43403",
+          "max_train_ESM2_cosine": 0.983971893787384,
+          "product_minus_compound_RMSE": -0.019673705101013184
+        },
+        {
+          "target": "P43405",
+          "max_train_ESM2_cosine": 0.9848546981811523,
+          "product_minus_compound_RMSE": -0.0033301115036010742
+        },
+        {
+          "target": "P45983",
+          "max_train_ESM2_cosine": 0.9531846046447754,
+          "product_minus_compound_RMSE": 0.017369389533996582
+        },
+        {
+          "target": "P45984",
+          "max_train_ESM2_cosine": 0.9537672400474548,
+          "product_minus_compound_RMSE": 0.006667435169219971
+        },
+        {
+          "target": "P45985",
+          "max_train_ESM2_cosine": 0.9607656598091125,
+          "product_minus_compound_RMSE": 0.024500012397766113
+        },
+        {
+          "target": "P46734",
+          "max_train_ESM2_cosine": 0.9536197781562805,
+          "product_minus_compound_RMSE": 0.024325847625732422
+        },
+        {
+          "target": "P48729",
+          "max_train_ESM2_cosine": 0.9117628931999207,
+          "product_minus_compound_RMSE": -0.007624149322509766
+        },
+        {
+          "target": "P48730",
+          "max_train_ESM2_cosine": 0.9477214813232422,
+          "product_minus_compound_RMSE": -0.012485682964324951
+        },
+        {
+          "target": "P48736",
+          "max_train_ESM2_cosine": 0.9845864176750183,
+          "product_minus_compound_RMSE": -0.005094289779663086
+        },
+        {
+          "target": "P49137",
+          "max_train_ESM2_cosine": 0.929365336894989,
+          "product_minus_compound_RMSE": -0.0447881817817688
+        },
+        {
+          "target": "P49336",
+          "max_train_ESM2_cosine": 0.9190966486930847,
+          "product_minus_compound_RMSE": 0.013187050819396973
+        },
+        {
+          "target": "P49674",
+          "max_train_ESM2_cosine": 0.9468356370925903,
+          "product_minus_compound_RMSE": -0.027291297912597656
+        },
+        {
+          "target": "P49759",
+          "max_train_ESM2_cosine": 0.9667633175849915,
+          "product_minus_compound_RMSE": 0.010336041450500488
+        },
+        {
+          "target": "P49760",
+          "max_train_ESM2_cosine": 0.9606893658638,
+          "product_minus_compound_RMSE": 0.0045108795166015625
+        },
+        {
+          "target": "P49761",
+          "max_train_ESM2_cosine": 0.97267085313797,
+          "product_minus_compound_RMSE": 0.057824790477752686
+        },
+        {
+          "target": "P49840",
+          "max_train_ESM2_cosine": 0.9811674952507019,
+          "product_minus_compound_RMSE": 0.02828681468963623
+        },
+        {
+          "target": "P49841",
+          "max_train_ESM2_cosine": 0.9767493605613708,
+          "product_minus_compound_RMSE": 0.02090585231781006
+        },
+        {
+          "target": "P50613",
+          "max_train_ESM2_cosine": 0.9654958844184875,
+          "product_minus_compound_RMSE": 0.01520538330078125
+        },
+        {
+          "target": "P50750",
+          "max_train_ESM2_cosine": 0.9666075706481934,
+          "product_minus_compound_RMSE": -0.002505183219909668
+        },
+        {
+          "target": "P51451",
+          "max_train_ESM2_cosine": 0.9650881886482239,
+          "product_minus_compound_RMSE": 0.024619698524475098
+        },
+        {
+          "target": "P51617",
+          "max_train_ESM2_cosine": 0.9767482876777649,
+          "product_minus_compound_RMSE": -0.007236301898956299
+        },
+        {
+          "target": "P51812",
+          "max_train_ESM2_cosine": 0.9726265072822571,
+          "product_minus_compound_RMSE": -0.047976791858673096
+        },
+        {
+          "target": "P51813",
+          "max_train_ESM2_cosine": 0.9831183552742004,
+          "product_minus_compound_RMSE": 0.014033675193786621
+        },
+        {
+          "target": "P51817",
+          "max_train_ESM2_cosine": 0.9357506632804871,
+          "product_minus_compound_RMSE": 0.02376079559326172
+        },
+        {
+          "target": "P51955",
+          "max_train_ESM2_cosine": 0.9569177031517029,
+          "product_minus_compound_RMSE": -0.046718716621398926
+        },
+        {
+          "target": "P51956",
+          "max_train_ESM2_cosine": 0.9828013777732849,
+          "product_minus_compound_RMSE": 0.03338634967803955
+        },
+        {
+          "target": "P51957",
+          "max_train_ESM2_cosine": 0.9901793599128723,
+          "product_minus_compound_RMSE": 0.05344206094741821
+        },
+        {
+          "target": "P52333",
+          "max_train_ESM2_cosine": 0.9791411757469177,
+          "product_minus_compound_RMSE": -0.011692643165588379
+        },
+        {
+          "target": "P52564",
+          "max_train_ESM2_cosine": 0.9429077506065369,
+          "product_minus_compound_RMSE": -0.025774478912353516
+        },
+        {
+          "target": "P53350",
+          "max_train_ESM2_cosine": 0.9647638201713562,
+          "product_minus_compound_RMSE": -0.0840306282043457
+        },
+        {
+          "target": "P53355",
+          "max_train_ESM2_cosine": 0.982147216796875,
+          "product_minus_compound_RMSE": -0.014271438121795654
+        },
+        {
+          "target": "P53667",
+          "max_train_ESM2_cosine": 0.9711588025093079,
+          "product_minus_compound_RMSE": 0.051027894020080566
+        },
+        {
+          "target": "P53671",
+          "max_train_ESM2_cosine": 0.9682239890098572,
+          "product_minus_compound_RMSE": 0.022162795066833496
+        },
+        {
+          "target": "P53778",
+          "max_train_ESM2_cosine": 0.9606666564941406,
+          "product_minus_compound_RMSE": 0.009149312973022461
+        },
+        {
+          "target": "P53779",
+          "max_train_ESM2_cosine": 0.9555656313896179,
+          "product_minus_compound_RMSE": -0.01395881175994873
+        },
+        {
+          "target": "P54646",
+          "max_train_ESM2_cosine": 0.9806010127067566,
+          "product_minus_compound_RMSE": -0.010082602500915527
+        },
+        {
+          "target": "P54753",
+          "max_train_ESM2_cosine": 0.9850658774375916,
+          "product_minus_compound_RMSE": 0.07318395376205444
+        },
+        {
+          "target": "P54756",
+          "max_train_ESM2_cosine": 0.983955979347229,
+          "product_minus_compound_RMSE": 0.04305589199066162
+        },
+        {
+          "target": "P54760",
+          "max_train_ESM2_cosine": 0.9802002310752869,
+          "product_minus_compound_RMSE": -0.013289570808410645
+        },
+        {
+          "target": "P54762",
+          "max_train_ESM2_cosine": 0.9826022982597351,
+          "product_minus_compound_RMSE": 0.0052155256271362305
+        },
+        {
+          "target": "P54764",
+          "max_train_ESM2_cosine": 0.9819748997688293,
+          "product_minus_compound_RMSE": -0.10749554634094238
+        },
+        {
+          "target": "P57058",
+          "max_train_ESM2_cosine": 0.9819440841674805,
+          "product_minus_compound_RMSE": -0.005889415740966797
+        },
+        {
+          "target": "P57059",
+          "max_train_ESM2_cosine": 0.9772496223449707,
+          "product_minus_compound_RMSE": -0.01912856101989746
+        },
+        {
+          "target": "P57078",
+          "max_train_ESM2_cosine": 0.9781885147094727,
+          "product_minus_compound_RMSE": -0.01859748363494873
+        },
+        {
+          "target": "P68400",
+          "max_train_ESM2_cosine": 0.9095916152000427,
+          "product_minus_compound_RMSE": 0.08083701133728027
+        },
+        {
+          "target": "P78362",
+          "max_train_ESM2_cosine": 0.9836451411247253,
+          "product_minus_compound_RMSE": -0.022560596466064453
+        },
+        {
+          "target": "P78368",
+          "max_train_ESM2_cosine": 0.9487369656562805,
+          "product_minus_compound_RMSE": 0.05469918251037598
+        },
+        {
+          "target": "P78527",
+          "max_train_ESM2_cosine": 0.9878219962120056,
+          "product_minus_compound_RMSE": -0.03015744686126709
+        },
+        {
+          "target": "P80192",
+          "max_train_ESM2_cosine": 0.9844158291816711,
+          "product_minus_compound_RMSE": 0.015917658805847168
+        },
+        {
+          "target": "Q00526",
+          "max_train_ESM2_cosine": 0.9423098564147949,
+          "product_minus_compound_RMSE": 0.0018972158432006836
+        },
+        {
+          "target": "Q00532",
+          "max_train_ESM2_cosine": 0.967093288898468,
+          "product_minus_compound_RMSE": -0.012706875801086426
+        },
+        {
+          "target": "Q00534",
+          "max_train_ESM2_cosine": 0.9623918533325195,
+          "product_minus_compound_RMSE": -0.10215377807617188
+        },
+        {
+          "target": "Q00535",
+          "max_train_ESM2_cosine": 0.9455815553665161,
+          "product_minus_compound_RMSE": -0.008431792259216309
+        },
+        {
+          "target": "Q00536",
+          "max_train_ESM2_cosine": 0.9822108149528503,
+          "product_minus_compound_RMSE": -0.03937721252441406
+        },
+        {
+          "target": "Q00537",
+          "max_train_ESM2_cosine": 0.9818882346153259,
+          "product_minus_compound_RMSE": 0.004064083099365234
+        },
+        {
+          "target": "Q01973",
+          "max_train_ESM2_cosine": 0.935697078704834,
+          "product_minus_compound_RMSE": 0.21246910095214844
+        },
+        {
+          "target": "Q02156",
+          "max_train_ESM2_cosine": 0.9736475944519043,
+          "product_minus_compound_RMSE": -0.008173346519470215
+        },
+        {
+          "target": "Q02750",
+          "max_train_ESM2_cosine": 0.9643775820732117,
+          "product_minus_compound_RMSE": -0.006064116954803467
+        },
+        {
+          "target": "Q02763",
+          "max_train_ESM2_cosine": 0.9869872331619263,
+          "product_minus_compound_RMSE": -0.04341024160385132
+        },
+        {
+          "target": "Q02779",
+          "max_train_ESM2_cosine": 0.9787809252738953,
+          "product_minus_compound_RMSE": 0.006798744201660156
+        },
+        {
+          "target": "Q04759",
+          "max_train_ESM2_cosine": 0.9745579957962036,
+          "product_minus_compound_RMSE": 0.007478952407836914
+        },
+        {
+          "target": "Q04771",
+          "max_train_ESM2_cosine": 0.968955934047699,
+          "product_minus_compound_RMSE": -0.011935830116271973
+        },
+        {
+          "target": "Q04912",
+          "max_train_ESM2_cosine": 0.9802488684654236,
+          "product_minus_compound_RMSE": -0.026500165462493896
+        },
+        {
+          "target": "Q05397",
+          "max_train_ESM2_cosine": 0.977371335029602,
+          "product_minus_compound_RMSE": -0.05322730541229248
+        },
+        {
+          "target": "Q05513",
+          "max_train_ESM2_cosine": 0.9762828946113586,
+          "product_minus_compound_RMSE": -0.06713235378265381
+        },
+        {
+          "target": "Q05655",
+          "max_train_ESM2_cosine": 0.9752357602119446,
+          "product_minus_compound_RMSE": 0.017769813537597656
+        },
+        {
+          "target": "Q05823",
+          "max_train_ESM2_cosine": 0.981227695941925,
+          "product_minus_compound_RMSE": -0.09472084045410156
+        },
+        {
+          "target": "Q06187",
+          "max_train_ESM2_cosine": 0.9789133071899414,
+          "product_minus_compound_RMSE": 0.04947960376739502
+        },
+        {
+          "target": "Q06418",
+          "max_train_ESM2_cosine": 0.9662722945213318,
+          "product_minus_compound_RMSE": 0.05402994155883789
+        },
+        {
+          "target": "Q07002",
+          "max_train_ESM2_cosine": 0.9766031503677368,
+          "product_minus_compound_RMSE": -0.02476191520690918
+        },
+        {
+          "target": "Q07912",
+          "max_train_ESM2_cosine": 0.9794660806655884,
+          "product_minus_compound_RMSE": -0.0211484432220459
+        },
+        {
+          "target": "Q08345",
+          "max_train_ESM2_cosine": 0.9759702086448669,
+          "product_minus_compound_RMSE": 0.03980576992034912
+        },
+        {
+          "target": "Q08881",
+          "max_train_ESM2_cosine": 0.9718016982078552,
+          "product_minus_compound_RMSE": 0.02157759666442871
+        },
+        {
+          "target": "Q09013",
+          "max_train_ESM2_cosine": 0.9733225703239441,
+          "product_minus_compound_RMSE": 0.025423049926757812
+        },
+        {
+          "target": "Q12851",
+          "max_train_ESM2_cosine": 0.972567081451416,
+          "product_minus_compound_RMSE": -0.022766470909118652
+        },
+        {
+          "target": "Q12852",
+          "max_train_ESM2_cosine": 0.9885836839675903,
+          "product_minus_compound_RMSE": 0.00844508409500122
+        },
+        {
+          "target": "Q12866",
+          "max_train_ESM2_cosine": 0.9703359007835388,
+          "product_minus_compound_RMSE": 0.026516199111938477
+        },
+        {
+          "target": "Q13043",
+          "max_train_ESM2_cosine": 0.970828652381897,
+          "product_minus_compound_RMSE": 0.031505465507507324
+        },
+        {
+          "target": "Q13131",
+          "max_train_ESM2_cosine": 0.9807942509651184,
+          "product_minus_compound_RMSE": 0.03557997941970825
+        },
+        {
+          "target": "Q13153",
+          "max_train_ESM2_cosine": 0.9795050621032715,
+          "product_minus_compound_RMSE": -0.0092698335647583
+        },
+        {
+          "target": "Q13163",
+          "max_train_ESM2_cosine": 0.967305600643158,
+          "product_minus_compound_RMSE": 0.04635334014892578
+        },
+        {
+          "target": "Q13164",
+          "max_train_ESM2_cosine": 0.9808501601219177,
+          "product_minus_compound_RMSE": -0.04121100902557373
+        },
+        {
+          "target": "Q13177",
+          "max_train_ESM2_cosine": 0.9780470132827759,
+          "product_minus_compound_RMSE": -0.027901887893676758
+        },
+        {
+          "target": "Q13188",
+          "max_train_ESM2_cosine": 0.9681769609451294,
+          "product_minus_compound_RMSE": 0.021212100982666016
+        },
+        {
+          "target": "Q13233",
+          "max_train_ESM2_cosine": 0.9823573231697083,
+          "product_minus_compound_RMSE": 0.058917880058288574
+        },
+        {
+          "target": "Q13237",
+          "max_train_ESM2_cosine": 0.9543814659118652,
+          "product_minus_compound_RMSE": -0.014329969882965088
+        },
+        {
+          "target": "Q13418",
+          "max_train_ESM2_cosine": 0.9783016443252563,
+          "product_minus_compound_RMSE": -0.13953232765197754
+        },
+        {
+          "target": "Q13464",
+          "max_train_ESM2_cosine": 0.9724799990653992,
+          "product_minus_compound_RMSE": 0.023174405097961426
+        },
+        {
+          "target": "Q13470",
+          "max_train_ESM2_cosine": 0.966589093208313,
+          "product_minus_compound_RMSE": -0.004094839096069336
+        },
+        {
+          "target": "Q13523",
+          "max_train_ESM2_cosine": 0.9742539525032043,
+          "product_minus_compound_RMSE": -0.05356186628341675
+        },
+        {
+          "target": "Q13546",
+          "max_train_ESM2_cosine": 0.9684430956840515,
+          "product_minus_compound_RMSE": 0.014998257160186768
+        },
+        {
+          "target": "Q13554",
+          "max_train_ESM2_cosine": 0.9836334586143494,
+          "product_minus_compound_RMSE": 0.006750345230102539
+        },
+        {
+          "target": "Q13555",
+          "max_train_ESM2_cosine": 0.9830250144004822,
+          "product_minus_compound_RMSE": -0.014915943145751953
+        },
+        {
+          "target": "Q13557",
+          "max_train_ESM2_cosine": 0.9780502319335938,
+          "product_minus_compound_RMSE": -0.018892645835876465
+        },
+        {
+          "target": "Q13627",
+          "max_train_ESM2_cosine": 0.984682023525238,
+          "product_minus_compound_RMSE": -0.00896155834197998
+        },
+        {
+          "target": "Q13705",
+          "max_train_ESM2_cosine": 0.9551928639411926,
+          "product_minus_compound_RMSE": 0.01577925682067871
+        },
+        {
+          "target": "Q13873",
+          "max_train_ESM2_cosine": 0.9883760809898376,
+          "product_minus_compound_RMSE": -0.019345462322235107
+        },
+        {
+          "target": "Q13882",
+          "max_train_ESM2_cosine": 0.9644986987113953,
+          "product_minus_compound_RMSE": -0.009797215461730957
+        },
+        {
+          "target": "Q13976",
+          "max_train_ESM2_cosine": 0.9565275311470032,
+          "product_minus_compound_RMSE": 0.023520350456237793
+        },
+        {
+          "target": "Q14004",
+          "max_train_ESM2_cosine": 0.9892482757568359,
+          "product_minus_compound_RMSE": -0.005539536476135254
+        },
+        {
+          "target": "Q14012",
+          "max_train_ESM2_cosine": 0.9560349583625793,
+          "product_minus_compound_RMSE": -0.07265174388885498
+        },
+        {
+          "target": "Q14164",
+          "max_train_ESM2_cosine": 0.9753870964050293,
+          "product_minus_compound_RMSE": 0.017393648624420166
+        },
+        {
+          "target": "Q14289",
+          "max_train_ESM2_cosine": 0.9850513339042664,
+          "product_minus_compound_RMSE": 0.0030174851417541504
+        },
+        {
+          "target": "Q14680",
+          "max_train_ESM2_cosine": 0.9754554629325867,
+          "product_minus_compound_RMSE": -0.0005090236663818359
+        },
+        {
+          "target": "Q15118",
+          "max_train_ESM2_cosine": 0.9814161658287048,
+          "product_minus_compound_RMSE": 0.02693575620651245
+        },
+        {
+          "target": "Q15119",
+          "max_train_ESM2_cosine": 0.976413369178772,
+          "product_minus_compound_RMSE": -0.05317479372024536
+        },
+        {
+          "target": "Q15120",
+          "max_train_ESM2_cosine": 0.9769328236579895,
+          "product_minus_compound_RMSE": -0.12197864055633545
+        },
+        {
+          "target": "Q15131",
+          "max_train_ESM2_cosine": 0.9455618262290955,
+          "product_minus_compound_RMSE": -0.07425308227539062
+        },
+        {
+          "target": "Q15139",
+          "max_train_ESM2_cosine": 0.9570091366767883,
+          "product_minus_compound_RMSE": 0.035204410552978516
+        },
+        {
+          "target": "Q15208",
+          "max_train_ESM2_cosine": 0.972479522228241,
+          "product_minus_compound_RMSE": 0.011178374290466309
+        },
+        {
+          "target": "Q15303",
+          "max_train_ESM2_cosine": 0.9389843344688416,
+          "product_minus_compound_RMSE": 0.032482028007507324
+        },
+        {
+          "target": "Q15349",
+          "max_train_ESM2_cosine": 0.9725282788276672,
+          "product_minus_compound_RMSE": -0.022119343280792236
+        },
+        {
+          "target": "Q15375",
+          "max_train_ESM2_cosine": 0.9852837920188904,
+          "product_minus_compound_RMSE": -0.1198243498802185
+        },
+        {
+          "target": "Q15418",
+          "max_train_ESM2_cosine": 0.9709292650222778,
+          "product_minus_compound_RMSE": -0.01694667339324951
+        },
+        {
+          "target": "Q15569",
+          "max_train_ESM2_cosine": 0.9771815538406372,
+          "product_minus_compound_RMSE": 0.06134641170501709
+        },
+        {
+          "target": "Q15746",
+          "max_train_ESM2_cosine": 0.9744659662246704,
+          "product_minus_compound_RMSE": -0.013741135597229004
+        },
+        {
+          "target": "Q15759",
+          "max_train_ESM2_cosine": 0.9606108069419861,
+          "product_minus_compound_RMSE": -0.0022284984588623047
+        },
+        {
+          "target": "Q15831",
+          "max_train_ESM2_cosine": 0.9316754341125488,
+          "product_minus_compound_RMSE": -0.01030433177947998
+        },
+        {
+          "target": "Q15835",
+          "max_train_ESM2_cosine": 0.9603895545005798,
+          "product_minus_compound_RMSE": -0.031157851219177246
+        },
+        {
+          "target": "Q16288",
+          "max_train_ESM2_cosine": 0.9358728528022766,
+          "product_minus_compound_RMSE": -0.023337841033935547
+        },
+        {
+          "target": "Q16512",
+          "max_train_ESM2_cosine": 0.9606062769889832,
+          "product_minus_compound_RMSE": -0.007877826690673828
+        },
+        {
+          "target": "Q16513",
+          "max_train_ESM2_cosine": 0.970279335975647,
+          "product_minus_compound_RMSE": -0.002104520797729492
+        },
+        {
+          "target": "Q16539",
+          "max_train_ESM2_cosine": 0.9526777267456055,
+          "product_minus_compound_RMSE": 0.020641326904296875
+        },
+        {
+          "target": "Q16566",
+          "max_train_ESM2_cosine": 0.9765222668647766,
+          "product_minus_compound_RMSE": -0.01797693967819214
+        },
+        {
+          "target": "Q16584",
+          "max_train_ESM2_cosine": 0.9778763651847839,
+          "product_minus_compound_RMSE": 0.002584218978881836
+        },
+        {
+          "target": "Q16620",
+          "max_train_ESM2_cosine": 0.9516937136650085,
+          "product_minus_compound_RMSE": -0.012656927108764648
+        },
+        {
+          "target": "Q16654",
+          "max_train_ESM2_cosine": 0.9764348268508911,
+          "product_minus_compound_RMSE": -0.1027403473854065
+        },
+        {
+          "target": "Q16659",
+          "max_train_ESM2_cosine": 0.9807271361351013,
+          "product_minus_compound_RMSE": -0.00871121883392334
+        },
+        {
+          "target": "Q16816",
+          "max_train_ESM2_cosine": 0.9740166664123535,
+          "product_minus_compound_RMSE": -0.017282605171203613
+        },
+        {
+          "target": "Q16832",
+          "max_train_ESM2_cosine": 0.9757997393608093,
+          "product_minus_compound_RMSE": 0.026952385902404785
+        },
+        {
+          "target": "Q2M2I8",
+          "max_train_ESM2_cosine": 0.9856141209602356,
+          "product_minus_compound_RMSE": 0.021793842315673828
+        },
+        {
+          "target": "Q32MK0",
+          "max_train_ESM2_cosine": 0.9789190292358398,
+          "product_minus_compound_RMSE": -0.03850269317626953
+        },
+        {
+          "target": "Q52WX2",
+          "max_train_ESM2_cosine": 0.9392739534378052,
+          "product_minus_compound_RMSE": 0.01675492525100708
+        },
+        {
+          "target": "Q56UN5",
+          "max_train_ESM2_cosine": 0.9829410910606384,
+          "product_minus_compound_RMSE": -0.022079944610595703
+        },
+        {
+          "target": "Q59H18",
+          "max_train_ESM2_cosine": 0.9400256276130676,
+          "product_minus_compound_RMSE": 0.033789992332458496
+        },
+        {
+          "target": "Q5S007",
+          "max_train_ESM2_cosine": 0.9845268130302429,
+          "product_minus_compound_RMSE": -0.001662611961364746
+        },
+        {
+          "target": "Q5TCY1",
+          "max_train_ESM2_cosine": 0.9878659248352051,
+          "product_minus_compound_RMSE": -0.11044740676879883
+        },
+        {
+          "target": "Q5VT25",
+          "max_train_ESM2_cosine": 0.9870184063911438,
+          "product_minus_compound_RMSE": -0.03229224681854248
+        },
+        {
+          "target": "Q6DT37",
+          "max_train_ESM2_cosine": 0.9749661684036255,
+          "product_minus_compound_RMSE": 0.029225647449493408
+        },
+        {
+          "target": "Q6P2M8",
+          "max_train_ESM2_cosine": 0.9609473347663879,
+          "product_minus_compound_RMSE": -0.014974594116210938
+        },
+        {
+          "target": "Q6P3R8",
+          "max_train_ESM2_cosine": 0.9829238057136536,
+          "product_minus_compound_RMSE": 0.006758570671081543
+        },
+        {
+          "target": "Q6PHR2",
+          "max_train_ESM2_cosine": 0.9691314101219177,
+          "product_minus_compound_RMSE": 0.014362454414367676
+        },
+        {
+          "target": "Q6XUX3",
+          "max_train_ESM2_cosine": 0.9838720560073853,
+          "product_minus_compound_RMSE": 0.004166126251220703
+        },
+        {
+          "target": "Q6ZN16",
+          "max_train_ESM2_cosine": 0.9838738441467285,
+          "product_minus_compound_RMSE": 0.029978513717651367
+        },
+        {
+          "target": "Q6ZWH5",
+          "max_train_ESM2_cosine": 0.9684364199638367,
+          "product_minus_compound_RMSE": -0.16869401931762695
+        },
+        {
+          "target": "Q7KZI7",
+          "max_train_ESM2_cosine": 0.980900764465332,
+          "product_minus_compound_RMSE": -0.000853419303894043
+        },
+        {
+          "target": "Q7L7X3",
+          "max_train_ESM2_cosine": 0.9740176200866699,
+          "product_minus_compound_RMSE": -0.02974236011505127
+        },
+        {
+          "target": "Q86UE8",
+          "max_train_ESM2_cosine": 0.9591029286384583,
+          "product_minus_compound_RMSE": -0.06589603424072266
+        },
+        {
+          "target": "Q86UX6",
+          "max_train_ESM2_cosine": 0.9769487380981445,
+          "product_minus_compound_RMSE": 0.03240746259689331
+        },
+        {
+          "target": "Q86V86",
+          "max_train_ESM2_cosine": 0.9593023657798767,
+          "product_minus_compound_RMSE": 0.00368499755859375
+        },
+        {
+          "target": "Q86Y07",
+          "max_train_ESM2_cosine": 0.9609179496765137,
+          "product_minus_compound_RMSE": -0.05836319923400879
+        },
+        {
+          "target": "Q86YV6",
+          "max_train_ESM2_cosine": 0.9667629599571228,
+          "product_minus_compound_RMSE": -0.005251646041870117
+        },
+        {
+          "target": "Q86Z02",
+          "max_train_ESM2_cosine": 0.976723313331604,
+          "product_minus_compound_RMSE": 0.027063727378845215
+        },
+        {
+          "target": "Q8IU85",
+          "max_train_ESM2_cosine": 0.9630481600761414,
+          "product_minus_compound_RMSE": -0.058983445167541504
+        },
+        {
+          "target": "Q8IVH8",
+          "max_train_ESM2_cosine": 0.9767412543296814,
+          "product_minus_compound_RMSE": 0.014689028263092041
+        },
+        {
+          "target": "Q8IVW4",
+          "max_train_ESM2_cosine": 0.9818049669265747,
+          "product_minus_compound_RMSE": -0.04433321952819824
+        },
+        {
+          "target": "Q8IW41",
+          "max_train_ESM2_cosine": 0.9601940512657166,
+          "product_minus_compound_RMSE": -0.07632428407669067
+        },
+        {
+          "target": "Q8IWQ3",
+          "max_train_ESM2_cosine": 0.9819440245628357,
+          "product_minus_compound_RMSE": 0.013196587562561035
+        },
+        {
+          "target": "Q8IY84",
+          "max_train_ESM2_cosine": 0.9765080809593201,
+          "product_minus_compound_RMSE": -0.011208891868591309
+        },
+        {
+          "target": "Q8IYT8",
+          "max_train_ESM2_cosine": 0.9828221201896667,
+          "product_minus_compound_RMSE": 0.00867605209350586
+        },
+        {
+          "target": "Q8IZL9",
+          "max_train_ESM2_cosine": 0.9589043855667114,
+          "product_minus_compound_RMSE": -0.0913400650024414
+        },
+        {
+          "target": "Q8N4C8",
+          "max_train_ESM2_cosine": 0.9926636815071106,
+          "product_minus_compound_RMSE": -0.004270076751708984
+        },
+        {
+          "target": "Q8N568",
+          "max_train_ESM2_cosine": 0.9860418438911438,
+          "product_minus_compound_RMSE": -0.04346132278442383
+        },
+        {
+          "target": "Q8N5S9",
+          "max_train_ESM2_cosine": 0.9768778085708618,
+          "product_minus_compound_RMSE": -0.015400052070617676
+        },
+        {
+          "target": "Q8N752",
+          "max_train_ESM2_cosine": 0.918902575969696,
+          "product_minus_compound_RMSE": -0.025875568389892578
+        },
+        {
+          "target": "Q8NB16",
+          "max_train_ESM2_cosine": 0.9641878008842468,
+          "product_minus_compound_RMSE": 0.0026361942291259766
+        },
+        {
+          "target": "Q8NE63",
+          "max_train_ESM2_cosine": 0.9795616269111633,
+          "product_minus_compound_RMSE": 0.032228946685791016
+        },
+        {
+          "target": "Q8NEV4",
+          "max_train_ESM2_cosine": 0.983642578125,
+          "product_minus_compound_RMSE": -0.07173067331314087
+        },
+        {
+          "target": "Q8NFD2",
+          "max_train_ESM2_cosine": 0.979529857635498,
+          "product_minus_compound_RMSE": 0.020421981811523438
+        },
+        {
+          "target": "Q8NG66",
+          "max_train_ESM2_cosine": 0.9765123724937439,
+          "product_minus_compound_RMSE": -0.002995610237121582
+        },
+        {
+          "target": "Q8NI60",
+          "max_train_ESM2_cosine": 0.9764484763145447,
+          "product_minus_compound_RMSE": 0.06887531280517578
+        },
+        {
+          "target": "Q8TD08",
+          "max_train_ESM2_cosine": 0.9762519001960754,
+          "product_minus_compound_RMSE": 0.0166434645652771
+        },
+        {
+          "target": "Q8TD19",
+          "max_train_ESM2_cosine": 0.9811965227127075,
+          "product_minus_compound_RMSE": 0.030994296073913574
+        },
+        {
+          "target": "Q8TDC3",
+          "max_train_ESM2_cosine": 0.9796696901321411,
+          "product_minus_compound_RMSE": -0.013397693634033203
+        },
+        {
+          "target": "Q8TDR2",
+          "max_train_ESM2_cosine": 0.9563392996788025,
+          "product_minus_compound_RMSE": 0.005642950534820557
+        },
+        {
+          "target": "Q8TDX7",
+          "max_train_ESM2_cosine": 0.9287499785423279,
+          "product_minus_compound_RMSE": -0.03528738021850586
+        },
+        {
+          "target": "Q8TF76",
+          "max_train_ESM2_cosine": 0.978395938873291,
+          "product_minus_compound_RMSE": -0.007748723030090332
+        },
+        {
+          "target": "Q8WTQ7",
+          "max_train_ESM2_cosine": 0.9646723866462708,
+          "product_minus_compound_RMSE": -0.023404836654663086
+        },
+        {
+          "target": "Q8WU08",
+          "max_train_ESM2_cosine": 0.9680776000022888,
+          "product_minus_compound_RMSE": -0.0017861723899841309
+        },
+        {
+          "target": "Q8WXR4",
+          "max_train_ESM2_cosine": 0.9791609644889832,
+          "product_minus_compound_RMSE": -0.055912137031555176
+        },
+        {
+          "target": "Q92630",
+          "max_train_ESM2_cosine": 0.983527660369873,
+          "product_minus_compound_RMSE": -0.008463144302368164
+        },
+        {
+          "target": "Q92772",
+          "max_train_ESM2_cosine": 0.9830609560012817,
+          "product_minus_compound_RMSE": -0.03502929210662842
+        },
+        {
+          "target": "Q92918",
+          "max_train_ESM2_cosine": 0.9784576296806335,
+          "product_minus_compound_RMSE": 0.019229650497436523
+        },
+        {
+          "target": "Q96BR1",
+          "max_train_ESM2_cosine": 0.9720726013183594,
+          "product_minus_compound_RMSE": -0.014501750469207764
+        },
+        {
+          "target": "Q96D53",
+          "max_train_ESM2_cosine": 0.966070830821991,
+          "product_minus_compound_RMSE": -0.011523127555847168
+        },
+        {
+          "target": "Q96GD4",
+          "max_train_ESM2_cosine": 0.9711812138557434,
+          "product_minus_compound_RMSE": 0.07520043849945068
+        },
+        {
+          "target": "Q96L34",
+          "max_train_ESM2_cosine": 0.9825568199157715,
+          "product_minus_compound_RMSE": -0.03470563888549805
+        },
+        {
+          "target": "Q96NX5",
+          "max_train_ESM2_cosine": 0.9726452827453613,
+          "product_minus_compound_RMSE": -0.013660430908203125
+        },
+        {
+          "target": "Q96PN8",
+          "max_train_ESM2_cosine": 0.9409542083740234,
+          "product_minus_compound_RMSE": -0.06891965866088867
+        },
+        {
+          "target": "Q96PY6",
+          "max_train_ESM2_cosine": 0.9908292889595032,
+          "product_minus_compound_RMSE": 0.019741177558898926
+        },
+        {
+          "target": "Q96Q40",
+          "max_train_ESM2_cosine": 0.9722002148628235,
+          "product_minus_compound_RMSE": -0.007650911808013916
+        },
+        {
+          "target": "Q96RR4",
+          "max_train_ESM2_cosine": 0.9823700785636902,
+          "product_minus_compound_RMSE": -0.002592802047729492
+        },
+        {
+          "target": "Q96SB4",
+          "max_train_ESM2_cosine": 0.9806544184684753,
+          "product_minus_compound_RMSE": 0.0645264983177185
+        },
+        {
+          "target": "Q99558",
+          "max_train_ESM2_cosine": 0.9817373156547546,
+          "product_minus_compound_RMSE": 0.04476630687713623
+        },
+        {
+          "target": "Q99640",
+          "max_train_ESM2_cosine": 0.9240533709526062,
+          "product_minus_compound_RMSE": 0.021259665489196777
+        },
+        {
+          "target": "Q99683",
+          "max_train_ESM2_cosine": 0.9844104051589966,
+          "product_minus_compound_RMSE": 0.005313754081726074
+        },
+        {
+          "target": "Q99759",
+          "max_train_ESM2_cosine": 0.9747056365013123,
+          "product_minus_compound_RMSE": -0.012475907802581787
+        },
+        {
+          "target": "Q99986",
+          "max_train_ESM2_cosine": 0.9379836320877075,
+          "product_minus_compound_RMSE": -0.053503990173339844
+        },
+        {
+          "target": "Q9BQI3",
+          "max_train_ESM2_cosine": 0.9861621260643005,
+          "product_minus_compound_RMSE": -0.08461600542068481
+        },
+        {
+          "target": "Q9BRS2",
+          "max_train_ESM2_cosine": 0.966600239276886,
+          "product_minus_compound_RMSE": 0.019685566425323486
+        },
+        {
+          "target": "Q9BUB5",
+          "max_train_ESM2_cosine": 0.9818300604820251,
+          "product_minus_compound_RMSE": 0.0025127530097961426
+        },
+        {
+          "target": "Q9BVS4",
+          "max_train_ESM2_cosine": 0.9818214774131775,
+          "product_minus_compound_RMSE": 0.011982738971710205
+        },
+        {
+          "target": "Q9BWU1",
+          "max_train_ESM2_cosine": 0.9252300262451172,
+          "product_minus_compound_RMSE": 0.008858442306518555
+        },
+        {
+          "target": "Q9BXA7",
+          "max_train_ESM2_cosine": 0.9547163844108582,
+          "product_minus_compound_RMSE": -0.02660238742828369
+        },
+        {
+          "target": "Q9BYT3",
+          "max_train_ESM2_cosine": 0.9849098324775696,
+          "product_minus_compound_RMSE": 0.00027298927307128906
+        },
+        {
+          "target": "Q9BZL6",
+          "max_train_ESM2_cosine": 0.9460841417312622,
+          "product_minus_compound_RMSE": 0.017748534679412842
+        },
+        {
+          "target": "Q9C098",
+          "max_train_ESM2_cosine": 0.9831372499465942,
+          "product_minus_compound_RMSE": 0.008838176727294922
+        },
+        {
+          "target": "Q9H093",
+          "max_train_ESM2_cosine": 0.9847654700279236,
+          "product_minus_compound_RMSE": -0.0322110652923584
+        },
+        {
+          "target": "Q9H0K1",
+          "max_train_ESM2_cosine": 0.9857004284858704,
+          "product_minus_compound_RMSE": -0.008527159690856934
+        },
+        {
+          "target": "Q9H1R3",
+          "max_train_ESM2_cosine": 0.9835297465324402,
+          "product_minus_compound_RMSE": -0.03935372829437256
+        },
+        {
+          "target": "Q9H2G2",
+          "max_train_ESM2_cosine": 0.9824034571647644,
+          "product_minus_compound_RMSE": 0.005568385124206543
+        },
+        {
+          "target": "Q9H2K8",
+          "max_train_ESM2_cosine": 0.9686518907546997,
+          "product_minus_compound_RMSE": 0.005942583084106445
+        },
+        {
+          "target": "Q9H2X6",
+          "max_train_ESM2_cosine": 0.9778909087181091,
+          "product_minus_compound_RMSE": -0.018831849098205566
+        },
+        {
+          "target": "Q9H3Y6",
+          "max_train_ESM2_cosine": 0.9593119025230408,
+          "product_minus_compound_RMSE": 0.010135769844055176
+        },
+        {
+          "target": "Q9H422",
+          "max_train_ESM2_cosine": 0.9853740930557251,
+          "product_minus_compound_RMSE": 0.011487185955047607
+        },
+        {
+          "target": "Q9H4B4",
+          "max_train_ESM2_cosine": 0.9720622301101685,
+          "product_minus_compound_RMSE": 0.03225409984588623
+        },
+        {
+          "target": "Q9HAZ1",
+          "max_train_ESM2_cosine": 0.9645882844924927,
+          "product_minus_compound_RMSE": 0.00040030479431152344
+        },
+        {
+          "target": "Q9HBH9",
+          "max_train_ESM2_cosine": 0.9736993908882141,
+          "product_minus_compound_RMSE": -0.00883793830871582
+        },
+        {
+          "target": "Q9HBY8",
+          "max_train_ESM2_cosine": 0.9561467170715332,
+          "product_minus_compound_RMSE": 0.027192354202270508
+        },
+        {
+          "target": "Q9HC98",
+          "max_train_ESM2_cosine": 0.9277238845825195,
+          "product_minus_compound_RMSE": 0.0007077455520629883
+        },
+        {
+          "target": "Q9HCP0",
+          "max_train_ESM2_cosine": 0.9488874673843384,
+          "product_minus_compound_RMSE": 0.08361160755157471
+        },
+        {
+          "target": "Q9NQU5",
+          "max_train_ESM2_cosine": 0.9863038063049316,
+          "product_minus_compound_RMSE": -0.010985732078552246
+        },
+        {
+          "target": "Q9NRH2",
+          "max_train_ESM2_cosine": 0.9904603362083435,
+          "product_minus_compound_RMSE": 0.037552475929260254
+        },
+        {
+          "target": "Q9NRM7",
+          "max_train_ESM2_cosine": 0.9888297319412231,
+          "product_minus_compound_RMSE": 0.02965259552001953
+        },
+        {
+          "target": "Q9NRP7",
+          "max_train_ESM2_cosine": 0.9752539992332458,
+          "product_minus_compound_RMSE": 0.06215578317642212
+        },
+        {
+          "target": "Q9NSY1",
+          "max_train_ESM2_cosine": 0.9914432764053345,
+          "product_minus_compound_RMSE": 0.04400908946990967
+        },
+        {
+          "target": "Q9NWZ3",
+          "max_train_ESM2_cosine": 0.9754871726036072,
+          "product_minus_compound_RMSE": 0.014529585838317871
+        },
+        {
+          "target": "Q9NY57",
+          "max_train_ESM2_cosine": 0.9669284820556641,
+          "product_minus_compound_RMSE": 0.067679762840271
+        },
+        {
+          "target": "Q9NYL2",
+          "max_train_ESM2_cosine": 0.9663162231445312,
+          "product_minus_compound_RMSE": 0.022687792778015137
+        },
+        {
+          "target": "Q9NYV4",
+          "max_train_ESM2_cosine": 0.9928078651428223,
+          "product_minus_compound_RMSE": -0.010582447052001953
+        },
+        {
+          "target": "Q9NYY3",
+          "max_train_ESM2_cosine": 0.9745602011680603,
+          "product_minus_compound_RMSE": -0.09554648399353027
+        },
+        {
+          "target": "Q9P0L2",
+          "max_train_ESM2_cosine": 0.9789425730705261,
+          "product_minus_compound_RMSE": -0.027881503105163574
+        },
+        {
+          "target": "Q9P1W9",
+          "max_train_ESM2_cosine": 0.942682683467865,
+          "product_minus_compound_RMSE": -0.0690222978591919
+        },
+        {
+          "target": "Q9P286",
+          "max_train_ESM2_cosine": 0.9850307703018188,
+          "product_minus_compound_RMSE": -0.04624676704406738
+        },
+        {
+          "target": "Q9P289",
+          "max_train_ESM2_cosine": 0.9731889963150024,
+          "product_minus_compound_RMSE": -0.019597411155700684
+        },
+        {
+          "target": "Q9P2K8",
+          "max_train_ESM2_cosine": 0.986025333404541,
+          "product_minus_compound_RMSE": -0.019192934036254883
+        },
+        {
+          "target": "Q9UBE8",
+          "max_train_ESM2_cosine": 0.9253212213516235,
+          "product_minus_compound_RMSE": 0.010904192924499512
+        },
+        {
+          "target": "Q9UEE5",
+          "max_train_ESM2_cosine": 0.9573931097984314,
+          "product_minus_compound_RMSE": -0.0005309581756591797
+        },
+        {
+          "target": "Q9UEW8",
+          "max_train_ESM2_cosine": 0.9436864852905273,
+          "product_minus_compound_RMSE": -0.07264775037765503
+        },
+        {
+          "target": "Q9UF33",
+          "max_train_ESM2_cosine": 0.9839421510696411,
+          "product_minus_compound_RMSE": -0.0015101432800292969
+        },
+        {
+          "target": "Q9UHD2",
+          "max_train_ESM2_cosine": 0.976751446723938,
+          "product_minus_compound_RMSE": 0.017174482345581055
+        },
+        {
+          "target": "Q9UIK4",
+          "max_train_ESM2_cosine": 0.970757007598877,
+          "product_minus_compound_RMSE": -0.01533597707748413
+        },
+        {
+          "target": "Q9UK32",
+          "max_train_ESM2_cosine": 0.9725466966629028,
+          "product_minus_compound_RMSE": -0.0410650372505188
+        },
+        {
+          "target": "Q9UKE5",
+          "max_train_ESM2_cosine": 0.9936217665672302,
+          "product_minus_compound_RMSE": -0.016660690307617188
+        },
+        {
+          "target": "Q9UKI8",
+          "max_train_ESM2_cosine": 0.9490970969200134,
+          "product_minus_compound_RMSE": -0.11032229661941528
+        },
+        {
+          "target": "Q9UL54",
+          "max_train_ESM2_cosine": 0.9774917960166931,
+          "product_minus_compound_RMSE": -0.0017254352569580078
+        },
+        {
+          "target": "Q9UM73",
+          "max_train_ESM2_cosine": 0.9673972129821777,
+          "product_minus_compound_RMSE": -0.04238414764404297
+        },
+        {
+          "target": "Q9UPE1",
+          "max_train_ESM2_cosine": 0.9792316555976868,
+          "product_minus_compound_RMSE": 0.03325021266937256
+        },
+        {
+          "target": "Q9UPZ9",
+          "max_train_ESM2_cosine": 0.9845558404922485,
+          "product_minus_compound_RMSE": -0.028276801109313965
+        },
+        {
+          "target": "Q9UQ88",
+          "max_train_ESM2_cosine": 0.9715955853462219,
+          "product_minus_compound_RMSE": 0.013195276260375977
+        },
+        {
+          "target": "Q9UQB9",
+          "max_train_ESM2_cosine": 0.9622955322265625,
+          "product_minus_compound_RMSE": 0.0499645471572876
+        },
+        {
+          "target": "Q9UQM7",
+          "max_train_ESM2_cosine": 0.9781767725944519,
+          "product_minus_compound_RMSE": -0.005240440368652344
+        },
+        {
+          "target": "Q9Y243",
+          "max_train_ESM2_cosine": 0.9250198602676392,
+          "product_minus_compound_RMSE": -0.02091360092163086
+        },
+        {
+          "target": "Q9Y2H1",
+          "max_train_ESM2_cosine": 0.9726614356040955,
+          "product_minus_compound_RMSE": -0.02145671844482422
+        },
+        {
+          "target": "Q9Y2H9",
+          "max_train_ESM2_cosine": 0.9883211255073547,
+          "product_minus_compound_RMSE": 0.02267235517501831
+        },
+        {
+          "target": "Q9Y2K2",
+          "max_train_ESM2_cosine": 0.990331768989563,
+          "product_minus_compound_RMSE": 0.020607709884643555
+        },
+        {
+          "target": "Q9Y2U5",
+          "max_train_ESM2_cosine": 0.9724936485290527,
+          "product_minus_compound_RMSE": -0.006152927875518799
+        },
+        {
+          "target": "Q9Y3S1",
+          "max_train_ESM2_cosine": 0.9842182397842407,
+          "product_minus_compound_RMSE": 0.1245722770690918
+        },
+        {
+          "target": "Q9Y463",
+          "max_train_ESM2_cosine": 0.9808984994888306,
+          "product_minus_compound_RMSE": -0.026171088218688965
+        },
+        {
+          "target": "Q9Y4B6",
+          "max_train_ESM2_cosine": 0.9880296587944031,
+          "product_minus_compound_RMSE": -0.14685297012329102
+        },
+        {
+          "target": "Q9Y4K4",
+          "max_train_ESM2_cosine": 0.9738147854804993,
+          "product_minus_compound_RMSE": 0.057091712951660156
+        },
+        {
+          "target": "Q9Y572",
+          "max_train_ESM2_cosine": 0.9775528311729431,
+          "product_minus_compound_RMSE": 0.05611681938171387
+        },
+        {
+          "target": "Q9Y5S2",
+          "max_train_ESM2_cosine": 0.9901728630065918,
+          "product_minus_compound_RMSE": 0.017075955867767334
+        },
+        {
+          "target": "Q9Y616",
+          "max_train_ESM2_cosine": 0.8861246109008789,
+          "product_minus_compound_RMSE": 0.048732638359069824
+        },
+        {
+          "target": "Q9Y6E0",
+          "max_train_ESM2_cosine": 0.9757184386253357,
+          "product_minus_compound_RMSE": 0.022324740886688232
+        },
+        {
+          "target": "Q9Y6M4",
+          "max_train_ESM2_cosine": 0.9541687965393066,
+          "product_minus_compound_RMSE": 0.08567547798156738
+        },
+        {
+          "target": "Q9Y6R4",
+          "max_train_ESM2_cosine": 0.9865474104881287,
+          "product_minus_compound_RMSE": -0.03421664237976074
+        }
+      ]
+    },
+    "Ki": {
+      "summary": {
+        "n_targets": 197,
+        "unmatched_targets": [],
+        "spearman_r": -0.032068849690314524,
+        "pearson_r": 0.09285258053701953,
+        "quartiles": [
+          {
+            "quartile": 1,
+            "n": 49,
+            "median_max_train_similarity": 0.9481871724128723,
+            "mean_delta_product_minus_compound": -0.01591337213710863,
+            "targets_improved": 25
+          },
+          {
+            "quartile": 2,
+            "n": 49,
+            "median_max_train_similarity": 0.9688202738761902,
+            "mean_delta_product_minus_compound": 0.02000922633677113,
+            "targets_improved": 20
+          },
+          {
+            "quartile": 3,
+            "n": 49,
+            "median_max_train_similarity": 0.9783117175102234,
+            "mean_delta_product_minus_compound": 0.002722348485674177,
+            "targets_improved": 26
+          },
+          {
+            "quartile": 4,
+            "n": 50,
+            "median_max_train_similarity": 0.9850355684757233,
+            "mean_delta_product_minus_compound": 0.004604300856590271,
+            "targets_improved": 19
+          }
+        ]
+      },
+      "targets": [
+        {
+          "target": "O00141",
+          "max_train_ESM2_cosine": 0.9664111137390137,
+          "product_minus_compound_RMSE": -0.09059453010559082
+        },
+        {
+          "target": "O00311",
+          "max_train_ESM2_cosine": 0.9780948758125305,
+          "product_minus_compound_RMSE": 0.03313601016998291
+        },
+        {
+          "target": "O00444",
+          "max_train_ESM2_cosine": 0.9866802096366882,
+          "product_minus_compound_RMSE": 0.01000368595123291
+        },
+        {
+          "target": "O14578",
+          "max_train_ESM2_cosine": 0.9539827704429626,
+          "product_minus_compound_RMSE": -0.3243521451950073
+        },
+        {
+          "target": "O14757",
+          "max_train_ESM2_cosine": 0.9543206095695496,
+          "product_minus_compound_RMSE": 0.10008716583251953
+        },
+        {
+          "target": "O14920",
+          "max_train_ESM2_cosine": 0.9862390756607056,
+          "product_minus_compound_RMSE": 0.009558439254760742
+        },
+        {
+          "target": "O14936",
+          "max_train_ESM2_cosine": 0.980958878993988,
+          "product_minus_compound_RMSE": 0.0923798680305481
+        },
+        {
+          "target": "O14965",
+          "max_train_ESM2_cosine": 0.9739441871643066,
+          "product_minus_compound_RMSE": -0.0024194717407226562
+        },
+        {
+          "target": "O14976",
+          "max_train_ESM2_cosine": 0.9873449206352234,
+          "product_minus_compound_RMSE": -0.06340634822845459
+        },
+        {
+          "target": "O15111",
+          "max_train_ESM2_cosine": 0.9846290946006775,
+          "product_minus_compound_RMSE": -0.018407106399536133
+        },
+        {
+          "target": "O15264",
+          "max_train_ESM2_cosine": 0.9625810980796814,
+          "product_minus_compound_RMSE": -0.18336200714111328
+        },
+        {
+          "target": "O15530",
+          "max_train_ESM2_cosine": 0.9688202738761902,
+          "product_minus_compound_RMSE": 0.09858858585357666
+        },
+        {
+          "target": "O43318",
+          "max_train_ESM2_cosine": 0.9737529754638672,
+          "product_minus_compound_RMSE": -0.09856259822845459
+        },
+        {
+          "target": "O60285",
+          "max_train_ESM2_cosine": 0.987221896648407,
+          "product_minus_compound_RMSE": 0.11169147491455078
+        },
+        {
+          "target": "O60674",
+          "max_train_ESM2_cosine": 0.9827839732170105,
+          "product_minus_compound_RMSE": 0.01932060718536377
+        },
+        {
+          "target": "O75116",
+          "max_train_ESM2_cosine": 0.9736871123313904,
+          "product_minus_compound_RMSE": 0.07092571258544922
+        },
+        {
+          "target": "O75582",
+          "max_train_ESM2_cosine": 0.9732199907302856,
+          "product_minus_compound_RMSE": -0.10527890920639038
+        },
+        {
+          "target": "O75676",
+          "max_train_ESM2_cosine": 0.9656915068626404,
+          "product_minus_compound_RMSE": -0.1071014404296875
+        },
+        {
+          "target": "O75716",
+          "max_train_ESM2_cosine": 0.9515968561172485,
+          "product_minus_compound_RMSE": -0.0971153974533081
+        },
+        {
+          "target": "O94768",
+          "max_train_ESM2_cosine": 0.9564875960350037,
+          "product_minus_compound_RMSE": -0.024731159210205078
+        },
+        {
+          "target": "O94804",
+          "max_train_ESM2_cosine": 0.9817144274711609,
+          "product_minus_compound_RMSE": -0.018408656120300293
+        },
+        {
+          "target": "O96013",
+          "max_train_ESM2_cosine": 0.9823622107505798,
+          "product_minus_compound_RMSE": -0.02603018283843994
+        },
+        {
+          "target": "O96017",
+          "max_train_ESM2_cosine": 0.9645169377326965,
+          "product_minus_compound_RMSE": 0.1407785415649414
+        },
+        {
+          "target": "P00519",
+          "max_train_ESM2_cosine": 0.9893786311149597,
+          "product_minus_compound_RMSE": -0.013724327087402344
+        },
+        {
+          "target": "P00533",
+          "max_train_ESM2_cosine": 0.961095929145813,
+          "product_minus_compound_RMSE": 0.027742624282836914
+        },
+        {
+          "target": "P04049",
+          "max_train_ESM2_cosine": 0.96943598985672,
+          "product_minus_compound_RMSE": 0.15746450424194336
+        },
+        {
+          "target": "P04626",
+          "max_train_ESM2_cosine": 0.9612544178962708,
+          "product_minus_compound_RMSE": 0.028574228286743164
+        },
+        {
+          "target": "P04629",
+          "max_train_ESM2_cosine": 0.9481871724128723,
+          "product_minus_compound_RMSE": 0.06596505641937256
+        },
+        {
+          "target": "P05129",
+          "max_train_ESM2_cosine": 0.9660282135009766,
+          "product_minus_compound_RMSE": 0.025043010711669922
+        },
+        {
+          "target": "P05771",
+          "max_train_ESM2_cosine": 0.9571165442466736,
+          "product_minus_compound_RMSE": 0.0511624813079834
+        },
+        {
+          "target": "P06213",
+          "max_train_ESM2_cosine": 0.9813500642776489,
+          "product_minus_compound_RMSE": -0.05749356746673584
+        },
+        {
+          "target": "P06239",
+          "max_train_ESM2_cosine": 0.9537850618362427,
+          "product_minus_compound_RMSE": -0.008794188499450684
+        },
+        {
+          "target": "P06241",
+          "max_train_ESM2_cosine": 0.9548241496086121,
+          "product_minus_compound_RMSE": -0.16724658012390137
+        },
+        {
+          "target": "P06493",
+          "max_train_ESM2_cosine": 0.9420644640922546,
+          "product_minus_compound_RMSE": -0.004867613315582275
+        },
+        {
+          "target": "P07333",
+          "max_train_ESM2_cosine": 0.9815059900283813,
+          "product_minus_compound_RMSE": 0.012925863265991211
+        },
+        {
+          "target": "P07947",
+          "max_train_ESM2_cosine": 0.9525255560874939,
+          "product_minus_compound_RMSE": -0.0037899017333984375
+        },
+        {
+          "target": "P07948",
+          "max_train_ESM2_cosine": 0.9419609904289246,
+          "product_minus_compound_RMSE": -0.11117839813232422
+        },
+        {
+          "target": "P07949",
+          "max_train_ESM2_cosine": 0.9836309552192688,
+          "product_minus_compound_RMSE": -0.017382383346557617
+        },
+        {
+          "target": "P08069",
+          "max_train_ESM2_cosine": 0.9844745993614197,
+          "product_minus_compound_RMSE": 0.006223082542419434
+        },
+        {
+          "target": "P08581",
+          "max_train_ESM2_cosine": 0.9817708134651184,
+          "product_minus_compound_RMSE": -0.01990032196044922
+        },
+        {
+          "target": "P08631",
+          "max_train_ESM2_cosine": 0.9502775073051453,
+          "product_minus_compound_RMSE": -0.24431592226028442
+        },
+        {
+          "target": "P08922",
+          "max_train_ESM2_cosine": 0.9848304986953735,
+          "product_minus_compound_RMSE": 0.025938868522644043
+        },
+        {
+          "target": "P09619",
+          "max_train_ESM2_cosine": 0.9845132827758789,
+          "product_minus_compound_RMSE": 0.008450746536254883
+        },
+        {
+          "target": "P09769",
+          "max_train_ESM2_cosine": 0.9604784846305847,
+          "product_minus_compound_RMSE": -0.16318166255950928
+        },
+        {
+          "target": "P10721",
+          "max_train_ESM2_cosine": 0.9871960878372192,
+          "product_minus_compound_RMSE": -0.01672571897506714
+        },
+        {
+          "target": "P11309",
+          "max_train_ESM2_cosine": 0.956059455871582,
+          "product_minus_compound_RMSE": 0.06261575222015381
+        },
+        {
+          "target": "P11362",
+          "max_train_ESM2_cosine": 0.9737583994865417,
+          "product_minus_compound_RMSE": 0.02270674705505371
+        },
+        {
+          "target": "P11802",
+          "max_train_ESM2_cosine": 0.9559704661369324,
+          "product_minus_compound_RMSE": -0.029629290103912354
+        },
+        {
+          "target": "P12931",
+          "max_train_ESM2_cosine": 0.9599311947822571,
+          "product_minus_compound_RMSE": -0.13949769735336304
+        },
+        {
+          "target": "P15056",
+          "max_train_ESM2_cosine": 0.972250759601593,
+          "product_minus_compound_RMSE": 0.14179491996765137
+        },
+        {
+          "target": "P15735",
+          "max_train_ESM2_cosine": 0.9748893976211548,
+          "product_minus_compound_RMSE": -0.16084051132202148
+        },
+        {
+          "target": "P16234",
+          "max_train_ESM2_cosine": 0.9856929183006287,
+          "product_minus_compound_RMSE": 0.04598808288574219
+        },
+        {
+          "target": "P17252",
+          "max_train_ESM2_cosine": 0.9573766589164734,
+          "product_minus_compound_RMSE": 0.04720187187194824
+        },
+        {
+          "target": "P17612",
+          "max_train_ESM2_cosine": 0.9138343930244446,
+          "product_minus_compound_RMSE": -0.2661062479019165
+        },
+        {
+          "target": "P17948",
+          "max_train_ESM2_cosine": 0.981582760810852,
+          "product_minus_compound_RMSE": -0.03815793991088867
+        },
+        {
+          "target": "P19525",
+          "max_train_ESM2_cosine": 0.9783117175102234,
+          "product_minus_compound_RMSE": -0.1665358543395996
+        },
+        {
+          "target": "P19784",
+          "max_train_ESM2_cosine": 0.9096595644950867,
+          "product_minus_compound_RMSE": 0.17520266771316528
+        },
+        {
+          "target": "P21675",
+          "max_train_ESM2_cosine": 0.9639585614204407,
+          "product_minus_compound_RMSE": 0.14779067039489746
+        },
+        {
+          "target": "P21802",
+          "max_train_ESM2_cosine": 0.969289243221283,
+          "product_minus_compound_RMSE": -0.001210331916809082
+        },
+        {
+          "target": "P22455",
+          "max_train_ESM2_cosine": 0.9690489768981934,
+          "product_minus_compound_RMSE": 0.03087526559829712
+        },
+        {
+          "target": "P22607",
+          "max_train_ESM2_cosine": 0.9714519381523132,
+          "product_minus_compound_RMSE": 0.014677047729492188
+        },
+        {
+          "target": "P22612",
+          "max_train_ESM2_cosine": 0.9275862574577332,
+          "product_minus_compound_RMSE": -0.043730735778808594
+        },
+        {
+          "target": "P23443",
+          "max_train_ESM2_cosine": 0.9747282266616821,
+          "product_minus_compound_RMSE": 0.03116530179977417
+        },
+        {
+          "target": "P23458",
+          "max_train_ESM2_cosine": 0.9826362729072571,
+          "product_minus_compound_RMSE": 0.06492972373962402
+        },
+        {
+          "target": "P24723",
+          "max_train_ESM2_cosine": 0.9733802080154419,
+          "product_minus_compound_RMSE": 0.11208784580230713
+        },
+        {
+          "target": "P24941",
+          "max_train_ESM2_cosine": 0.9381418228149414,
+          "product_minus_compound_RMSE": -0.005262613296508789
+        },
+        {
+          "target": "P25098",
+          "max_train_ESM2_cosine": 0.982916533946991,
+          "product_minus_compound_RMSE": 0.04875898361206055
+        },
+        {
+          "target": "P27361",
+          "max_train_ESM2_cosine": 0.9461119771003723,
+          "product_minus_compound_RMSE": -0.18665742874145508
+        },
+        {
+          "target": "P27448",
+          "max_train_ESM2_cosine": 0.9769994020462036,
+          "product_minus_compound_RMSE": -0.10119056701660156
+        },
+        {
+          "target": "P28482",
+          "max_train_ESM2_cosine": 0.9320473074913025,
+          "product_minus_compound_RMSE": 0.12046682834625244
+        },
+        {
+          "target": "P29317",
+          "max_train_ESM2_cosine": 0.9853753447532654,
+          "product_minus_compound_RMSE": -0.025430500507354736
+        },
+        {
+          "target": "P29323",
+          "max_train_ESM2_cosine": 0.9831910133361816,
+          "product_minus_compound_RMSE": 0.041533470153808594
+        },
+        {
+          "target": "P29597",
+          "max_train_ESM2_cosine": 0.9823746085166931,
+          "product_minus_compound_RMSE": 0.0015475749969482422
+        },
+        {
+          "target": "P30291",
+          "max_train_ESM2_cosine": 0.9689842462539673,
+          "product_minus_compound_RMSE": 0.18686091899871826
+        },
+        {
+          "target": "P30530",
+          "max_train_ESM2_cosine": 0.9583465456962585,
+          "product_minus_compound_RMSE": 0.07834970951080322
+        },
+        {
+          "target": "P31749",
+          "max_train_ESM2_cosine": 0.9313125014305115,
+          "product_minus_compound_RMSE": 0.16325676441192627
+        },
+        {
+          "target": "P31751",
+          "max_train_ESM2_cosine": 0.9296626448631287,
+          "product_minus_compound_RMSE": 0.14391553401947021
+        },
+        {
+          "target": "P33981",
+          "max_train_ESM2_cosine": 0.9823890924453735,
+          "product_minus_compound_RMSE": 0.09054422378540039
+        },
+        {
+          "target": "P34947",
+          "max_train_ESM2_cosine": 0.9393541216850281,
+          "product_minus_compound_RMSE": 0.037364184856414795
+        },
+        {
+          "target": "P35916",
+          "max_train_ESM2_cosine": 0.9835607409477234,
+          "product_minus_compound_RMSE": 0.0006551742553710938
+        },
+        {
+          "target": "P35968",
+          "max_train_ESM2_cosine": 0.9862596392631531,
+          "product_minus_compound_RMSE": 0.003081679344177246
+        },
+        {
+          "target": "P36507",
+          "max_train_ESM2_cosine": 0.96339350938797,
+          "product_minus_compound_RMSE": -0.07028460502624512
+        },
+        {
+          "target": "P36888",
+          "max_train_ESM2_cosine": 0.9850403666496277,
+          "product_minus_compound_RMSE": -0.002679109573364258
+        },
+        {
+          "target": "P36897",
+          "max_train_ESM2_cosine": 0.9727291464805603,
+          "product_minus_compound_RMSE": 0.02295529842376709
+        },
+        {
+          "target": "P41240",
+          "max_train_ESM2_cosine": 0.9743103981018066,
+          "product_minus_compound_RMSE": -0.13718175888061523
+        },
+        {
+          "target": "P42336",
+          "max_train_ESM2_cosine": 0.9784709215164185,
+          "product_minus_compound_RMSE": 0.056371331214904785
+        },
+        {
+          "target": "P42345",
+          "max_train_ESM2_cosine": 0.9846841096878052,
+          "product_minus_compound_RMSE": 0.09602272510528564
+        },
+        {
+          "target": "P42680",
+          "max_train_ESM2_cosine": 0.9704092144966125,
+          "product_minus_compound_RMSE": 0.11893987655639648
+        },
+        {
+          "target": "P42681",
+          "max_train_ESM2_cosine": 0.9754630923271179,
+          "product_minus_compound_RMSE": 0.08114480972290039
+        },
+        {
+          "target": "P42684",
+          "max_train_ESM2_cosine": 0.9904689192771912,
+          "product_minus_compound_RMSE": -0.1835188865661621
+        },
+        {
+          "target": "P42685",
+          "max_train_ESM2_cosine": 0.9665075540542603,
+          "product_minus_compound_RMSE": -0.0916891098022461
+        },
+        {
+          "target": "P43403",
+          "max_train_ESM2_cosine": 0.983971893787384,
+          "product_minus_compound_RMSE": -0.06704795360565186
+        },
+        {
+          "target": "P43405",
+          "max_train_ESM2_cosine": 0.9848546981811523,
+          "product_minus_compound_RMSE": 0.03745049238204956
+        },
+        {
+          "target": "P45983",
+          "max_train_ESM2_cosine": 0.9531846046447754,
+          "product_minus_compound_RMSE": 0.10660642385482788
+        },
+        {
+          "target": "P45984",
+          "max_train_ESM2_cosine": 0.9537672400474548,
+          "product_minus_compound_RMSE": 0.15074419975280762
+        },
+        {
+          "target": "P48729",
+          "max_train_ESM2_cosine": 0.9117628931999207,
+          "product_minus_compound_RMSE": -0.3810584545135498
+        },
+        {
+          "target": "P48730",
+          "max_train_ESM2_cosine": 0.9477214813232422,
+          "product_minus_compound_RMSE": 0.22313737869262695
+        },
+        {
+          "target": "P48736",
+          "max_train_ESM2_cosine": 0.9845864176750183,
+          "product_minus_compound_RMSE": 0.08284056186676025
+        },
+        {
+          "target": "P49137",
+          "max_train_ESM2_cosine": 0.929365336894989,
+          "product_minus_compound_RMSE": -0.11565053462982178
+        },
+        {
+          "target": "P49759",
+          "max_train_ESM2_cosine": 0.9667633175849915,
+          "product_minus_compound_RMSE": 0.0019504427909851074
+        },
+        {
+          "target": "P49761",
+          "max_train_ESM2_cosine": 0.97267085313797,
+          "product_minus_compound_RMSE": -0.032587528228759766
+        },
+        {
+          "target": "P49840",
+          "max_train_ESM2_cosine": 0.9811674952507019,
+          "product_minus_compound_RMSE": 0.031972527503967285
+        },
+        {
+          "target": "P49841",
+          "max_train_ESM2_cosine": 0.9767493605613708,
+          "product_minus_compound_RMSE": -0.006843090057373047
+        },
+        {
+          "target": "P50613",
+          "max_train_ESM2_cosine": 0.9654958844184875,
+          "product_minus_compound_RMSE": -0.023389816284179688
+        },
+        {
+          "target": "P50750",
+          "max_train_ESM2_cosine": 0.9666075706481934,
+          "product_minus_compound_RMSE": 0.04906177520751953
+        },
+        {
+          "target": "P51451",
+          "max_train_ESM2_cosine": 0.9650881886482239,
+          "product_minus_compound_RMSE": -0.014297693967819214
+        },
+        {
+          "target": "P51617",
+          "max_train_ESM2_cosine": 0.9767482876777649,
+          "product_minus_compound_RMSE": 0.023518681526184082
+        },
+        {
+          "target": "P51812",
+          "max_train_ESM2_cosine": 0.9726265072822571,
+          "product_minus_compound_RMSE": -0.07821893692016602
+        },
+        {
+          "target": "P51813",
+          "max_train_ESM2_cosine": 0.9831183552742004,
+          "product_minus_compound_RMSE": -0.0017393827438354492
+        },
+        {
+          "target": "P52333",
+          "max_train_ESM2_cosine": 0.9791411757469177,
+          "product_minus_compound_RMSE": -0.0055702924728393555
+        },
+        {
+          "target": "P53350",
+          "max_train_ESM2_cosine": 0.9647638201713562,
+          "product_minus_compound_RMSE": -0.011901497840881348
+        },
+        {
+          "target": "P53355",
+          "max_train_ESM2_cosine": 0.982147216796875,
+          "product_minus_compound_RMSE": 0.07143497467041016
+        },
+        {
+          "target": "P53667",
+          "max_train_ESM2_cosine": 0.9711588025093079,
+          "product_minus_compound_RMSE": -0.03260993957519531
+        },
+        {
+          "target": "P53778",
+          "max_train_ESM2_cosine": 0.9606666564941406,
+          "product_minus_compound_RMSE": -0.27287912368774414
+        },
+        {
+          "target": "P53779",
+          "max_train_ESM2_cosine": 0.9555656313896179,
+          "product_minus_compound_RMSE": -0.10489886999130249
+        },
+        {
+          "target": "P54760",
+          "max_train_ESM2_cosine": 0.9802002310752869,
+          "product_minus_compound_RMSE": 0.026890039443969727
+        },
+        {
+          "target": "P54762",
+          "max_train_ESM2_cosine": 0.9826022982597351,
+          "product_minus_compound_RMSE": 0.05164813995361328
+        },
+        {
+          "target": "P54764",
+          "max_train_ESM2_cosine": 0.9766152501106262,
+          "product_minus_compound_RMSE": -0.08211362361907959
+        },
+        {
+          "target": "P68400",
+          "max_train_ESM2_cosine": 0.9095916152000427,
+          "product_minus_compound_RMSE": 0.11724400520324707
+        },
+        {
+          "target": "P78527",
+          "max_train_ESM2_cosine": 0.9878219962120056,
+          "product_minus_compound_RMSE": -0.03767728805541992
+        },
+        {
+          "target": "P80192",
+          "max_train_ESM2_cosine": 0.9844158291816711,
+          "product_minus_compound_RMSE": 0.03494119644165039
+        },
+        {
+          "target": "Q00535",
+          "max_train_ESM2_cosine": 0.9455815553665161,
+          "product_minus_compound_RMSE": -0.04924732446670532
+        },
+        {
+          "target": "Q02156",
+          "max_train_ESM2_cosine": 0.9736475944519043,
+          "product_minus_compound_RMSE": 0.06630825996398926
+        },
+        {
+          "target": "Q02763",
+          "max_train_ESM2_cosine": 0.9869872331619263,
+          "product_minus_compound_RMSE": -0.11684286594390869
+        },
+        {
+          "target": "Q04759",
+          "max_train_ESM2_cosine": 0.9745579957962036,
+          "product_minus_compound_RMSE": 0.09604072570800781
+        },
+        {
+          "target": "Q04912",
+          "max_train_ESM2_cosine": 0.9802488684654236,
+          "product_minus_compound_RMSE": -0.01886606216430664
+        },
+        {
+          "target": "Q05397",
+          "max_train_ESM2_cosine": 0.977371335029602,
+          "product_minus_compound_RMSE": 0.06553041934967041
+        },
+        {
+          "target": "Q05655",
+          "max_train_ESM2_cosine": 0.9752357602119446,
+          "product_minus_compound_RMSE": 0.0750417709350586
+        },
+        {
+          "target": "Q06187",
+          "max_train_ESM2_cosine": 0.9789133071899414,
+          "product_minus_compound_RMSE": 0.13162612915039062
+        },
+        {
+          "target": "Q06418",
+          "max_train_ESM2_cosine": 0.9662722945213318,
+          "product_minus_compound_RMSE": 0.12391966581344604
+        },
+        {
+          "target": "Q07912",
+          "max_train_ESM2_cosine": 0.9794660806655884,
+          "product_minus_compound_RMSE": 0.07785338163375854
+        },
+        {
+          "target": "Q08881",
+          "max_train_ESM2_cosine": 0.9718016982078552,
+          "product_minus_compound_RMSE": 0.11193728446960449
+        },
+        {
+          "target": "Q12851",
+          "max_train_ESM2_cosine": 0.972567081451416,
+          "product_minus_compound_RMSE": 0.051804542541503906
+        },
+        {
+          "target": "Q12852",
+          "max_train_ESM2_cosine": 0.9885836839675903,
+          "product_minus_compound_RMSE": 0.05875462293624878
+        },
+        {
+          "target": "Q12866",
+          "max_train_ESM2_cosine": 0.9703359007835388,
+          "product_minus_compound_RMSE": 0.11783730983734131
+        },
+        {
+          "target": "Q13043",
+          "max_train_ESM2_cosine": 0.970828652381897,
+          "product_minus_compound_RMSE": 0.18949180841445923
+        },
+        {
+          "target": "Q13153",
+          "max_train_ESM2_cosine": 0.9795050621032715,
+          "product_minus_compound_RMSE": 0.05831843614578247
+        },
+        {
+          "target": "Q13177",
+          "max_train_ESM2_cosine": 0.9780470132827759,
+          "product_minus_compound_RMSE": -0.028510212898254395
+        },
+        {
+          "target": "Q13188",
+          "max_train_ESM2_cosine": 0.9681769609451294,
+          "product_minus_compound_RMSE": -0.014263927936553955
+        },
+        {
+          "target": "Q13315",
+          "max_train_ESM2_cosine": 0.988435685634613,
+          "product_minus_compound_RMSE": 0.017092108726501465
+        },
+        {
+          "target": "Q13464",
+          "max_train_ESM2_cosine": 0.9724799990653992,
+          "product_minus_compound_RMSE": 0.1135408878326416
+        },
+        {
+          "target": "Q13535",
+          "max_train_ESM2_cosine": 0.9864432215690613,
+          "product_minus_compound_RMSE": 0.04444539546966553
+        },
+        {
+          "target": "Q13546",
+          "max_train_ESM2_cosine": 0.9684430956840515,
+          "product_minus_compound_RMSE": 0.044358253479003906
+        },
+        {
+          "target": "Q13627",
+          "max_train_ESM2_cosine": 0.984682023525238,
+          "product_minus_compound_RMSE": -0.011662840843200684
+        },
+        {
+          "target": "Q13873",
+          "max_train_ESM2_cosine": 0.9883760809898376,
+          "product_minus_compound_RMSE": 0.0296860933303833
+        },
+        {
+          "target": "Q13976",
+          "max_train_ESM2_cosine": 0.9565275311470032,
+          "product_minus_compound_RMSE": -0.46872979402542114
+        },
+        {
+          "target": "Q14289",
+          "max_train_ESM2_cosine": 0.9850513339042664,
+          "product_minus_compound_RMSE": -0.07819175720214844
+        },
+        {
+          "target": "Q14680",
+          "max_train_ESM2_cosine": 0.9754554629325867,
+          "product_minus_compound_RMSE": 0.16320741176605225
+        },
+        {
+          "target": "Q15118",
+          "max_train_ESM2_cosine": 0.9814161658287048,
+          "product_minus_compound_RMSE": -0.03145003318786621
+        },
+        {
+          "target": "Q15119",
+          "max_train_ESM2_cosine": 0.976413369178772,
+          "product_minus_compound_RMSE": -0.03849315643310547
+        },
+        {
+          "target": "Q15120",
+          "max_train_ESM2_cosine": 0.9769328236579895,
+          "product_minus_compound_RMSE": -0.04589200019836426
+        },
+        {
+          "target": "Q15139",
+          "max_train_ESM2_cosine": 0.9570091366767883,
+          "product_minus_compound_RMSE": 0.17089641094207764
+        },
+        {
+          "target": "Q15349",
+          "max_train_ESM2_cosine": 0.9725282788276672,
+          "product_minus_compound_RMSE": -0.11297321319580078
+        },
+        {
+          "target": "Q15746",
+          "max_train_ESM2_cosine": 0.9744659662246704,
+          "product_minus_compound_RMSE": -0.04936623573303223
+        },
+        {
+          "target": "Q15759",
+          "max_train_ESM2_cosine": 0.9606108069419861,
+          "product_minus_compound_RMSE": 0.145987868309021
+        },
+        {
+          "target": "Q15835",
+          "max_train_ESM2_cosine": 0.9603895545005798,
+          "product_minus_compound_RMSE": 0.06606101989746094
+        },
+        {
+          "target": "Q16288",
+          "max_train_ESM2_cosine": 0.9358728528022766,
+          "product_minus_compound_RMSE": 0.279268741607666
+        },
+        {
+          "target": "Q16512",
+          "max_train_ESM2_cosine": 0.9606062769889832,
+          "product_minus_compound_RMSE": -0.09749269485473633
+        },
+        {
+          "target": "Q16513",
+          "max_train_ESM2_cosine": 0.970279335975647,
+          "product_minus_compound_RMSE": -0.11567819118499756
+        },
+        {
+          "target": "Q16539",
+          "max_train_ESM2_cosine": 0.9526777267456055,
+          "product_minus_compound_RMSE": 0.12262475490570068
+        },
+        {
+          "target": "Q16566",
+          "max_train_ESM2_cosine": 0.964815616607666,
+          "product_minus_compound_RMSE": -0.059488773345947266
+        },
+        {
+          "target": "Q16620",
+          "max_train_ESM2_cosine": 0.9516937136650085,
+          "product_minus_compound_RMSE": 0.13664615154266357
+        },
+        {
+          "target": "Q16654",
+          "max_train_ESM2_cosine": 0.9764348268508911,
+          "product_minus_compound_RMSE": -0.023570537567138672
+        },
+        {
+          "target": "Q2M2I8",
+          "max_train_ESM2_cosine": 0.9856141209602356,
+          "product_minus_compound_RMSE": 0.054692625999450684
+        },
+        {
+          "target": "Q59H18",
+          "max_train_ESM2_cosine": 0.9400256276130676,
+          "product_minus_compound_RMSE": 0.2815127372741699
+        },
+        {
+          "target": "Q5S007",
+          "max_train_ESM2_cosine": 0.9845268130302429,
+          "product_minus_compound_RMSE": 0.035024404525756836
+        },
+        {
+          "target": "Q5VT25",
+          "max_train_ESM2_cosine": 0.9870184063911438,
+          "product_minus_compound_RMSE": 0.001514434814453125
+        },
+        {
+          "target": "Q7KZI7",
+          "max_train_ESM2_cosine": 0.980900764465332,
+          "product_minus_compound_RMSE": -0.10205113887786865
+        },
+        {
+          "target": "Q86V86",
+          "max_train_ESM2_cosine": 0.9593023657798767,
+          "product_minus_compound_RMSE": 0.14545488357543945
+        },
+        {
+          "target": "Q8NEV1",
+          "max_train_ESM2_cosine": 0.9181001782417297,
+          "product_minus_compound_RMSE": 0.13997244834899902
+        },
+        {
+          "target": "Q92630",
+          "max_train_ESM2_cosine": 0.983527660369873,
+          "product_minus_compound_RMSE": 0.07738113403320312
+        },
+        {
+          "target": "Q92918",
+          "max_train_ESM2_cosine": 0.9784576296806335,
+          "product_minus_compound_RMSE": 0.18378162384033203
+        },
+        {
+          "target": "Q96GD4",
+          "max_train_ESM2_cosine": 0.9711812138557434,
+          "product_minus_compound_RMSE": 0.037963271141052246
+        },
+        {
+          "target": "Q96KB5",
+          "max_train_ESM2_cosine": 0.9244556427001953,
+          "product_minus_compound_RMSE": -0.24402475357055664
+        },
+        {
+          "target": "Q96RR4",
+          "max_train_ESM2_cosine": 0.9823700785636902,
+          "product_minus_compound_RMSE": 0.06742572784423828
+        },
+        {
+          "target": "Q96SB4",
+          "max_train_ESM2_cosine": 0.9806544184684753,
+          "product_minus_compound_RMSE": -0.04718637466430664
+        },
+        {
+          "target": "Q99558",
+          "max_train_ESM2_cosine": 0.9817373156547546,
+          "product_minus_compound_RMSE": -0.004118680953979492
+        },
+        {
+          "target": "Q99640",
+          "max_train_ESM2_cosine": 0.9240533709526062,
+          "product_minus_compound_RMSE": -0.07018983364105225
+        },
+        {
+          "target": "Q99683",
+          "max_train_ESM2_cosine": 0.9844104051589966,
+          "product_minus_compound_RMSE": -0.003979116678237915
+        },
+        {
+          "target": "Q9BUB5",
+          "max_train_ESM2_cosine": 0.9818300604820251,
+          "product_minus_compound_RMSE": 0.004853308200836182
+        },
+        {
+          "target": "Q9H2G2",
+          "max_train_ESM2_cosine": 0.9824034571647644,
+          "product_minus_compound_RMSE": 0.0006319284439086914
+        },
+        {
+          "target": "Q9H4A3",
+          "max_train_ESM2_cosine": 0.9865908622741699,
+          "product_minus_compound_RMSE": 0.06974601745605469
+        },
+        {
+          "target": "Q9H4B4",
+          "max_train_ESM2_cosine": 0.9720622301101685,
+          "product_minus_compound_RMSE": -0.04045844078063965
+        },
+        {
+          "target": "Q9HBH9",
+          "max_train_ESM2_cosine": 0.9736993908882141,
+          "product_minus_compound_RMSE": -0.01009446382522583
+        },
+        {
+          "target": "Q9NQU5",
+          "max_train_ESM2_cosine": 0.9863038063049316,
+          "product_minus_compound_RMSE": -0.10782766342163086
+        },
+        {
+          "target": "Q9NSY1",
+          "max_train_ESM2_cosine": 0.9914432764053345,
+          "product_minus_compound_RMSE": 0.0071446895599365234
+        },
+        {
+          "target": "Q9NWZ3",
+          "max_train_ESM2_cosine": 0.9754871726036072,
+          "product_minus_compound_RMSE": 0.09029674530029297
+        },
+        {
+          "target": "Q9NYY3",
+          "max_train_ESM2_cosine": 0.9745602011680603,
+          "product_minus_compound_RMSE": -0.07132542133331299
+        },
+        {
+          "target": "Q9P1W9",
+          "max_train_ESM2_cosine": 0.942682683467865,
+          "product_minus_compound_RMSE": 0.061229705810546875
+        },
+        {
+          "target": "Q9P286",
+          "max_train_ESM2_cosine": 0.9850307703018188,
+          "product_minus_compound_RMSE": -0.12116289138793945
+        },
+        {
+          "target": "Q9UKE5",
+          "max_train_ESM2_cosine": 0.9936217665672302,
+          "product_minus_compound_RMSE": -0.06354475021362305
+        },
+        {
+          "target": "Q9UM73",
+          "max_train_ESM2_cosine": 0.9673972129821777,
+          "product_minus_compound_RMSE": 0.0559619665145874
+        },
+        {
+          "target": "Q9UQB9",
+          "max_train_ESM2_cosine": 0.9622955322265625,
+          "product_minus_compound_RMSE": 0.1009904146194458
+        },
+        {
+          "target": "Q9Y243",
+          "max_train_ESM2_cosine": 0.9250198602676392,
+          "product_minus_compound_RMSE": -0.2905921936035156
+        },
+        {
+          "target": "Q9Y463",
+          "max_train_ESM2_cosine": 0.9808984994888306,
+          "product_minus_compound_RMSE": 0.027945995330810547
+        },
+        {
+          "target": "Q9Y478",
+          "max_train_ESM2_cosine": 0.9328527450561523,
+          "product_minus_compound_RMSE": -0.28189337253570557
+        },
+        {
+          "target": "Q9Y5S2",
+          "max_train_ESM2_cosine": 0.9901728630065918,
+          "product_minus_compound_RMSE": -0.006076455116271973
+        }
+      ]
+    }
+  }
+}

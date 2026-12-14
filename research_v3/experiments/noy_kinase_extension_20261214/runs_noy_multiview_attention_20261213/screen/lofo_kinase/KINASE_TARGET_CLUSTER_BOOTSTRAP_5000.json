@@ -1,0 +1,63 @@
+{
+  "status": "TARGET_THEN_HOMOLOGY_CLUSTER_PAIRED_BOOTSTRAP",
+  "replicates": 5000,
+  "resampling": "targets with replacement, then homology clusters with replacement within each sampled target; paired rows for all arms",
+  "endpoints": {
+    "Kd": {
+      "n_pairs": 11531,
+      "n_targets": 404,
+      "n_clusters": 48,
+      "observed_target_macro_RMSE": {
+        "compound_only": 1.0761079788208008,
+        "protein_product": 1.0704295635223389,
+        "blend_selected": 1.0704295635223389
+      },
+      "paired_delta_vs_compound_only": {
+        "protein_product": {
+          "bootstrap_mean_delta": -0.005687513280268943,
+          "ci95": [
+            -0.009701963206107667,
+            -0.0015323658925620201
+          ],
+          "probability_delta_below_zero": 0.9958
+        },
+        "blend_selected": {
+          "bootstrap_mean_delta": -0.005687513280268943,
+          "ci95": [
+            -0.009701963206107667,
+            -0.0015323658925620201
+          ],
+          "probability_delta_below_zero": 0.9958
+        }
+      }
+    },
+    "Ki": {
+      "n_pairs": 8722,
+      "n_targets": 197,
+      "n_clusters": 25,
+      "observed_target_macro_RMSE": {
+        "compound_only": 1.2278679609298706,
+        "protein_product": 1.2307324409484863,
+        "blend_selected": 1.230177879333496
+      },
+      "paired_delta_vs_compound_only": {
+        "protein_product": {
+          "bootstrap_mean_delta": 0.0029868194721374393,
+          "ci95": [
+            -0.012494347165078773,
+            0.018120539124090673
+          ],
+          "probability_delta_below_zero": 0.3476
+        },
+        "blend_selected": {
+          "bootstrap_mean_delta": 0.0024260318826297826,
+          "ci95": [
+            -0.011680674363816451,
+            0.015992685206953166
+          ],
+          "probability_delta_below_zero": 0.3614
+        }
+      }
+    }
+  }
+}

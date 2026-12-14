@@ -1,0 +1,44 @@
+{
+  "status": "SCAFFOLD_STRATIFIED_HELD_FAMILY_AUDIT",
+  "freeze_verified": true,
+  "scaffold_shared_pairs": 5509,
+  "scaffold_novel_pairs": 14744,
+  "strata": {
+    "shared_with_train": {
+      "Kd": {
+        "pairs": 4803,
+        "targets": 383,
+        "pair_mse_target_macro_RMSE": 1.1336430311203003,
+        "pair_rank_target_macro_RMSE": 1.138257622718811,
+        "multiview_attention_target_macro_RMSE": 1.184329628944397,
+        "chem_kernel_target_macro_RMSE": 1.0616896152496338
+      },
+      "Ki": {
+        "pairs": 706,
+        "targets": 123,
+        "pair_mse_target_macro_RMSE": 1.336742877960205,
+        "pair_rank_target_macro_RMSE": 1.363915205001831,
+        "multiview_attention_target_macro_RMSE": 1.382001280784607,
+        "chem_kernel_target_macro_RMSE": 1.222724437713623
+      }
+    },
+    "not_shared_with_train": {
+      "Kd": {
+        "pairs": 6728,
+        "targets": 398,
+        "pair_mse_target_macro_RMSE": 1.1448849439620972,
+        "pair_rank_target_macro_RMSE": 1.1472800970077515,
+        "multiview_attention_target_macro_RMSE": 1.1596295833587646,
+        "chem_kernel_target_macro_RMSE": 1.074671745300293
+      },
+      "Ki": {
+        "pairs": 8016,
+        "targets": 181,
+        "pair_mse_target_macro_RMSE": 1.376812219619751,
+        "pair_rank_target_macro_RMSE": 1.3862667083740234,
+        "multiview_attention_target_macro_RMSE": 1.340732216835022,
+        "chem_kernel_target_macro_RMSE": 1.2403860092163086
+      }
+    }
+  }
+}

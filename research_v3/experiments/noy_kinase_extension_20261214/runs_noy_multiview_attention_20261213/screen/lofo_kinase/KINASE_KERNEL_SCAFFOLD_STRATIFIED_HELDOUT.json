@@ -1,0 +1,48 @@
+{
+  "status": "HELD_FAMILY_KERNEL_SCAFFOLD_STRATIFICATION",
+  "freeze_verified": true,
+  "shared_pairs": 5509,
+  "novel_pairs": 14744,
+  "strata": {
+    "shared_scaffold": {
+      "Kd": {
+        "pairs": 4803,
+        "targets": 383,
+        "compound_only_target_macro_RMSE": 1.0284817218780518,
+        "protein_product_target_macro_RMSE": 1.0379126071929932,
+        "blend_selected_target_macro_RMSE": 1.0379126071929932,
+        "product_minus_compound": 0.009430885314941406,
+        "blend_minus_compound": 0.009430885314941406
+      },
+      "Ki": {
+        "pairs": 706,
+        "targets": 123,
+        "compound_only_target_macro_RMSE": 1.2054247856140137,
+        "protein_product_target_macro_RMSE": 1.1966356039047241,
+        "blend_selected_target_macro_RMSE": 1.196863055229187,
+        "product_minus_compound": -0.00878918170928955,
+        "blend_minus_compound": -0.00856173038482666
+      }
+    },
+    "novel_scaffold": {
+      "Kd": {
+        "pairs": 6728,
+        "targets": 398,
+        "compound_only_target_macro_RMSE": 1.065597414970398,
+        "protein_product_target_macro_RMSE": 1.0475314855575562,
+        "blend_selected_target_macro_RMSE": 1.0475314855575562,
+        "product_minus_compound": -0.018065929412841797,
+        "blend_minus_compound": -0.018065929412841797
+      },
+      "Ki": {
+        "pairs": 8016,
+        "targets": 181,
+        "compound_only_target_macro_RMSE": 1.2469067573547363,
+        "protein_product_target_macro_RMSE": 1.2515804767608643,
+        "blend_selected_target_macro_RMSE": 1.2506502866744995,
+        "product_minus_compound": 0.00467371940612793,
+        "blend_minus_compound": 0.0037435293197631836
+      }
+    }
+  }
+}
