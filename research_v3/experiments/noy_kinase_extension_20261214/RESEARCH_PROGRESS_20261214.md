@@ -121,3 +121,10 @@ Audit note: the first bootstrap implementation was superseded because it used so
 
 Interpretation: protein-product similarity improves both endpoints on this internal scaffold-disjoint kinase training holdout, with a substantially larger effect for Kd. This is an internal training-partition holdout, not independent external validation; it does not supersede the previously evaluated family holdout. Next confirm on a new untouched family/split and assess whether the Kd/Ki difference persists.
 
+
+## Per-target effect heterogeneity on nested scaffold holdout
+Computed per-target RMSE differences from the saved outer predictions (protein-product minus compound-only).
+- Kd: product wins on 151/240 targets (62.9%); median per-target delta -0.02465; 10th–90th percentile [-0.26243, +0.12023].
+- Ki: product wins on 250/462 targets (54.1%); median per-target delta -0.00732; 10th–90th percentile [-0.15210, +0.11386].
+The aggregate gain is more consistently distributed across Kd targets than Ki targets. Per-target sample sizes are small (median 2 pairs for Kd, 6 for Ki), so these win fractions are descriptive and should not be interpreted as independent significance tests.
+

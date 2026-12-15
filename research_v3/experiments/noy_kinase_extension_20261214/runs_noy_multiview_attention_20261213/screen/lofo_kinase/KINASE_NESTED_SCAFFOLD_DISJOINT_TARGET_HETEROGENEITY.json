@@ -1,0 +1,34 @@
+{
+  "status": "TARGET_LEVEL_HETEROGENEITY_AUDIT",
+  "metric": "per-target RMSE product minus compound-only; negative favors protein product",
+  "endpoints": {
+    "Kd": {
+      "targets": 240,
+      "product_wins": 151,
+      "ties": 0,
+      "compound_wins": 89,
+      "product_win_fraction": 0.6291666666666667,
+      "median_delta": -0.0246501415284186,
+      "mean_delta": -0.054756984387441116,
+      "q10_q90_delta": [
+        -0.26243114471435547,
+        0.12022714395140167
+      ],
+      "target_pair_count_median": 2.0
+    },
+    "Ki": {
+      "targets": 462,
+      "product_wins": 250,
+      "ties": 0,
+      "compound_wins": 212,
+      "product_win_fraction": 0.5411255411255411,
+      "median_delta": -0.007320063884241557,
+      "mean_delta": -0.013479806688236628,
+      "q10_q90_delta": [
+        -0.15209616622698782,
+        0.11386044084061074
+      ],
+      "target_pair_count_median": 6.0
+    }
+  }
+}
