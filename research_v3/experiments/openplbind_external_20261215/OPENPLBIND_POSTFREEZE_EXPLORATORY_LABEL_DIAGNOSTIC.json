@@ -1,0 +1,177 @@
+{
+  "status": "POST_FREEZE_EXPLORATORY_LABEL_DIAGNOSTIC_USING_MANIFEST_P_ACTIVITY_NOT_INDEPENDENT_EXTERNAL_VALIDATION",
+  "prediction_file_sha256": "a82369b8d633d02173dee0935ff2f5ae34c6c74e486741a7e025e67e60d4302f",
+  "refined_source_sha256": "159a185919f329e68798212a625cb064ea13329050f9f1e0a5ccfabbe182eb98",
+  "full_manifest_sha256": "3e6554dbb4bb3cd7404815e514d06441ee4d8e6bfb37d5bdd179fa8808006af4",
+  "prediction_rows": 688,
+  "labels_opened_after_prediction_freeze": true,
+  "model_selection_or_calibration_on_external_labels": false,
+  "label_source": "training_manifest.tsv p_activity field; normalized_value_nM in refined TSV is not used as the response because unit/parser discrepancies were detected.",
+  "refined_nM_conversion_discrepancies": {
+    "count": 7,
+    "examples": [
+      {
+        "pdb_id": "6YK1",
+        "endpoint": "Ki",
+        "p_activity_manifest": 2.9030899869919438,
+        "p_activity_from_refined_nM": 6.0,
+        "difference": -3.0969100130080562,
+        "source_value": "1,250 \u00b1 4.7",
+        "source_unit": "\u00b5M",
+        "normalization_method": "unit_conversion"
+      },
+      {
+        "pdb_id": "7FBL",
+        "endpoint": "Kd",
+        "p_activity_manifest": 3.1791420105603,
+        "p_activity_from_refined_nM": 4.1791420105603,
+        "difference": -1.0,
+        "source_value": "66.2 \u00d7 10\u00b9",
+        "source_unit": "\u00b5M",
+        "normalization_method": "unit_conversion"
+      },
+      {
+        "pdb_id": "7K03",
+        "endpoint": "Kd",
+        "p_activity_manifest": 5.777283528852417,
+        "p_activity_from_refined_nM": 9.0,
+        "difference": -3.2227164711475833,
+        "source_value": "1,670 \u00b1 60",
+        "source_unit": "nM",
+        "normalization_method": "unit_conversion"
+      },
+      {
+        "pdb_id": "7KKP",
+        "endpoint": "Kd",
+        "p_activity_manifest": 4.458420756053419,
+        "p_activity_from_refined_nM": 7.468521082957745,
+        "difference": -3.0101003269043254,
+        "source_value": "34,800 \u00b1 540",
+        "source_unit": "nM",
+        "normalization_method": "unit_conversion"
+      },
+      {
+        "pdb_id": "7KKQ",
+        "endpoint": "Kd",
+        "p_activity_manifest": 4.756961951313706,
+        "p_activity_from_refined_nM": 7.769551078621726,
+        "difference": -3.0125891273080203,
+        "source_value": "17,500 \u00b1 300",
+        "source_unit": "nM",
+        "normalization_method": "unit_conversion"
+      },
+      {
+        "pdb_id": "9CSC",
+        "endpoint": "Ki",
+        "p_activity_manifest": 1.6073030467403342,
+        "p_activity_from_refined_nM": 5.607303046740334,
+        "difference": -4.0,
+        "source_value": "2.47 \u00d7 10^4 \u00b1 1.66 \u00d7 10^4",
+        "source_unit": "\u00b5m",
+        "normalization_method": "unit_conversion"
+      },
+      {
+        "pdb_id": "9OOZ",
+        "endpoint": "Kd",
+        "p_activity_manifest": 7.886056647693163,
+        "p_activity_from_refined_nM": 4.886056647693163,
+        "difference": 3.0,
+        "source_value": "13 \u00b1 2 \u00d7 10\u22123",
+        "source_unit": "\u03bcM",
+        "normalization_method": "unit_conversion"
+      }
+    ]
+  },
+  "endpoint_results": {
+    "Kd": {
+      "n": 496,
+      "assay_type_counts": {
+        "biochemical_inhibition": 1,
+        "direct_binding": 495
+      },
+      "target": "pKd",
+      "observed_p_activity_range": [
+        2.045757490560675,
+        11.51427857351842
+      ],
+      "heads": {
+        "davis": {
+          "n": 496,
+          "rmse": 1.8570072344903863,
+          "mae": 1.4830809931854845,
+          "bias_prediction_minus_observed": -0.33006834059672097,
+          "pearson_r": -0.2662582721484768,
+          "spearman_rho": -0.2844316973045022,
+          "cluster_count": 217,
+          "cluster_macro_rmse": 1.806325959675309,
+          "cluster_bootstrap_95pct_ci": [
+            1.626903532010647,
+            1.9935214046576664
+          ]
+        },
+        "metz": {
+          "n": 496,
+          "rmse": 1.8642119924901215,
+          "mae": 1.528328396805664,
+          "bias_prediction_minus_observed": 0.28583211222585975,
+          "pearson_r": -0.09326860365184594,
+          "spearman_rho": -0.09604274904244772,
+          "cluster_count": 217,
+          "cluster_macro_rmse": 1.8902306608367336,
+          "cluster_bootstrap_95pct_ci": [
+            1.7216096341748788,
+            2.053980923592787
+          ]
+        }
+      }
+    },
+    "Ki": {
+      "n": 192,
+      "assay_type_counts": {
+        "biochemical_inhibition": 178,
+        "direct_binding": 14
+      },
+      "target": "pKi (pAffinity from Ki)",
+      "observed_p_activity_range": [
+        1.6073030467403342,
+        11.0
+      ],
+      "heads": {
+        "davis": {
+          "n": 192,
+          "rmse": 2.20487190199287,
+          "mae": 1.7408617620188824,
+          "bias_prediction_minus_observed": -0.8672782114028346,
+          "pearson_r": -0.4222995751620363,
+          "spearman_rho": -0.4306666276946266,
+          "cluster_count": 69,
+          "cluster_macro_rmse": 2.177529287217655,
+          "cluster_bootstrap_95pct_ci": [
+            1.8406859085817764,
+            2.507952248460423
+          ]
+        },
+        "metz": {
+          "n": 192,
+          "rmse": 2.018438066585889,
+          "mae": 1.626657229938564,
+          "bias_prediction_minus_observed": -0.2799847905695012,
+          "pearson_r": -0.03731105204082197,
+          "spearman_rho": -0.03162763018027249,
+          "cluster_count": 69,
+          "cluster_macro_rmse": 2.0497704948241764,
+          "cluster_bootstrap_95pct_ci": [
+            1.7697501821651935,
+            2.3240550640677604
+          ]
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Exact compound-target pair overlap and sequence/homology overlap against GeoFuse training data have not been checked.",
+    "DAVIS/METZ heads are pKd-trained; Ki is interpreted as pKi-like pAffinity for descriptive transfer only.",
+    "This retrospective diagnostic is exploratory, not independent external validation.",
+    "Ten pre-freeze exposure seeds and their within-dataset sequence clusters were excluded before prediction freeze."
+  ]
+}
