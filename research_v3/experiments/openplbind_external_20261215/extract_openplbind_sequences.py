@@ -22,7 +22,11 @@ def normseq(s):
 def canon_smiles(s):
  if not s:return None
  m=Chem.MolFromSmiles(s)
- return Chem.MolToSmiles(m,isomericSmiles=True) if m is not None else None
+ if m is None:
+  m=Chem.MolFromSmiles(s,sanitize=False)
+  if m is None:return None
+  m.UpdatePropertyCache(strict=False);Chem.GetSymmSSSR(m)
+ return Chem.MolToSmiles(m,isomericSmiles=True)
 def fetch_batch(ids):
  body=','.join(x.lower() for x in ids).encode()
  req=urllib.request.Request(API,data=body,headers={'Content-Type':'text/plain','Accept':'application/json','User-Agent':'GeoFuse-CPI-OpenPLBind-audit/1.0'})
@@ -41,7 +45,7 @@ def main():
    if key in data:all_data[pid]=data[key]
    elif pid in data:all_data[pid]=data[pid]
   print('PDBe_BATCH',i//a.batch_size+1,'entries',len(batch),'returned',sum(pid in all_data for pid in batch),flush=True)
- seqrows=[];summary={'records':len(rows),'pdbe_entries_returned':len(all_data),'sequence_resolved':0,'chain_ambiguous':0,'sequence_missing':0,'smiles_resolved':0,'smiles_missing':0,'sdf_smiles_match':0,'sdf_smiles_mismatch':0,'sdf_missing':0}
+ seqrows=[];summary={'records':len(rows),'pdbe_entries_returned':len(all_data),'sequence_resolved':0,'chain_ambiguous':0,'sequence_missing':0,'smiles_resolved':0,'smiles_missing':0,'sdf_smiles_match':0,'sdf_smiles_mismatch':0,'sdf_stereo_only_mismatch':0,'sdf_connectivity_mismatch':0,'sdf_invalid':0,'sdf_missing':0}
  for r in rows:
   pid=r['pdb_id']; chain=r['chain_id']; ents=all_data.get(pid,[])
   cand=[e for e in ents if e.get('molecule_type')=='polypeptide(L)' and chain in e.get('in_chains',[])]
@@ -55,7 +59,7 @@ def main():
   status='ok';entity=None;sequence='';pdb_sequence=''
   if len(cand)==1:entity=cand[0]
   elif len(cand)>1 and score(cand[0])>score(cand[1]):entity=cand[0]
-  elif len(cand)>1:status='ambiguous_chain_entity';summary['chain_ambiguous']+=1
+  elif len(cand)>1:status='ambiguous_chain_entity';summary['chain_ambiguous']+=1;summary['sequence_missing']+=1
   else:status='no_chain_entity';summary['sequence_missing']+=1
   if entity:
    rawseq=entity.get('sequence') or entity.get('pdb_sequence') or ''
@@ -69,17 +73,28 @@ def main():
   comp=meta.get('component_metadata',{});smiles=canon_smiles(comp.get('smiles',''))
   if smiles:summary['smiles_resolved']+=1
   else:summary['smiles_missing']+=1
-  sdf_status='missing';sdf_smiles=''
+  sdf_status='missing';sdf_smiles='';mismatch_class='no_sdf'
   if r.get('ligand_sdf'):
    sdf_path=Path(a.inputs).parent/r['ligand_sdf']
    mols=Chem.SDMolSupplier(str(sdf_path),removeHs=True,sanitize=True)
    mol=next((m for m in mols if m is not None),None)
+   if mol is None:
+    mols=Chem.SDMolSupplier(str(sdf_path),removeHs=True,sanitize=False)
+    mol=next((m for m in mols if m is not None),None)
    if mol:
-    sdf_smiles=Chem.MolToSmiles(mol,isomericSmiles=True);sdf_status='ok'
+    mol.UpdatePropertyCache(strict=False);Chem.GetSymmSSSR(mol)
+    sdf_smiles=Chem.MolToSmiles(mol,isomericSmiles=True);sdf_status='ok';mismatch_class='none'
     if smiles and sdf_smiles==smiles:summary['sdf_smiles_match']+=1
-    elif smiles:summary['sdf_smiles_mismatch']+=1;sdf_status='ccd_sdf_mismatch'
-   else:sdf_status='invalid_sdf'
-  else:summary['sdf_missing']+=1
+    elif smiles:
+     summary['sdf_smiles_mismatch']+=1
+     ccd=Chem.MolFromSmiles(smiles)
+     if ccd is None:ccd=Chem.MolFromSmiles(smiles,sanitize=False);ccd.UpdatePropertyCache(strict=False);Chem.GetSymmSSSR(ccd)
+     if Chem.MolToSmiles(ccd,isomericSmiles=False)==Chem.MolToSmiles(mol,isomericSmiles=False):
+      mismatch_class='stereo_only';summary['sdf_stereo_only_mismatch']+=1
+     else:mismatch_class='connectivity_or_bond_order';summary['sdf_connectivity_mismatch']+=1
+     sdf_status='ccd_sdf_mismatch'
+   else:sdf_status='invalid_sdf';mismatch_class='invalid_sdf';summary['sdf_invalid']+=1
+  else:summary['sdf_missing']+=1;mismatch_class='no_sdf'
   source=entity.get('source',[{}])[0] if entity and entity.get('source') else {}
   seqrows.append({'pdb_id':pid,'pre_freeze_exposure_seed':r['pre_freeze_exposure_seed'],'sequence_status':status,
    'entity_id':entity.get('entity_id','') if entity else '', 'molecule_name':' | '.join(entity.get('molecule_name',[])) if entity else '',
@@ -88,7 +103,7 @@ def main():
    'sequence':sequence,'sequence_length':len(sequence),'pdb_sequence':pdb_sequence,'pdb_sequence_length':len(pdb_sequence),
    'sequence_sha256':hashlib.sha256(sequence.encode()).hexdigest() if sequence else '',
    'component_id':comp.get('comp_id',''),'canonical_smiles':smiles or '',
-   'sdf_smiles':sdf_smiles,'sdf_status':sdf_status,'smiles_status':'ok' if smiles else 'missing'})
+   'sdf_smiles':sdf_smiles,'sdf_status':sdf_status,'sdf_mismatch_class':mismatch_class,'smiles_status':'ok' if smiles else 'missing'})
  index=out/'OPENPLBIND_LABEL_FREE_SEQUENCES_SMILES.tsv'
  with index.open('w',encoding='utf-8',newline='') as f:
   w=csv.DictWriter(f,fieldnames=list(seqrows[0]),delimiter='\t');w.writeheader();w.writerows(seqrows)
@@ -98,3 +113,6 @@ def main():
  (out/'SEQUENCE_SMILES_PREPARATION_MANIFEST.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(summary,indent=2))
 if __name__=='__main__':main()
+
+
+
