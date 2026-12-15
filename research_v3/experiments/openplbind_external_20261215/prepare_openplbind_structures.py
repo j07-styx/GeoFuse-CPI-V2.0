@@ -14,9 +14,12 @@ def sha256(path):
     with Path(path).open('rb') as f:
         for block in iter(lambda:f.read(1<<20), b''): h.update(block)
     return h.hexdigest()
-def tsv(path):
+def selected_tsv(path, columns):
     with Path(path).open('r',encoding='utf-8-sig',newline='') as f:
-        return list(csv.DictReader(f,delimiter='\t'))
+        reader=csv.reader(f,delimiter='\t')
+        header=next(reader)
+        positions={name:header.index(name) for name in columns}
+        return [{name:row[pos] for name,pos in positions.items()} for row in reader]
 def safe_rel(value):
     p=PurePosixPath((value or '').replace('\\','/'))
     if not value or p.is_absolute() or '..' in p.parts or not p.parts:
@@ -35,14 +38,14 @@ def main():
     actual=sha256(archive)
     if not a.skip_archive_hash and actual != EXPECTED_ARCHIVE_SHA256:
         raise SystemExit(f'Archive SHA-256 mismatch: {actual}')
-    refined=tsv(a.refined); ids=[r['pdb_id'].strip() for r in refined]
+    refined=selected_tsv(a.refined,['pdb_id']); ids=[r['pdb_id'].strip() for r in refined]
     if len(ids)!=727 or len(set(ids))!=727: raise SystemExit('Expected exactly 727 unique refined PDB IDs')
     wanted=set(ids)
     # Read only structural/provenance columns; deliberately exclude every affinity/value column.
-    fields={'pdb_id','release_class','protein_name','species','construct','mutation','focal_ligand','focal_component_ids','assay_type','assay_context','selection_status','protein_pdb','pocket_pdb','ligand_sdf','complex_pdb','source_structure_metadata'}
-    records=[r for r in tsv(a.manifest) if r['pdb_id'] in wanted]
+    fields=['pdb_id','release_class','protein_name','species','construct','mutation','focal_ligand','focal_component_ids','assay_type','assay_context','selection_status','protein_pdb','pocket_pdb','ligand_sdf','source_structure_metadata']
+    records=[r for r in selected_tsv(a.manifest,fields) if r['pdb_id'] in wanted]
     if len(records)!=727 or {r['pdb_id'] for r in records}!=wanted: raise SystemExit('Manifest/refined-set ID mismatch')
-    index={r['pdb_id']:r for r in tsv(a.structure_index) if r['pdb_id'] in wanted}
+    index={r['pdb_id']:r for r in selected_tsv(a.structure_index,['pdb_id','status','selection_status','component_key','chain_id','asym_id','residue_number']) if r['pdb_id'] in wanted}
     if len(index)!=727: raise SystemExit('Structure index missing refined PDB IDs')
     out=Path(a.output); out.mkdir(parents=True,exist_ok=True)
     rows=[]; extracted={}
@@ -91,4 +94,6 @@ def main():
     (out/'PREPARATION_MANIFEST.json').write_text(json.dumps(record,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({k:v for k,v in record.items() if k!='extracted_files_sha256'},indent=2))
 if __name__=='__main__': main()
+
+
 
