@@ -1,0 +1,211 @@
+{
+  "status": "TRAIN_ONLY_NESTED_SCAFFOLD_DISJOINT_HOLDOUT",
+  "dataset": "kinase training partition only",
+  "outer_holdout_scaffold_fraction": 0.2,
+  "outer_scaffold_count": 5550,
+  "outer_fit_scaffold_count": 22198,
+  "inner_folds": 3,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "ridge_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "anchor_count": 256,
+  "test_labels_accessed": false,
+  "original_validation_labels_used": false,
+  "locked_data_input_mismatches": 0,
+  "original_runner_hash": "da19577d10cee115e757b499499872b3f3e8e0069b8648827ca88b2e8ae2bf2a",
+  "current_runner_hash": "1462a9faa070fefeb7db57916a18afb074958649cf58859eb08aac1cf396a33d",
+  "manifest_hash_note": "MANIFEST_NOY.json byte hash differs from earlier audit lock after whitespace normalization; all underlying source, feature, external prediction and split hashes revalidated against embedded manifest.",
+  "endpoints": {
+    "Kd": {
+      "outer_fit_pairs": 6400,
+      "outer_holdout_pairs": 1708,
+      "outer_holdout_targets": 240,
+      "outer_holdout_clusters": 148,
+      "outer_holdout_scaffolds": 558,
+      "selected_lambda_by_seed": {
+        "compound_only": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "protein_product": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      "inner_cv_mean_scores": {
+        "compound_only": [
+          1.4010577041963075,
+          1.412775043000606,
+          1.450114652799066
+        ],
+        "protein_product": [
+          1.3708264613435062,
+          1.3890929132977532,
+          1.4368050365014868
+        ]
+      },
+      "ensemble_target_macro_RMSE": {
+        "compound_only": 1.4404541246383031,
+        "protein_product": 1.3856971445170914
+      },
+      "seed_target_macro_RMSE": {
+        "compound_only": [
+          1.450918211441338,
+          1.4715732634743162,
+          1.4592433408118766,
+          1.4548287781868439,
+          1.4855058724960435
+        ],
+        "protein_product": [
+          1.3960825076148609,
+          1.4133322364579703,
+          1.416676003527553,
+          1.3967617621011392,
+          1.4281342892481494
+        ]
+      },
+      "product_minus_compound": -0.054756980121211773
+    },
+    "Ki": {
+      "outer_fit_pairs": 99403,
+      "outer_holdout_pairs": 24811,
+      "outer_holdout_targets": 462,
+      "outer_holdout_clusters": 211,
+      "outer_holdout_scaffolds": 5136,
+      "selected_lambda_by_seed": {
+        "compound_only": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          1.0
+        ],
+        "protein_product": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      "inner_cv_mean_scores": {
+        "compound_only": [
+          1.4171984197530259,
+          1.4182804991940432,
+          1.4286988680383181
+        ],
+        "protein_product": [
+          1.395106510288531,
+          1.3966635498128555,
+          1.4095428665263108
+        ]
+      },
+      "ensemble_target_macro_RMSE": {
+        "compound_only": 1.399298171630139,
+        "protein_product": 1.3858183631664496
+      },
+      "seed_target_macro_RMSE": {
+        "compound_only": [
+          1.4051622506834274,
+          1.409466611339,
+          1.4079055061852797,
+          1.4165443084339089,
+          1.4127784552889515
+        ],
+        "protein_product": [
+          1.3918271762167413,
+          1.396334782698476,
+          1.3955880847695639,
+          1.4043830507730444,
+          1.4022717681754542
+        ]
+      },
+      "product_minus_compound": -0.013479808463689347
+    }
+  },
+  "bootstrap": {
+    "replicates": 3000,
+    "method": "paired target resampling then homology-cluster resampling within target",
+    "Kd": {
+      "mean_delta": -0.054971858086219676,
+      "ci95": [
+        -0.07764730824157601,
+        -0.03377590193490801
+      ],
+      "probability_delta_below_zero": 1.0
+    },
+    "Ki": {
+      "mean_delta": -0.013426970013700867,
+      "ci95": [
+        -0.024862560628232007,
+        -0.0018083603528542475
+      ],
+      "probability_delta_below_zero": 0.9886666666666667
+    }
+  },
+  "outer_split": {
+    "seed": 20261220,
+    "scaffold_disjoint": true,
+    "fit_scaffold_count": 22198,
+    "holdout_scaffold_count": 5550,
+    "fit_pair_count": 105803,
+    "holdout_pair_count": 26519,
+    "holdout_scaffold_fraction": 0.200014415453366
+  },
+  "provenance": {
+    "locked_data_hashes_revalidated": true,
+    "runner_sha256": "1462a9faa070fefeb7db57916a18afb074958649cf58859eb08aac1cf396a33d",
+    "training_input_lock_sha256": "53cd7f84d8fa0f0c194b6505875e571255e91c36d1d80e9392eac47fdf9690aa",
+    "manifest_noy_sha256_current": "1915bb9a4a6a1a577edf33fa498e1b78742d46472e8e85b306ae985d5f2fadee",
+    "python": "3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+    "torch": "2.5.1+cu121"
+  },
+  "bootstrap_corrected": {
+    "replicates": 3000,
+    "method": "paired target bootstrap; within each sampled target, resample homology clusters with replacement and compute one RMSE over all sampled rows; prediction positions explicitly indexed by saved row ID",
+    "fixes": [
+      "explicit row-to-prediction indexing",
+      "target-level RMSE after cluster resampling; no averaging of cluster RMSEs"
+    ],
+    "Kd": {
+      "replicates": 3000,
+      "mean_delta": -0.05497186130588928,
+      "ci95": [
+        -0.07764731252069251,
+        -0.03377590566218048
+      ],
+      "probability_delta_below_zero": 1.0,
+      "n_targets": 240,
+      "n_clusters": 148,
+      "n_pairs": 1708
+    },
+    "Ki": {
+      "replicates": 3000,
+      "mean_delta": -0.013426968991484272,
+      "ci95": [
+        -0.024862559262517774,
+        -0.0018083600482997771
+      ],
+      "probability_delta_below_zero": 0.9886666666666667,
+      "n_targets": 462,
+      "n_clusters": 211,
+      "n_pairs": 24811
+    }
+  },
+  "bootstrap_original_status": "superseded; do not use original bootstrap field due to row-index mapping and cluster-averaging implementation issues"
+}

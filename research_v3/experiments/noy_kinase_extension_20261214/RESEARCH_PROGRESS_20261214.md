@@ -105,3 +105,19 @@ Three-fold homology-group CV within the kinase training partition, three seeds p
 - Ki shared-scaffold: delta -0.01607; product won 8/9.
 - Ki novel-scaffold: delta -0.01110; product won 7/9.
 Internal cluster CV therefore favors protein conditioning in both endpoints and scaffold strata, unlike held-family Ki and shared-scaffold Kd. This points to distribution shift across protein families rather than a universal within-family failure.
+
+## Nested scaffold-disjoint holdout within kinase training partition (2026-12-15)
+A pre-registered-style nested evaluation was run using only the kinase training partition. Chemical scaffolds were split 80/20 into fitting and outer holdout; all 5,550 outer scaffolds were disjoint from 22,198 fitting scaffolds. Three inner scaffold folds selected ridge regularization, with five random seeds. The original kinase validation and held-family test labels were not accessed. Locked source/feature/external-prediction/split hashes were revalidated (zero mismatches). The runner code hash differs from the historical lock, so its current SHA-256 is separately recorded in the result JSON.
+
+Outer results:
+- Kd: 1,708 outer pairs, 240 targets, 148 homology clusters, 558 holdout scaffolds. Compound-only target-macro RMSE 1.44045; protein-product 1.38570; delta -0.05476 (3.80% relative improvement).
+- Ki: 24,811 outer pairs, 462 targets, 211 homology clusters, 5,136 holdout scaffolds. Compound-only 1.39930; protein-product 1.38582; delta -0.01348 (0.96% relative improvement).
+
+Corrected paired hierarchical bootstrap (3,000 replicates): sample targets with replacement, then homology clusters within each sampled target, and compute one RMSE per sampled target across its sampled rows. Prediction rows are mapped explicitly by saved row IDs.
+- Kd mean delta -0.05497; 95% CI [-0.07765, -0.03378]; bootstrap probability delta < 0 = 1.000.
+- Ki mean delta -0.01343; 95% CI [-0.02486, -0.00181]; bootstrap probability delta < 0 = 0.9887.
+
+Audit note: the first bootstrap implementation was superseded because it used sorted-index lookup on unsorted resampled rows and averaged cluster-level RMSEs rather than computing the target-level metric. Its output is marked superseded in KINASE_NESTED_SCAFFOLD_DISJOINT_TRAIN_HOLDOUT.json. Only the corrected results in KINASE_NESTED_SCAFFOLD_DISJOINT_BOOTSTRAP_CORRECTED.json and bootstrap_corrected field should be cited.
+
+Interpretation: protein-product similarity improves both endpoints on this internal scaffold-disjoint kinase training holdout, with a substantially larger effect for Kd. This is an internal training-partition holdout, not independent external validation; it does not supersede the previously evaluated family holdout. Next confirm on a new untouched family/split and assess whether the Kd/Ki difference persists.
+

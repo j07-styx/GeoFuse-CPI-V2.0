@@ -1,0 +1,35 @@
+{
+  "status": "CORRECTED_BOOTSTRAP",
+  "prediction_file_sha256": "c67d4371627b00b31072b732d806def8d916087612583160af606130cec75001",
+  "method": "paired target bootstrap; within each sampled target, resample homology clusters with replacement and compute one RMSE over all sampled rows; prediction positions explicitly indexed by saved row ID",
+  "fixes": [
+    "explicit row-to-prediction indexing",
+    "target-level RMSE after cluster resampling; no averaging of cluster RMSEs"
+  ],
+  "results": {
+    "Kd": {
+      "replicates": 3000,
+      "mean_delta": -0.05497186130588928,
+      "ci95": [
+        -0.07764731252069251,
+        -0.03377590566218048
+      ],
+      "probability_delta_below_zero": 1.0,
+      "n_targets": 240,
+      "n_clusters": 148,
+      "n_pairs": 1708
+    },
+    "Ki": {
+      "replicates": 3000,
+      "mean_delta": -0.013426968991484272,
+      "ci95": [
+        -0.024862559262517774,
+        -0.0018083600482997771
+      ],
+      "probability_delta_below_zero": 0.9886666666666667,
+      "n_targets": 462,
+      "n_clusters": 211,
+      "n_pairs": 24811
+    }
+  }
+}
