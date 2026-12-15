@@ -1,0 +1,135 @@
+{
+  "status": "LABEL_FREE_OPENPLBIND_PREDICTIONS_AND_EXPLORATORY_TRANSFER_DIAGNOSTIC_COMPLETE_TRAINING_OVERLAP_BLOCKED",
+  "updated_date": "2026-12-15",
+  "branch": "research/kinase-protein-kernel-20261214",
+  "workspace": {
+    "recovered_local_data_drive": "D:",
+    "original_research_drive": "E: unavailable in current session",
+    "available_environment": "D:\\GeoFuse-OpenPLBind\\venv",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "prepared_cohort": {
+    "source": "OpenPLBind Refined Set v2",
+    "total_structures": 727,
+    "within_dataset_quarantine_records": 39,
+    "exploratory_scored_records": 688,
+    "endpoint_counts": {
+      "Kd": 496,
+      "Ki": 192
+    },
+    "affinity_values_used_for_inference": false,
+    "pre_freeze_exposure_seed_ids_excluded": true,
+    "sequence_clusters_excluded_as_units": true
+  },
+  "feature_parity": {
+    "morgan": "Exact across all 600 unique compounds",
+    "esm2": "Five-sequence sampled parity; cosine 0.99999815 to 0.99999970",
+    "feature_archive_sha256": "6e5577a8fe1b0e0a8484a89199f10e4241101017b42758545c351cbc6073ed35"
+  },
+  "exploratory_inference": {
+    "checkpoint": "Frozen GeoFuse-CPI V2.0",
+    "checkpoint_sha256": "b30fd7f5054ea6352d53c2dc854ce0af9cd7d163970c5c4b4b0b7591772d97f4",
+    "anchors_sha256": "42ddd4d3af1f00f15bf96985adaaa15b821fb67fe6a5f2fddf3fa796a4773769",
+    "heads": {
+      "davis": "pKd",
+      "metz": "pKd"
+    },
+    "prediction_file": "OPENPLBIND_GEOFUSE_V2_EXPLORATORY_PREDICTIONS.tsv",
+    "prediction_sha256": "a82369b8d633d02173dee0935ff2f5ae34c6c74e486741a7e025e67e60d4302f",
+    "label_free_at_prediction_time": true,
+    "calibrated_for_OpenPLBind_Kd_Ki": false
+  },
+  "post_freeze_diagnostic_using_manifest_p_activity": {
+    "labels_opened_after_prediction_freeze": true,
+    "normalized_value_nM_discrepancies": 7,
+    "response_source": "training_manifest.tsv p_activity",
+    "results": {
+      "Kd": {
+        "n": 496,
+        "davis": {
+          "rmse": 1.857007,
+          "mae": 1.483081,
+          "pearson_r": -0.266258,
+          "spearman_rho": -0.284432,
+          "cluster_macro_rmse": 1.806326,
+          "cluster_bootstrap_95pct_ci": [
+            1.626904,
+            1.993522
+          ]
+        },
+        "metz": {
+          "rmse": 1.864212,
+          "mae": 1.528328,
+          "pearson_r": -0.093269,
+          "spearman_rho": -0.096043,
+          "cluster_macro_rmse": 1.890231,
+          "cluster_bootstrap_95pct_ci": [
+            1.721609,
+            2.053981
+          ]
+        }
+      },
+      "Ki": {
+        "n": 192,
+        "davis": {
+          "rmse": 2.204872,
+          "mae": 1.740862,
+          "pearson_r": -0.4223,
+          "spearman_rho": -0.430667,
+          "cluster_macro_rmse": 2.177529,
+          "cluster_bootstrap_95pct_ci": [
+            1.840685,
+            2.507953
+          ]
+        },
+        "metz": {
+          "rmse": 2.018438,
+          "mae": 1.626657,
+          "pearson_r": -0.037311,
+          "spearman_rho": -0.031627,
+          "cluster_macro_rmse": 2.04977,
+          "cluster_bootstrap_95pct_ci": [
+            1.76975,
+            2.324055
+          ]
+        }
+      }
+    },
+    "interpretation": "Poor exploratory transfer of DAVIS/METZ-trained heads to this cohort. Not independent external validation and not a test of the newer Noy protein-conditioning experiment."
+  },
+  "released_anchor_similarity": {
+    "davis_kd_median_max_chemical_tanimoto": 0.164384,
+    "davis_ki_median_max_chemical_tanimoto": 0.171492,
+    "metz_kd_median_max_chemical_tanimoto": 0.229041,
+    "metz_ki_median_max_chemical_tanimoto": 0.216216,
+    "potential_exact_morgan_anchor_match": [
+      {
+        "pdb_id": "8FU5",
+        "endpoint": "Kd",
+        "anchor_head": "metz",
+        "max_protein_cosine": 0.360367
+      }
+    ],
+    "caveat": "384 anchors per head are only a subset of training examples; these checks do not prove absence of training overlap."
+  },
+  "blockers": [
+    "Exact compound-target overlap against frozen GeoFuse BindingDB training pairs is not checked.",
+    "Sequence/homology overlap against frozen GeoFuse training clusters is not checked.",
+    "Current session does not have E:\\research work\\ mounted.",
+    "The following frozen inputs are required to resume the Noy experiment: BINDINGDB_HUMAN_KDKI_PAIR_AGGREGATES_CONSTRUCT_SPECIFIC_V2.csv.gz; splits_homology_curated_v7/MANIFEST.json and row_groups.csv.gz; approved_noy_fingerprints_20261213/MANIFEST.json, smiles_index.csv.gz, morgan_binary_2048.npy and fcfp_count_2048.npy; BINDINGDB_ESM2_650M_LAYER33_EMBEDDINGS_GPU_V2.npz; PREDICTIONS_NOY.csv."
+  ],
+  "next_actions": [
+    "Restore the original frozen research data volume and verify every SHA-256 in MANIFEST_NOY.json.",
+    "Run exact compound-target and sequence/homology overlap audit against the frozen BindingDB training cohort.",
+    "Reconcile the OpenPLBind FCFP generator with the approved frozen training feature manifest.",
+    "Freeze the eligible external Kd and Ki cohorts before running the Noy protein-conditioned model.",
+    "Run Noy compound-only, protein-conditioned and ablation predictions; then unseal labels and compute cluster-bootstrap metrics."
+  ],
+  "latest_commits": [
+    "bbab072",
+    "914f27d",
+    "a254a11",
+    "b9577cb",
+    "af38eb2"
+  ]
+}
