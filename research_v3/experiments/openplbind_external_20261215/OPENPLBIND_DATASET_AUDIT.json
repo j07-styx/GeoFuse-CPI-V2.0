@@ -1,0 +1,98 @@
+{
+  "status": "EXTERNAL_DATASET_CANDIDATE_QUALIFIED_FOR_OVERLAP_AUDIT_NOT_YET_MODEL_VALIDATED",
+  "dataset": "OpenPLBind 2021+ v2",
+  "retrieved_date": "2026-12-15",
+  "source_url": "https://scinetics.ai/OpenPLBind/",
+  "downloaded_files": {
+    "training_manifest.tsv": {
+      "bytes": 3010513,
+      "sha256": "3e6554dbb4bb3cd7404815e514d06441ee4d8e6bfb37d5bdd179fa8808006af4"
+    },
+    "OpenPLBind_refined_set_v2.tsv": {
+      "bytes": 88293,
+      "sha256": "159a185919f329e68798212a625cb064ea13329050f9f1e0a5ccfabbe182eb98"
+    }
+  },
+  "verified_counts": {
+    "manifest_records": 4039,
+    "manifest_metric_counts": {
+      "Kd": 1796,
+      "IC50": 1563,
+      "Ki": 680
+    },
+    "refined_records": 727,
+    "refined_metric_counts": {
+      "Ki": 209,
+      "Kd": 518
+    },
+    "unique_pdb_ids": 727,
+    "unique_protein_name_species_groups": 443,
+    "unique_species_strings_including_missing_token": 159,
+    "species_missing_or_unspecified_token_Na": 201,
+    "unique_focal_component_ids": 600,
+    "assay_type_by_metric": {
+      "Kd": {
+        "direct_binding": 517,
+        "biochemical_inhibition": 1
+      },
+      "Ki": {
+        "biochemical_inhibition": 194,
+        "direct_binding": 15
+      }
+    },
+    "target_name_species_support": {
+      "Kd": {
+        "targets_with_at_least_2_records": 96,
+        "targets_with_at_least_3_records": 44,
+        "max_records_per_name_species_group": 11
+      },
+      "Ki": {
+        "targets_with_at_least_2_records": 41,
+        "targets_with_at_least_3_records": 19,
+        "max_records_per_name_species_group": 10
+      }
+    },
+    "median_xray_resolution_angstrom": {
+      "Kd": 1.85,
+      "Ki": 1.8
+    }
+  },
+  "resolution_detail": {
+    "Kd": {
+      "median_angstrom": 1.85,
+      "min_angstrom": 0.89,
+      "max_angstrom": 2.5
+    },
+    "Ki": {
+      "median_angstrom": 1.8,
+      "min_angstrom": 1.03,
+      "max_angstrom": 2.5
+    }
+  },
+  "refined_set_source_criteria": {
+    "experimental_method": "X-ray diffraction",
+    "resolution_angstrom_max_inclusive": 2.5,
+    "r_factor_max_exclusive": 0.25,
+    "ligand": "non-covalent, non-polymer, allowed elements, molecular weight <1000 Da",
+    "protein_buried_ligand_fraction_min": 0.15,
+    "affinity": "exact Kd or Ki between 1 pM and 10 mM",
+    "additional": "no detected completeness, non-standard-residue, steric-clash or multiple-site violation"
+  },
+  "limitations": [
+    "Exact pair overlap against GeoFuse BindingDB training rows is not yet evaluated.",
+    "Protein sequences and canonical ligand SMILES must be resolved from structures before model input construction.",
+    "Current workstation session does not have the frozen training table, model checkpoint, fingerprint cache or ESM2 feature volume mounted; no external inference has run.",
+    "Protein-name/species groups are not sequence clusters; aliases and missing species labels can fragment or merge target counts.",
+    "Kd is nearly all direct-binding assay data; Ki is predominantly biochemical-inhibition data. Preserve assay context and analyze endpoints separately.",
+    "OpenPLBind uses first-deposited-model coordinates and does not apply biological assembly expansion, structure repair or protonation."
+  ],
+  "next_gates": [
+    "Restore frozen GeoFuse research data volume and verify source-lock hashes.",
+    "Extract focal protein sequences and canonical ligand SMILES from OpenPLBind structures.",
+    "Deduplicate exact compound-target pairs and exclude training-overlapping homology clusters before scoring.",
+    "Freeze eligible Kd and Ki rows separately and verify independent target/cluster support.",
+    "Generate ESM2 and Morgan/FCFP features using the frozen pipeline.",
+    "Run compound-only and protein-conditioned models without external-label tuning; report target-macro RMSE, calibration, ranking and paired hierarchical uncertainty."
+  ],
+  "interpretation": "OpenPLBind is a promising post-2020 structure-linked external benchmark candidate with 727 high-quality exact Kd/Ki records. It is not yet an independent GeoFuse test set because overlap has not been checked and predictions have not been generated."
+}
