@@ -1,0 +1,19 @@
+﻿{
+  "status": "PRE_FREEZE_LABEL_EXPOSURE_QUARANTINE",
+  "dataset": "OpenPLBind Refined Set v2",
+  "seed_pdb_ids": [
+    "3IX2",
+    "5SB8",
+    "5SB9",
+    "5SBA",
+    "5SBB",
+    "5SBC",
+    "5SBD",
+    "5UMB",
+    "6LD0",
+    "6LDB"
+  ],
+  "reason": "These ten records' numerical affinity values were inadvertently displayed during the exploratory dataset audit before the external benchmark was frozen. They were not used to train or tune a model.",
+  "policy": "Exclude these seed entries and every protein homology cluster containing any seed entry from the primary confirmatory external evaluation. They may be retained only for structural pipeline debugging and must not be used for model selection, calibration, threshold selection or headline metrics.",
+  "scope": "This quarantine is a conservative leakage-control measure. The remaining records still require exact compound-target pair deduplication and homology-cluster overlap checks against the frozen GeoFuse training data."
+}
