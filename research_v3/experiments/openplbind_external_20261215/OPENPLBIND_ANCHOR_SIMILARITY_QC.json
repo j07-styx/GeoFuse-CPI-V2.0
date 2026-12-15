@@ -1,0 +1,97 @@
+{
+  "status": "RELEASED_ANCHOR_SIMILARITY_QC_NOT_FULL_TRAINING_OVERLAP_AUDIT",
+  "rows": 688,
+  "feature_sha256": "6e5577a8fe1b0e0a8484a89199f10e4241101017b42758545c351cbc6073ed35",
+  "anchor_sha256": "42ddd4d3af1f00f15bf96985adaaa15b821fb67fe6a5f2fddf3fa796a4773769",
+  "anchor_count_per_head": {
+    "davis": 384,
+    "metz": 384
+  },
+  "heads": {
+    "davis": {
+      "Kd": {
+        "n": 496,
+        "max_chemical_tanimoto": {
+          "min": 0.0416666679084301,
+          "median": 0.16438356041908264,
+          "p90": 0.2288665771484375,
+          "p95": 0.25357624888420105,
+          "max": 0.375,
+          "fraction_ge_0_7": 0.0
+        },
+        "max_centered_protein_cosine": {
+          "min": 0.2463650405406952,
+          "median": 0.5579989552497864,
+          "p90": 0.8016033172607422,
+          "p95": 0.8271353840827942,
+          "max": 0.8974998593330383,
+          "fraction_ge_0_7": 0.25806451612903225
+        }
+      },
+      "Ki": {
+        "n": 192,
+        "max_chemical_tanimoto": {
+          "min": 0.07246376574039459,
+          "median": 0.1714915931224823,
+          "p90": 0.22933867573738098,
+          "p95": 0.2560413181781769,
+          "max": 0.41747573018074036,
+          "fraction_ge_0_7": 0.0
+        },
+        "max_centered_protein_cosine": {
+          "min": 0.3046347200870514,
+          "median": 0.5377907752990723,
+          "p90": 0.7832501530647278,
+          "p95": 0.812411367893219,
+          "max": 0.9999980926513672,
+          "fraction_ge_0_7": 0.22916666666666666
+        }
+      }
+    },
+    "metz": {
+      "Kd": {
+        "n": 496,
+        "max_chemical_tanimoto": {
+          "min": 0.07017543911933899,
+          "median": 0.22904115915298462,
+          "p90": 0.3062870502471924,
+          "p95": 0.34210526943206787,
+          "max": 1.0,
+          "fraction_ge_0_7": 0.0020161290322580645
+        },
+        "max_centered_protein_cosine": {
+          "min": 0.21401390433311462,
+          "median": 0.5155472159385681,
+          "p90": 0.8373535871505737,
+          "p95": 0.851040244102478,
+          "max": 0.9000314474105835,
+          "fraction_ge_0_7": 0.27419354838709675
+        }
+      },
+      "Ki": {
+        "n": 192,
+        "max_chemical_tanimoto": {
+          "min": 0.09756097197532654,
+          "median": 0.21621622145175934,
+          "p90": 0.3327586352825165,
+          "p95": 0.3543543517589569,
+          "max": 0.5333333611488342,
+          "fraction_ge_0_7": 0.0
+        },
+        "max_centered_protein_cosine": {
+          "min": 0.21489514410495758,
+          "median": 0.510413646697998,
+          "p90": 0.8040739297866821,
+          "p95": 0.8498243093490601,
+          "max": 0.9329761266708374,
+          "fraction_ge_0_7": 0.25
+        }
+      }
+    }
+  },
+  "limitations": [
+    "The released TRAIN_ANCHORS_NO_Y archive contains only a subset of model anchors, not the full training pair table.",
+    "Low similarity to this anchor subset is an OOD indicator, not proof of zero training overlap.",
+    "Exact compound-target and homology overlap remain untested."
+  ]
+}
