@@ -50,6 +50,9 @@ def main():
         members=set(z.namelist())
         for r in sorted(records,key=lambda x:x['pdb_id']):
             pid=r['pdb_id']; ix=index[pid]
+            components=json.loads(r['focal_component_ids'])
+            if ix['component_key'] not in components: raise ValueError(f'{pid}: selected structure ligand component does not match activity manifest')
+            if ix['status']!='success' or ix['selection_status'] not in ('selected_single_instance','selected_maximum_protein_burial'): raise ValueError(f'{pid}: structure-index selection is not successful')
             paths={k:safe_rel(r[k]) for k in ('protein_pdb','ligand_sdf','source_structure_metadata')}
             # Preserve pocket coordinates as an optional, label-free audit artifact.
             paths['pocket_pdb']=safe_rel(r['pocket_pdb'])
@@ -88,3 +91,4 @@ def main():
     (out/'PREPARATION_MANIFEST.json').write_text(json.dumps(record,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({k:v for k,v in record.items() if k!='extracted_files_sha256'},indent=2))
 if __name__=='__main__': main()
+
