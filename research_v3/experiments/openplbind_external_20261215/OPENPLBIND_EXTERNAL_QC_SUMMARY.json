@@ -1,0 +1,113 @@
+{
+  "status": "OPENPLBIND_LABEL_FREE_EXTERNAL_COHORT_PREPARED_PENDING_TRAINING_OVERLAP_AUDIT",
+  "dataset": "OpenPLBind Refined Set v2",
+  "retrieved_date": "2026-12-15",
+  "source_url": "https://scinetics.ai/OpenPLBind/",
+  "raw_source_hashes": {
+    "training_manifest_sha256": "3e6554dbb4bb3cd7404815e514d06441ee4d8e6bfb37d5bdd179fa8808006af4",
+    "refined_set_sha256": "159a185919f329e68798212a625cb064ea13329050f9f1e0a5ccfabbe182eb98",
+    "structure_index_sha256": "8997c8d119b6e4389ab2bda208ad1a716429439ef0960213f2cfccc72b98b274",
+    "structure_archive_sha256": "d0841c3b844ec03820cda81b9c4fdc861e6e243523e1105244917cec30441e97"
+  },
+  "structure_preparation": {
+    "records": 727,
+    "extracted_label_free_files": 4354,
+    "raw_activity_metadata_extracted": false,
+    "affinity_columns_read": false,
+    "affinity_values_written": false
+  },
+  "sequence_and_chemistry": {
+    "pdbe_entries_returned": 727,
+    "sequence_resolved": 727,
+    "unique_sequences": 478,
+    "smiles_resolved": 727,
+    "unique_smiles": 600,
+    "sdf_available": 719,
+    "sdf_exact_ccd_matches": 598,
+    "sdf_stereo_only_mismatches": 115,
+    "sdf_connectivity_or_bond_order_mismatches": 6,
+    "sdf_missing": 8
+  },
+  "quarantine": {
+    "pre_freeze_exposure_seed_ids": [
+      "3IX2",
+      "5SB8",
+      "5SB9",
+      "5SBA",
+      "5SBB",
+      "5SBC",
+      "5SBD",
+      "5UMB",
+      "6LD0",
+      "6LDB"
+    ],
+    "chemistry_review_required_ids": [
+      "7NLP",
+      "8CHK",
+      "8EIP",
+      "8TYP",
+      "8UJY",
+      "9MWN"
+    ],
+    "within_dataset_quarantined_clusters": 10,
+    "within_dataset_quarantined_records": 39
+  },
+  "within_dataset_cohort": {
+    "sequence_identity_threshold": 0.3,
+    "shorter_sequence_coverage_threshold": 0.8,
+    "alignment": "Smith-Waterman local alignment, BLOSUM62, gap open 10, extension 1",
+    "all_sequence_clusters": 278,
+    "candidate_records_after_internal_quarantine": 688,
+    "candidate_endpoint_counts": {
+      "Kd": 496,
+      "Ki": 192
+    },
+    "candidate_cluster_counts": {
+      "Kd": 217,
+      "Ki": 69
+    },
+    "candidate_clusters_with_multiple_records": {
+      "Kd": 78,
+      "Ki": 30
+    }
+  },
+  "features": {
+    "esm_model": "ESM-2 650M UR50D",
+    "esm_layer": 33,
+    "esm_dimension": 1280,
+    "esm_windows": 483,
+    "esm_checkpoint_sha256": "ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c",
+    "morgan": {
+      "radius": 2,
+      "fp_size": 2048,
+      "include_chirality": true,
+      "dtype": "uint8"
+    },
+    "fcfp": {
+      "radius": 2,
+      "fp_size": 2048,
+      "atom_invariants": "RDKit Morgan feature atom invariants",
+      "include_chirality": false,
+      "representation": "folded count fingerprint",
+      "dtype": "uint32"
+    },
+    "fcfp_provisional": true,
+    "feature_archive_sha256": "028374722e76254c6f5f3c29a3c306f469c870be21e23a2f7ceea62faebb7e2d",
+    "qc_overlay_archive_sha256": "6e5577a8fe1b0e0a8484a89199f10e4241101017b42758545c351cbc6073ed35",
+    "qc_candidate_records": 688
+  },
+  "file_hashes": {
+    "sequence_smiles_tsv": "95192178cb5c75c1e9a82beac09397bbb43ff9d7cc0bd5b25202a124566f2ecb",
+    "sequence_clusters_tsv": "e92e93d5a3b31074b54ab44f3f70a33220d6ecd7d9a38b58a380183e12d668bb",
+    "endpoint_index_tsv": "f251e1fc6fabf95b539f0ea92fbacc378302225df8464823e226af430ad94f79",
+    "features_npz": "028374722e76254c6f5f3c29a3c306f469c870be21e23a2f7ceea62faebb7e2d",
+    "features_with_qc_npz": "6e5577a8fe1b0e0a8484a89199f10e4241101017b42758545c351cbc6073ed35"
+  },
+  "blocking_gates": [
+    "Exact compound-target pair deduplication against frozen GeoFuse training data is not complete.",
+    "Sequence/homology cluster overlap against frozen GeoFuse training clusters is not complete.",
+    "The original E: research volume containing BindingDB training rows, homology assignments, approved fingerprint manifest and Noy checkpoints is not mounted on the workstation.",
+    "The FCFP generator must be matched to the frozen training FEAT/MANIFEST.json before scoring with a Noy checkpoint."
+  ],
+  "interpretation": "This is a label-free external input preparation and within-dataset QC milestone. The 688 remaining records are not yet a validated independent test set and no OpenPLBind affinity predictions or performance metrics have been generated."
+}

@@ -1,0 +1,39 @@
+{
+  "status": "LABEL_FREE_FEATURES_BUILT_PROVISIONAL",
+  "rows": 727,
+  "unique_sequences": 478,
+  "unique_smiles": 600,
+  "esm_model": "ESM-2 650M UR50D",
+  "esm_layer": 33,
+  "esm_hidden_dim": 1280,
+  "esm_window": 1000,
+  "esm_stride": 872,
+  "esm_batch_size": 1,
+  "esm_autocast": "float16 on CUDA",
+  "esm_checkpoint_sha256": "ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c",
+  "esm_windows": 483,
+  "morgan": {
+    "radius": 2,
+    "fp_size": 2048,
+    "include_chirality": true,
+    "dtype": "uint8"
+  },
+  "fcfp": {
+    "radius": 2,
+    "fp_size": 2048,
+    "atom_invariants": "RDKit Morgan feature atom invariants",
+    "include_chirality": false,
+    "representation": "folded count fingerprint",
+    "dtype": "uint32"
+  },
+  "rdkit_version": "2026.09.2",
+  "torch_version": "2.14.0+cu130",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "input_sha256": "95192178cb5c75c1e9a82beac09397bbb43ff9d7cc0bd5b25202a124566f2ecb",
+  "output_sha256": "028374722e76254c6f5f3c29a3c306f469c870be21e23a2f7ceea62faebb7e2d",
+  "exposure_seed_count": 10,
+  "chemistry_review_required_count": 6,
+  "initial_primary_eligible_count": 711,
+  "affinity_columns_read": false,
+  "provenance_caveat": "The ESM2 model/layer/windowing and Morgan configuration are explicit. FCFP configuration is a provisional RDKit feature-invariant implementation and must be matched to the frozen training FEAT/MANIFEST.json before any GeoFuse Noy checkpoint scoring."
+}

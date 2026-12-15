@@ -1,0 +1,36 @@
+{
+  "status": "LABEL_FREE_ENDPOINT_COHORT_INDEX_READY_NOT_TRAINING_OVERLAP_CLEARED",
+  "records": 727,
+  "all_endpoint_counts": {
+    "Ki": 209,
+    "Kd": 518
+  },
+  "within_dataset_primary_candidate_records": 688,
+  "within_dataset_primary_candidate_endpoint_counts": {
+    "Kd": 496,
+    "Ki": 192
+  },
+  "eligible_assay_type_by_endpoint": {
+    "Kd": {
+      "direct_binding": 495,
+      "biochemical_inhibition": 1
+    },
+    "Ki": {
+      "biochemical_inhibition": 178,
+      "direct_binding": 14
+    }
+  },
+  "eligible_cluster_counts_by_endpoint": {
+    "Kd": 217,
+    "Ki": 69
+  },
+  "eligible_clusters_with_multiple_records_by_endpoint": {
+    "Kd": 78,
+    "Ki": 30
+  },
+  "input_manifest_sha256": "3e6554dbb4bb3cd7404815e514d06441ee4d8e6bfb37d5bdd179fa8808006af4",
+  "cluster_index_sha256": "e92e93d5a3b31074b54ab44f3f70a33220d6ecd7d9a38b58a380183e12d668bb",
+  "output_sha256": "f251e1fc6fabf95b539f0ea92fbacc378302225df8464823e226af430ad94f79",
+  "affinity_values_read": false,
+  "caveat": "These counts reflect only within-OpenPLBind sequence/chemistry quarantine. Exact pair and homology-cluster overlap with frozen GeoFuse training remains untested."
+}

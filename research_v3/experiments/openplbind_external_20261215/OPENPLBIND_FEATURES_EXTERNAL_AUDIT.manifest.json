@@ -1,0 +1,19 @@
+{
+  "status": "LABEL_FREE_FEATURES_WITH_ENDPOINT_AND_WITHIN_DATASET_QC",
+  "rows": 727,
+  "within_dataset_primary_candidate_records": 688,
+  "candidate_endpoint_counts": {
+    "Kd": 496,
+    "Ki": 192
+  },
+  "candidate_cluster_counts": {
+    "Kd": 217,
+    "Ki": 69
+  },
+  "input_features_sha256": "028374722e76254c6f5f3c29a3c306f469c870be21e23a2f7ceea62faebb7e2d",
+  "cluster_index_sha256": "e92e93d5a3b31074b54ab44f3f70a33220d6ecd7d9a38b58a380183e12d668bb",
+  "endpoint_index_sha256": "f251e1fc6fabf95b539f0ea92fbacc378302225df8464823e226af430ad94f79",
+  "output_sha256": "6e5577a8fe1b0e0a8484a89199f10e4241101017b42758545c351cbc6073ed35",
+  "affinity_values_read": false,
+  "caveat": "The FCFP array remains provisional until matched to the frozen training feature manifest. These candidate masks only address within-OpenPLBind exposure/chemistry/sequence clustering; training overlap is not yet audited."
+}

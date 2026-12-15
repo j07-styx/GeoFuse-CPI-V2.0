@@ -1,0 +1,25 @@
+{
+  "records": 727,
+  "pdbe_entries_returned": 727,
+  "sequence_resolved": 727,
+  "chain_ambiguous": 0,
+  "sequence_missing": 0,
+  "smiles_resolved": 727,
+  "smiles_missing": 0,
+  "sdf_smiles_match": 598,
+  "sdf_smiles_mismatch": 121,
+  "sdf_stereo_only_mismatch": 115,
+  "sdf_connectivity_mismatch": 6,
+  "sdf_invalid": 0,
+  "sdf_missing": 8,
+  "pdbe_api": "https://www.ebi.ac.uk/pdbe/api/pdb/entry/molecules/",
+  "batch_size": 500,
+  "batch_response_sha256": [
+    "dee9bed5f0a0a96dbea6af51d8f9ddfa4155ae49a8d88780c58a9e28132de24b",
+    "8282ca2bbd37d62e7d6183ad7406245d3b87d1b91321692e6e73a8b9a8674ad9"
+  ],
+  "input_index_sha256": "32cbd96c7cff60222e50ac94574d3c6de4264f3ed9d2ebda08867db722561498",
+  "output_sha256": "95192178cb5c75c1e9a82beac09397bbb43ff9d7cc0bd5b25202a124566f2ecb",
+  "affinity_columns_read": false,
+  "note": "Sequence is the PDBe polymer-entity sequence selected by the curated author chain ID. Rows with ambiguous/no chain entity, invalid sequence or CCD/SDF disagreement require review before model input freeze."
+}
