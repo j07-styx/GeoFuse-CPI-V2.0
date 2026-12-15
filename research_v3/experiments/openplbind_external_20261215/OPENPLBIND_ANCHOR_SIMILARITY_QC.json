@@ -26,7 +26,9 @@
           "p95": 0.8271353840827942,
           "max": 0.8974998593330383,
           "fraction_ge_0_7": 0.25806451612903225
-        }
+        },
+        "exact_morgan_anchor_matches": [],
+        "records_with_max_chemical_tanimoto_ge_0_4": []
       },
       "Ki": {
         "n": 192,
@@ -45,7 +47,14 @@
           "p95": 0.812411367893219,
           "max": 0.9999980926513672,
           "fraction_ge_0_7": 0.22916666666666666
-        }
+        },
+        "exact_morgan_anchor_matches": [],
+        "records_with_max_chemical_tanimoto_ge_0_4": [
+          {
+            "pdb_id": "8FUI",
+            "max_chemical_tanimoto": 0.41747573018074036
+          }
+        ]
       }
     },
     "metz": {
@@ -66,7 +75,31 @@
           "p95": 0.851040244102478,
           "max": 0.9000314474105835,
           "fraction_ge_0_7": 0.27419354838709675
-        }
+        },
+        "exact_morgan_anchor_matches": [
+          {
+            "pdb_id": "8FU5",
+            "max_protein_cosine": 0.3603660762310028
+          }
+        ],
+        "records_with_max_chemical_tanimoto_ge_0_4": [
+          {
+            "pdb_id": "7VKG",
+            "max_chemical_tanimoto": 0.40816327929496765
+          },
+          {
+            "pdb_id": "8FU5",
+            "max_chemical_tanimoto": 1.0
+          },
+          {
+            "pdb_id": "9QK4",
+            "max_chemical_tanimoto": 0.4375
+          },
+          {
+            "pdb_id": "9QK5",
+            "max_chemical_tanimoto": 0.5333333611488342
+          }
+        ]
       },
       "Ki": {
         "n": 192,
@@ -85,12 +118,28 @@
           "p95": 0.8498243093490601,
           "max": 0.9329761266708374,
           "fraction_ge_0_7": 0.25
-        }
+        },
+        "exact_morgan_anchor_matches": [],
+        "records_with_max_chemical_tanimoto_ge_0_4": [
+          {
+            "pdb_id": "6YRI",
+            "max_chemical_tanimoto": 0.5333333611488342
+          },
+          {
+            "pdb_id": "7NEX",
+            "max_chemical_tanimoto": 0.41304346919059753
+          },
+          {
+            "pdb_id": "7NTB",
+            "max_chemical_tanimoto": 0.47826087474823
+          }
+        ]
       }
     }
   },
   "limitations": [
     "The released TRAIN_ANCHORS_NO_Y archive contains only a subset of model anchors, not the full training pair table.",
+    "A Morgan fingerprint identity is a potential ligand overlap signal, not proof of identical canonical structure or compound-target pair.",
     "Low similarity to this anchor subset is an OOD indicator, not proof of zero training overlap.",
     "Exact compound-target and homology overlap remain untested."
   ]
