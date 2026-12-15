@@ -1,0 +1,21 @@
+{
+  "status": "LABEL_FREE_EXPLORATORY_TRANSFER_PREDICTIONS_COMPLETE_NOT_EXTERNAL_VALIDATION",
+  "rows_scored": 688,
+  "rows_available": 727,
+  "endpoint_counts_scored": {
+    "Kd": 496,
+    "Ki": 192
+  },
+  "input_features_sha256": "6e5577a8fe1b0e0a8484a89199f10e4241101017b42758545c351cbc6073ed35",
+  "checkpoint_sha256": "b30fd7f5054ea6352d53c2dc854ce0af9cd7d163970c5c4b4b0b7591772d97f4",
+  "anchors_sha256": "42ddd4d3af1f00f15bf96985adaaa15b821fb67fe6a5f2fddf3fa796a4773769",
+  "predictions_sha256": "a82369b8d633d02173dee0935ff2f5ae34c6c74e486741a7e025e67e60d4302f",
+  "model": "Frozen GeoFuse-CPI V2.0 portable ESM2/Morgan predictor",
+  "heads": {
+    "davis": "pKd",
+    "metz": "pKd"
+  },
+  "affinity_values_read": false,
+  "model_selection_or_calibration_on_external_data": false,
+  "interpretation": "Predictions are label-free exploratory transfer outputs from DAVIS- and METZ-trained heads. They are not calibrated Kd/Ki predictions and cannot establish external performance. Exact compound-target and homology overlap with original training data remains unaudited."
+}
