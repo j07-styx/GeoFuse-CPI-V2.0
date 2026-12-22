@@ -2,6 +2,8 @@
 
 **Frozen research release for GeoFuse-CPI V2.0.** This repository records the single frozen hybrid model, its architecture, benchmark evidence, provenance, inference implementation and reproducibility boundaries. It is separate from the production website repository and legacy experimental branches.
 
+> **New here?** Start with [GETTING_STARTED.md](GETTING_STARTED.md). On Windows run `.\setup.ps1`; on macOS/Linux run `bash ./setup.sh`. Use `-Raw` / `--raw` for raw SMILES+FASTA inference and the separately downloaded ESM-2 weights.
+
 > **Release status:** frozen inference release candidate with an optional predicted-structure preparation route. Raw SMILES + protein FASTA 2D inference is available; raw sequence/SMILES can also be used to prepare a predicted protein–ligand complex and 704D research descriptor. The predicted-pose descriptor is not used for a 3D affinity correction. Full independent retraining and clean-room reproduction of every paper table are not yet established.
 
 ## Frozen artifact identity
